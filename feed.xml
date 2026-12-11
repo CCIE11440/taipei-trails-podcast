@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>台北步道 Podcast</title>
+    <link>https://muse.ai/s/tai-bei-bu-dao-podcast-guan-wang-xixf74acbxs1fo/2oYRsWJvUAGDc9uvsDsuYekWS3Vkjsx5BDD9PMjQsF0</link>
+    <language>zh-TW</language>
+    <description>每週一條台北市區步道：交通、周邊美食、風景名勝、歷史沿革、難易度與階梯、距離走法與高度變化。主持 C爸與小晴。官網（集數、逐字稿、實景照片）：https://muse.ai/s/tai-bei-bu-dao-podcast-guan-wang-xixf74acbxs1fo/2oYRsWJvUAGDc9uvsDsuYekWS3Vkjsx5BDD9PMjQsF0 本節目主持聲音為 AI 生成。</description>
+    <atom:link href="https://ccie11440.github.io/taipei-trails-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>C爸與小晴</itunes:author>
+    <itunes:owner>
+      <itunes:name>C爸</itunes:name>
+      <itunes:email>ccie11440@muse.ai</itunes:email>
+    </itunes:owner>
+    <itunes:email>ccie11440@muse.ai</itunes:email>
+    <itunes:image href="https://ccie11440.github.io/taipei-trails-podcast/cover.png"/>
+    <image>
+      <url>https://ccie11440.github.io/taipei-trails-podcast/cover.png</url>
+      <title>台北步道 Podcast</title>
+      <link>https://muse.ai/s/tai-bei-bu-dao-podcast-guan-wang-xixf74acbxs1fo/2oYRsWJvUAGDc9uvsDsuYekWS3Vkjsx5BDD9PMjQsF0</link>
+    </image>
+    <itunes:category text="Leisure">
+      <itunes:category text="Hobbies"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>軍艦岩親山步道：北投山頂的白色艦艇</title>
+      <description>C爸與小晴帶你走北投軍艦岩親山步道：多個登山口怎麼選、甲進乙出走法、山頂三百六十度景觀、烏尖連峰歷史，下山再吃石牌商城夜市鍋貼與燒麻糬，還有登山笑話和選購背包小常識。</description>
+      <pubDate>Thu, 10 Dec 2026 23:26:28 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1372987289222377/d44a3773-4ea0-4beb-9325-ef479580de2d/ep-1fac07a0-002b-4a4e-a733-1544050427d2.mp3" length="9555582" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-1fac07a0-002b-4a4e-a733-1544050427d2</guid>
+      <itunes:duration>00:09:55</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>劍潭山親山步道：捷運站旁的小百岳</title>
+      <description>C爸與小晴走士林劍潭山：多個登山口怎麼選、老地方觀機平台、劍潭傳說與歷史，下山再吃士林夜市，附登山笑話與半日郊山裝備飲水小常識。</description>
+      <pubDate>Thu, 10 Dec 2026 14:57:02 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1372987289222377/d44a3773-4ea0-4beb-9325-ef479580de2d/ep-415cb7f3-6cda-494e-88a0-8964da2012e7.mp3" length="9040254" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-415cb7f3-6cda-494e-88a0-8964da2012e7</guid>
+      <itunes:duration>00:09:23</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
