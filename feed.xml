@@ -3,10 +3,10 @@
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>台北步道 Podcast</title>
+    <title>跟著C爸走步道</title>
     <link>https://muse.ai/s/tai-bei-bu-dao-podcast-guan-wang-xixf74acbxs1fo/2oYRsWJvUAGDc9uvsDsuYekWS3Vkjsx5BDD9PMjQsF0</link>
     <language>zh-TW</language>
-    <description>每週一條台北市區步道：交通、周邊美食、風景名勝、歷史沿革、難易度與階梯、距離走法與高度變化。主持 C爸與小晴。官網（集數、逐字稿、實景照片）：https://muse.ai/s/tai-bei-bu-dao-podcast-guan-wang-xixf74acbxs1fo/2oYRsWJvUAGDc9uvsDsuYekWS3Vkjsx5BDD9PMjQsF0 本節目主持聲音為 AI 生成。</description>
+    <description>每週一條台灣步道，涵蓋台灣各地步道：交通、登山口、周邊美食、風景名勝、歷史沿革、難易度與階梯、距離走法與高度變化。主持 C爸與小晴。官網（集數、逐字稿、實景照片）：https://muse.ai/s/tai-bei-bu-dao-podcast-guan-wang-xixf74acbxs1fo/2oYRsWJvUAGDc9uvsDsuYekWS3Vkjsx5BDD9PMjQsF0 本節目主持聲音為 AI 生成。</description>
     <atom:link href="https://ccie11440.github.io/taipei-trails-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>C爸與小晴</itunes:author>
     <itunes:owner>
@@ -17,7 +17,7 @@
     <itunes:image href="https://ccie11440.github.io/taipei-trails-podcast/cover.png"/>
     <image>
       <url>https://ccie11440.github.io/taipei-trails-podcast/cover.png</url>
-      <title>台北步道 Podcast</title>
+      <title>跟著C爸走步道</title>
       <link>https://muse.ai/s/tai-bei-bu-dao-podcast-guan-wang-xixf74acbxs1fo/2oYRsWJvUAGDc9uvsDsuYekWS3Vkjsx5BDD9PMjQsF0</link>
     </image>
     <itunes:category text="Leisure">
