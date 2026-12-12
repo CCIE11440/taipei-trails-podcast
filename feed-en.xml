@@ -6,7 +6,7 @@
     <title>Taiwan Trails with Papa C</title>
     <link>https://ccie11440.github.io/taipei-trails-podcast/</link>
     <language>en</language>
-    <description>One Taiwan trail every morning at 6:30 Taiwan time: how to get there, which trailhead to choose, post-hike food, scenery, history, difficulty, distance and elevation. Hosted by Papa C and Sunny. Website with episodes and transcripts: https://ccie11440.github.io/taipei-trails-podcast/ Host voices are AI-generated.</description>
+    <description>One Taiwan trail every morning at 6:30 Taiwan time: how to get there, which trailhead to choose, post-hike food, scenery, history, difficulty, distance and elevation. Hosted by Papa C and Sunny. Website with episodes and transcripts: https://ccie11440.github.io/taipei-trails-podcast/ Host voices are AI-generated. Laughter generated with ElevenLabs.</description>
     <atom:link href="https://ccie11440.github.io/taipei-trails-podcast/feed-en.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Papa C and Sunny</itunes:author>
     <itunes:owner>
@@ -25,6 +25,16 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Feifeng Mountain: Qionglin's Small Peak and a Weekends-Only Cafe</title>
+      <description>Papa C, Sunny and guest Wen, a Hsinchu local who hikes Feifeng Mountain more than a dozen times a year, explore Feifeng Mountain in Qionglin, Hsinchu: small peak number twenty-seven, three routes and the Daiquan Hall trailhead, a century-old temple and Sunrise Pavilion, the weekends-only Fengqing Wanjing Coffee, bus and taxi transport, five Hakka food picks, and hat tips. Laughter generated with ElevenLabs.</description>
+      <pubDate>Sun, 13 Dec 2026 06:30:00 +0800</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep06-en.mp3" length="14224205" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-en-06</guid>
+      <itunes:duration>00:14:49</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dakeng Trail No. 9: Taichung's Market Mountain</title>
       <description>Papa C and Sunny hike Dakeng Trail No. 9 in Beitun, Taichung: trailheads, farmers market and trailside stalls, bus transfers from Taichung Station and THSR, Uber advice, taro ball and bamboo shoot food, hiking shoe tips. Laughter generated with ElevenLabs.</description>

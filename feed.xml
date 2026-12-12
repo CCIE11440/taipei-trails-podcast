@@ -6,7 +6,7 @@
     <title>跟著C爸走步道</title>
     <link>https://ccie11440.github.io/taipei-trails-podcast/</link>
     <language>zh-TW</language>
-    <description>每天早上 6:30 一集，一次走一條台灣步道，涵蓋台灣各地步道：交通、登山口、周邊美食、風景名勝、歷史沿革、難易度與階梯、距離走法與高度變化。主持 C爸與小晴。官網（集數、逐字稿、實景照片）：https://ccie11440.github.io/taipei-trails-podcast/ 本節目主持聲音為 AI 生成。</description>
+    <description>每天早上 6:30 一集，一次走一條台灣步道，涵蓋台灣各地步道：交通、登山口、周邊美食、風景名勝、歷史沿革、難易度與階梯、距離走法與高度變化。主持 C爸與小晴。官網（集數、逐字稿、實景照片）：https://ccie11440.github.io/taipei-trails-podcast/ 本節目主持聲音為 AI 生成。笑聲由ElevenLabs生成。</description>
     <atom:link href="https://ccie11440.github.io/taipei-trails-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>C爸與小晴</itunes:author>
     <itunes:owner>
@@ -26,10 +26,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>飛鳳山步道：芎林小百岳與假日限定咖啡</title>
+      <description>C爸、小晴與特別來賓小雯（新竹在地人，每年爬飛鳳山十幾回）走新竹芎林飛鳳山：小百岳第二十七號、三條路線與代勸堂登山口、百年古廟與觀日亭、假日限定風情萬景咖啡、無公車直達的交通與計程車建議、下山芎林客家美食五樣，登山小常識講帽子。跟著C爸走步道，每天早上六點半。官網 https://ccie11440.github.io/taipei-trails-podcast/ 笑聲由ElevenLabs生成。</description>
+      <pubDate>Sat, 12 Dec 2026 22:48:23 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep06.mp3" length="11258957" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-919ba7c1-33f5-4e66-8d22-cefa5ad50094</guid>
+      <itunes:duration>00:11:43</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>大坑九號步道：邊爬邊逛的台中市集山</title>
       <description>C爸與小晴走台中北屯大坑九號步道：三登山口與連走、農夫市集與沿途攤販、台中火車站與高鐵轉乘公車、Uber建議、下山芋圓仙草竹筍美食，登山小常識講登山鞋。笑聲由ElevenLabs生成。</description>
       <pubDate>Sat, 12 Dec 2026 15:21:23 +0000</pubDate>
-      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep05.mp3" length="7981182" type="audio/mpeg"/>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep05.mp3" length="3981111" type="audio/mpeg"/>
       <guid isPermaLink="false">ep-31e4c100-79ba-4a61-a433-4bf7dd1c3a75</guid>
       <itunes:duration>00:08:17</itunes:duration>
       <itunes:episode>5</itunes:episode>

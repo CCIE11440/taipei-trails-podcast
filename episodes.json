@@ -4,6 +4,101 @@
   "spotify": "https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh",
   "episodes": [
     {
+      "number": 6,
+      "slug": "episode-6fabf6bd-2026-12-12",
+      "title": "飛鳳山步道：芎林小百岳與假日限定咖啡",
+      "description": "C爸、小晴與特別來賓小雯（新竹在地人，每年爬飛鳳山十幾回）走新竹芎林飛鳳山：小百岳第二十七號、三條路線與代勸堂登山口、百年古廟與觀日亭、假日限定風情萬景咖啡、無公車直達的交通與計程車建議、下山芎林客家美食五樣，登山小常識講帽子。跟著C爸走步道，每天早上六點半。官網 https://ccie11440.github.io/taipei-trails-podcast/ 笑聲由ElevenLabs生成。",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": 703,
+      "durationLabel": "11 分 43 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep06.mp3",
+      "county": "新竹縣",
+      "district": "芎林鄉",
+      "photos": [
+        {
+          "caption": "飛鳳山山形樣貌",
+          "sourceName": "教育部體育署 i運動資訊平台",
+          "sourceUrl": "https://isports.sa.gov.tw/apps/TIS/TIS05/TIS0550M_02V1.aspx?PKNO=27",
+          "url": "https://fileshare.sa.gov.tw/TIS/55/50/1071017/43224e55-22db-4c3c-b98e-1940f144c6a6.jpg"
+        },
+        {
+          "caption": "飛鳳山登山口附近的綠色隧道",
+          "sourceName": "教育部體育署 i運動資訊平台",
+          "sourceUrl": "https://isports.sa.gov.tw/apps/TIS/TIS05/TIS0550M_02V1.aspx?PKNO=27",
+          "url": "https://fileshare.sa.gov.tw/TIS/55/50/1071017/3065ff4b-1a19-4483-aa4d-5726846f0d70.jpg"
+        },
+        {
+          "caption": "雲谷寺是百年古剎",
+          "sourceName": "教育部體育署 i運動資訊平台",
+          "sourceUrl": "https://isports.sa.gov.tw/apps/TIS/TIS05/TIS0550M_02V1.aspx?PKNO=27",
+          "url": "https://fileshare.sa.gov.tw/TIS/55/50/1071017/a3ae4d74-fe21-4b3a-a96c-2e4bf63d154b.jpg"
+        },
+        {
+          "caption": "假日限定的風情萬景咖啡廳（步道途中）",
+          "sourceName": "BuBuChen的旅遊記事本",
+          "sourceUrl": "https://www.bubuchen.com/2014/02/moumtain-feifeng.html",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_UPObpSpQdLEvnHJ6b3j9vT_CShduczskXbBn733ryUpt0BjEtzjSJIXWifMvAGhcoeT-h10KpV7k5-fg_rp8v7yI7pBfGh4z1HHtz3pi8wwwRd466CX6R5WocPiv7CRCSpJ22NVAeu4/s1600/IMG_3725.JPG"
+        },
+        {
+          "caption": "第一涼亭向北展望",
+          "sourceName": "Taiwan Outdoors",
+          "sourceUrl": "https://taiwanoutdoors.com/hiking/small-mountains/feifengshan/",
+          "url": "https://i0.wp.com/taiwanoutdoors.com/wp-content/uploads/2022/05/image-103.png?resize=656%2C492&ssl=1"
+        }
+      ],
+      "youtube": [
+        {
+          "videoId": "M7k2B3y3o18",
+          "title": "2026全新整修！新竹必訪「飛鳳山步道」竟然能遠眺台北101？",
+          "channel": "可樂果登山小隊",
+          "publishedAt": "2026-08-20",
+          "views": 28570,
+          "lang": "zh",
+          "tier": "strict",
+          "url": "https://www.youtube.com/watch?v=M7k2B3y3o18",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "videoId": "KXTiW8eyCJg",
+          "title": "【新竹飛鳳山】石壁潭山・中坑山・大板根樹・飛鳳山小百岳",
+          "channel": "九味",
+          "publishedAt": "2026-09-19",
+          "views": 27386,
+          "lang": "zh",
+          "tier": "strict",
+          "url": "https://www.youtube.com/watch?v=KXTiW8eyCJg",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "videoId": "_5W_NS6_7dg",
+          "title": "解鎖”新竹都市傳說”資深在地才知道！一年只能看到幾次的奇景？！親子&新手也可以的登山步道💚🤩｜新竹旅遊",
+          "channel": "Zoebitalk肉比頭",
+          "publishedAt": null,
+          "views": null,
+          "lang": "zh",
+          "tier": "below",
+          "url": "https://www.youtube.com/watch?v=_5W_NS6_7dg",
+          "checkedAt": "2026-12-13",
+          "note": "觀看數與發布日期未查證"
+        }
+      ],
+      "hikingbiji": {
+        "tasks": [
+          {
+            "name": "小百岳 #027 飛鳳山",
+            "note": "飛鳳山為小百岳第027號；健行筆記 APP 內當期任務名稱、獎勵與期限以 APP 活動頁當下顯示為準（2026-12-13 公開頁面未查證完整任務資訊）；未查得台灣百大必訪步道入列證據",
+            "url": "https://hiking.biji.co/"
+          }
+        ],
+        "routeUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=310999",
+        "gpxTitle": "飛鳳山步道",
+        "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=310999",
+        "gpxDownloads": null,
+        "gpxNote": "下載次數公開頁面未顯示，未查證，無法宣稱下載最高；請進健行筆記 APP 路線頁查看 GPX 與離線地圖，免費需登入（查證 2026-12-13）",
+        "checkedAt": "2026-12-13"
+      }
+    },
+    {
       "number": 5,
       "slug": "episode-b9a74128-2026-12-12-f6eaba4e",
       "title": "大坑九號步道：邊爬邊逛的台中市集山",
