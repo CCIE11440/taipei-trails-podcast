@@ -85,17 +85,37 @@
       "hikingbiji": {
         "tasks": [
           {
-            "name": "小百岳 #027 飛鳳山",
-            "note": "飛鳳山為小百岳第027號；健行筆記 APP 內當期任務名稱、獎勵與期限以 APP 活動頁當下顯示為準（2026-12-13 公開頁面未查證完整任務資訊）；未查得台灣百大必訪步道入列證據",
-            "url": "https://hiking.biji.co/"
+            "name": "小百岳 #027 飛鳳山／台灣百大必訪步道",
+            "note": "飛鳳山為小百岳第027號、亦屬台灣百大必訪步道（新竹入選）；健行筆記 APP 內當期任務名稱、獎勵與期限以 APP 活動頁當下顯示為準，任務專區直達連結（2026-12-13 查證，非首頁）",
+            "url": "https://hiking.biji.co/index.php?id=186&q=minisite"
           }
         ],
-        "routeUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=310999",
-        "gpxTitle": "飛鳳山步道",
-        "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=310999",
-        "gpxDownloads": null,
-        "gpxNote": "下載次數公開頁面未顯示，未查證，無法宣稱下載最高；請進健行筆記 APP 路線頁查看 GPX 與離線地圖，免費需登入（查證 2026-12-13）",
-        "checkedAt": "2026-12-13"
+        "routeUrl": "https://hiking.biji.co/index.php?act=detail&id=593&q=trail",
+        "gpxTitle": "飛鳳山步道（粉圓妹）",
+        "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=123",
+        "gpxDownloads": 302,
+        "gpxNote": "粉圓妹上傳，5,391 次點閱、302 次下載（使用者提供 5,385 瀏覽／302 下載，2026-12-13 查證當下 5,391／302），里程 5.64 公里、總爬升約 310 公尺，為已知下載最高者；APP 路線頁查詢 GPX 下載，免費需登入",
+        "checkedAt": "2026-12-13",
+        "reviews": [
+          {
+            "title": "【新竹芎林】台灣百大必訪步道。飛鳳山、觀日坪古道O繞",
+            "author": "Gina Szutu",
+            "views": 7847,
+            "url": "https://hiking.biji.co/index.php?q=review&act=info&review_id=32794",
+            "checkedAt": "2026-12-13",
+            "note": "飛鳳山心得最高點閱（使用者提供 7,844，查證當下 7,847）"
+          },
+          {
+            "title": "飛鳳山",
+            "author": "Marx Lai",
+            "views": 4890,
+            "url": "https://hiking.biji.co/index.php?q=review&act=info&review_id=6214",
+            "checkedAt": "2026-12-13",
+            "note": "使用者提供 4,881，查證當下 4,890"
+          }
+        ],
+        "reviewsNote": "網友分享心得（最高點閱優先，作者／點閱／查證日期標示）",
+        "reviewsUrl": "https://hiking.biji.co/index.php?q=review&act=trails&id=593&name=%E9%A3%9B%E9%B3%B3%E5%B1%B1%E3%80%81%E8%A7%80%E6%97%A5%E5%9D%AA%E5%8F%A4%E9%81%93&page=1"
       }
     },
     {
@@ -285,8 +305,8 @@
         "tasks": [
           {
             "name": "小百岳集起來",
-            "note": "東眼山為小百岳 #022，沿途抓寶石集徽章；官方 2026-11-06 公告尋寶任務延長至 2027 年，已下載離線任務者須重新下載",
-            "url": "https://hiking.biji.co/"
+            "note": "東眼山為小百岳 #022，沿途抓寶石集徽章；官方 2026-11-06 公告尋寶任務延長至 2027 年，已下載離線任務者須重新下載；任務專區直達連結（2026-12-13 查證，非首頁）",
+            "url": "https://hiking.biji.co/index.php?id=186&q=minisite"
           },
           {
             "name": "台灣百大必訪步道",
@@ -392,19 +412,33 @@
         }
       ],
       "hikingbiji": {
-        "tasks": [
-          {
-            "name": "2026 臺北大縱走年度認證（鄰近任務，非虎山專屬）",
-            "note": "第 6 段中華科技大學至捷運麟光站經九五峰、拇指山，官方路線未列虎山親山步道，查無虎山專屬寶石點、不可僅走虎山取得第 6 段寶石；集滿 8 段 56 顆寶石，認證至 2026-12-31、兌換至 2027-01-15，獎勵證書＋毛巾＋徽章",
-            "url": "https://hiking.biji.co/"
-          }
-        ],
+        "tasks": [],
         "routeUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=75",
         "gpxTitle": "虎山親山步道",
         "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=6668",
         "gpxDownloads": 73,
         "gpxNote": "純虎山步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描虎山／虎山親山步道／四獸山關鍵字清單多頁；四獸山縱走軌跡下載更高但非純虎山路線，未選）；APP 路線頁查詢 GPX 下載，免費需登入",
-        "checkedAt": "2026-12-13"
+        "checkedAt": "2026-12-13",
+        "reviews": [
+          {
+            "title": "【四獸山縱走】台北頂級的Chill行程",
+            "author": "KobeNi",
+            "views": 116021,
+            "url": "https://hiking.biji.co/index.php?q=review&act=info&review_id=26831",
+            "checkedAt": "2026-12-13",
+            "note": "虎山親山步道心得專區最高點閱（掃描專區全部3頁59篇，含虎山之四獸山縱走）"
+          },
+          {
+            "title": "輕鬆好走 綠意盎然＠虎山溪環狀步道",
+            "author": "Shannon Wang",
+            "views": 13644,
+            "url": "https://hiking.biji.co/index.php?q=review&act=info&review_id=4385",
+            "checkedAt": "2026-12-13",
+            "note": "純虎山溪環狀步道心得"
+          }
+        ],
+        "reviewsNote": "查無虎山專屬官方寶石任務（鄰近臺北大縱走第6段官方路線未列虎山、不可僅走虎山取得寶石），依使用者指示改列健行筆記網友分享心得，最高點閱優先",
+        "reviewsUrl": "https://hiking.biji.co/index.php?q=review&act=trails&id=75&name=%E8%99%8E%E5%B1%B1%E8%A6%AA%E5%B1%B1%E6%AD%A5%E9%81%93"
       }
     },
     {
@@ -605,13 +639,13 @@
         "tasks": [
           {
             "name": "小百岳集起來",
-            "note": "劍潭山為小百岳 #009，沿途抓寶石集徽章（常態任務）",
-            "url": "https://hiking.biji.co/"
+            "note": "劍潭山為小百岳 #009，沿途抓寶石集徽章（常態任務）；任務專區直達連結（2026-12-13 查證，非首頁）",
+            "url": "https://hiking.biji.co/index.php?id=186&q=minisite"
           },
           {
             "name": "台北大縱走尋寶任務 第5段",
-            "note": "捷運劍潭站至碧山巖，老地方觀機平台為寶石／手拿牌點；2026 至 12/31，完成證書＋毛巾＋徽章；一次只能解一個任務",
-            "url": "https://hiking.biji.co/"
+            "note": "捷運劍潭站至碧山巖，老地方觀機平台為寶石／手拿牌點；2026 至 12/31，完成證書＋毛巾＋徽章；一次只能解一個任務；2026臺北大縱走專區直達連結（2026-12-13 查證）",
+            "url": "https://hiking.biji.co/index.php?q=minisite&id=318"
           }
         ],
         "routeUrl": "https://hiking.biji.co/index.php?act=detail&id=34&q=trail",
