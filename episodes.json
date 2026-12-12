@@ -92,7 +92,21 @@
           "checkedAt": "2026-12-12"
         }
       ],
-      "hikingbiji": null
+      "hikingbiji": {
+        "tasks": [
+          {
+            "name": "臺灣百大必訪步道尋寶任務",
+            "note": "大坑 9、10 號步道為台中入選 Top 7，APP 蒐集台中寶石；官方公告延長至 2027 年底，已下載者須重新下載離線任務。未查得大坑九號專屬任務（11 號南觀音山小百岳 #042 與九號無關）",
+            "url": "https://hiking.biji.co/index.php?id=186&q=minisite"
+          }
+        ],
+        "routeUrl": "https://hiking.biji.co/index.php?act=detail&id=258&q=trail",
+        "gpxTitle": "大坑9-10",
+        "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=1398018",
+        "gpxDownloads": 43,
+        "gpxNote": "同一步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描大坑九號／大坑9號／大坑9/10 等關鍵字清單約 160 條，次高僅 10 次；後續分頁遇限流未窮盡，此為掃描範圍內最高）；APP 路線頁查詢 GPX 下載，免費需登入",
+        "checkedAt": "2026-12-13"
+      }
     },
     {
       "number": 4,
@@ -172,7 +186,26 @@
           "checkedAt": "2026-12-12"
         }
       ],
-      "hikingbiji": null
+      "hikingbiji": {
+        "tasks": [
+          {
+            "name": "小百岳集起來",
+            "note": "東眼山為小百岳 #022，沿途抓寶石集徽章；官方 2026-11-06 公告尋寶任務延長至 2027 年，已下載離線任務者須重新下載",
+            "url": "https://hiking.biji.co/"
+          },
+          {
+            "name": "台灣百大必訪步道",
+            "note": "東眼山自導式步道為桃園 Top 1（8,609 票、全台百大前 20），同屬小百岳＆百大步道尋寶任務，延長至 2027 年",
+            "url": "https://hiking.biji.co/index.php?act=info&id=15830&q=news"
+          }
+        ],
+        "routeUrl": "https://hiking.biji.co/index.php?act=detail&id=228&q=trail",
+        "gpxTitle": "東眼山",
+        "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=11932",
+        "gpxDownloads": 128,
+        "gpxNote": "東眼山登頂環線 GPX 中挑下載次數最高者（查證 2026-12-13，掃描東眼山／東眼山自導式步道等關鍵字清單 11 頁約 220 條；東滿步道軌跡下載更高但非自導式主線，未選）；APP 路線頁查詢 GPX 下載，免費需登入",
+        "checkedAt": "2026-12-13"
+      }
     },
     {
       "number": 3,
@@ -263,7 +296,21 @@
           "checkedAt": "2026-12-12"
         }
       ],
-      "hikingbiji": null
+      "hikingbiji": {
+        "tasks": [
+          {
+            "name": "2026 臺北大縱走年度認證（鄰近任務，非虎山專屬）",
+            "note": "第 6 段中華科技大學至捷運麟光站經九五峰、拇指山，官方路線未列虎山親山步道，查無虎山專屬寶石點、不可僅走虎山取得第 6 段寶石；集滿 8 段 56 顆寶石，認證至 2026-12-31、兌換至 2027-01-15，獎勵證書＋毛巾＋徽章",
+            "url": "https://hiking.biji.co/"
+          }
+        ],
+        "routeUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=75",
+        "gpxTitle": "虎山親山步道",
+        "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=6668",
+        "gpxDownloads": 73,
+        "gpxNote": "純虎山步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描虎山／虎山親山步道／四獸山關鍵字清單多頁；四獸山縱走軌跡下載更高但非純虎山路線，未選）；APP 路線頁查詢 GPX 下載，免費需登入",
+        "checkedAt": "2026-12-13"
+      }
     },
     {
       "number": 2,
@@ -354,7 +401,21 @@
           "checkedAt": "2026-12-12"
         }
       ],
-      "hikingbiji": null
+      "hikingbiji": {
+        "tasks": [
+          {
+            "name": "臺灣百大必訪步道尋寶任務",
+            "note": "軍艦岩、丹鳳山親山步道為台北入選 Top 7，APP 沿途抓寶石、集滿台北市寶石解鎖線上成就徽章；官方公告延長至 2027 年底，已下載者須重新下載離線任務。未查得軍艦岩專屬任務，台北大縱走與微笑山線均不經此步道",
+            "url": "https://hiking.biji.co/index.php?id=186&q=minisite"
+          }
+        ],
+        "routeUrl": "https://hiking.biji.co/index.php?act=detail&id=74&q=trail",
+        "gpxTitle": "軍艦岩丹鳳山",
+        "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=1989",
+        "gpxDownloads": 109,
+        "gpxNote": "同一步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描軍艦岩／軍艦岩親山步道／軍艦岩丹鳳山等關鍵字清單約 9 頁逐筆比較，次高 94 次；清單約 2,000+ 筆未窮盡全部命名組合，此為掃描範圍內最高）；APP 路線頁查詢 GPX 下載，免費需登入",
+        "checkedAt": "2026-12-13"
+      }
     },
     {
       "number": 1,
