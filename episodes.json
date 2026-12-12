@@ -4,6 +4,96 @@
   "spotify": "https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh",
   "episodes": [
     {
+      "number": 5,
+      "slug": "episode-b9a74128-2026-12-12",
+      "title": "大坑九號步道：邊爬邊逛的台中市集山",
+      "description": "C爸與小晴走台中北屯大坑九號步道：三登山口與連走、農夫市集與沿途攤販、台中火車站與高鐵轉乘公車、Uber建議、下山芋圓仙草竹筍美食，登山小常識講登山鞋。笑聲由ElevenLabs生成。",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": 502,
+      "durationLabel": "8 分 22 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep05.mp3",
+      "county": "台中市",
+      "district": "北屯區",
+      "photos": [
+        {
+          "caption": "九號步道登山口的木階與「九號步道」招牌",
+          "sourceName": "飛天璇的口袋",
+          "sourceUrl": "https://flyblog.cc/darken-trail9/",
+          "url": "https://flyblog.cc/wp-content/uploads/2024/09/IMG_9221.jpg"
+        },
+        {
+          "caption": "林蔭間的木棧道，山友沿著繩索扶手緩步上行",
+          "sourceName": "Yuki's Life",
+          "sourceUrl": "https://yuki.tw/read-80524.html",
+          "url": "https://yuki.tw/wp-content/uploads/2023/04/20230401180658_85.jpg"
+        },
+        {
+          "caption": "觀景平台遠眺台中市景與層層山林",
+          "sourceName": "Yuki's Life",
+          "sourceUrl": "https://yuki.tw/read-80524.html",
+          "url": "https://yuki.tw/wp-content/uploads/2023/04/20230401180653_98.jpg"
+        },
+        {
+          "caption": "步道終點觀音亭景觀休憩平台",
+          "sourceName": "飛天璇的口袋",
+          "sourceUrl": "https://flyblog.cc/darken-trail9/",
+          "url": "https://flyblog.cc/wp-content/uploads/2025/01/no9-trail-13.jpg"
+        },
+        {
+          "caption": "登山口假日農夫市集，攤位沿途熱鬧開張",
+          "sourceName": "Yuki's Life",
+          "sourceUrl": "https://yuki.tw/read-80524.html",
+          "url": "https://yuki.tw/wp-content/uploads/2024/11/20250703201432_0_c46969.jpg"
+        }
+      ],
+      "youtube": [
+        {
+          "videoId": "OxmS8AvuffI",
+          "title": "台中最親子登山步道-大坑9號步道！根本是山上的菜市場！",
+          "channel": "一輪的運動日常eLun_fitnessTW",
+          "publishedAt": "2026-07-01",
+          "views": 71545,
+          "lang": "zh",
+          "tier": "strict",
+          "url": "https://www.youtube.com/watch?v=OxmS8AvuffI",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "videoId": "KRKxWttwCmc",
+          "title": "【親子車泊】停車場睡一晚，睡醒下車直接吃吃喝喝逛步道...",
+          "channel": "走走ZOU ZOU",
+          "publishedAt": "2026-10-15",
+          "views": 24042,
+          "lang": "zh",
+          "tier": "strict",
+          "url": "https://www.youtube.com/watch?v=KRKxWttwCmc",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "videoId": "4cLxtrhOb9w",
+          "title": "台中北屯大坑九號步道，是爬山還是逛老街，經典美食真的不要錯過，根本是長在山上的美食街，實測「五星級」散步路線！",
+          "channel": "Share享雜事",
+          "publishedAt": "2025-11-20",
+          "views": 164386,
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=4cLxtrhOb9w",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "videoId": "IIp6KgKb8aE",
+          "title": "TAICHUNG/Dakeng Scenic Area  (台中大坑風景區)",
+          "channel": "Taiwan Everything",
+          "publishedAt": "2023-04-06",
+          "views": 1667,
+          "lang": "en",
+          "tier": "en1000",
+          "url": "https://www.youtube.com/watch?v=IIp6KgKb8aE",
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
       "number": 4,
       "slug": "episode-367ca3bd-2026-12-11",
       "title": "東眼山步道：柳杉林裡的小百岳",
@@ -166,7 +256,7 @@
           "publishedAt": "2024-11-04",
           "views": 2337,
           "lang": "en",
-          "tier": "below",
+          "tier": "en1000",
           "url": "https://www.youtube.com/watch?v=EQ_ZUMvMIa8",
           "checkedAt": "2026-12-12"
         }
@@ -256,7 +346,7 @@
           "publishedAt": "2024-10-03",
           "views": 1257,
           "lang": "en",
-          "tier": "below",
+          "tier": "en1000",
           "url": "https://www.youtube.com/watch?v=0iyAwu5niZs",
           "checkedAt": "2026-12-12"
         }
@@ -340,14 +430,14 @@
           "checkedAt": "2026-12-12"
         },
         {
-          "videoId": "wYSKMMQSy3Q",
-          "title": "Why You Need to Hike Jiantanshan in Taipei",
-          "channel": "My Solo Vibes",
-          "publishedAt": "2026-10-02",
-          "views": 270,
+          "videoId": "aJEFZouhlmc",
+          "title": "TAIWAN DAYTRIP GUIDE 🇹🇼 DIY TO QINGTIANGANG, JIANTANSHAN TRAIL, CAFE & SHILIN MARKET",
+          "channel": "Doc Sammy",
+          "publishedAt": "2025-10-27",
+          "views": 12721,
           "lang": "en",
-          "tier": "below",
-          "url": "https://www.youtube.com/watch?v=wYSKMMQSy3Q",
+          "tier": "en1000",
+          "url": "https://www.youtube.com/watch?v=aJEFZouhlmc",
           "checkedAt": "2026-12-12"
         }
       ]
