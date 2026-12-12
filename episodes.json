@@ -91,7 +91,8 @@
           "url": "https://www.youtube.com/watch?v=IIp6KgKb8aE",
           "checkedAt": "2026-12-12"
         }
-      ]
+      ],
+      "hikingbiji": null
     },
     {
       "number": 4,
@@ -170,7 +171,8 @@
           "url": "https://www.youtube.com/watch?v=sKgegfDPy3o",
           "checkedAt": "2026-12-12"
         }
-      ]
+      ],
+      "hikingbiji": null
     },
     {
       "number": 3,
@@ -260,7 +262,8 @@
           "url": "https://www.youtube.com/watch?v=EQ_ZUMvMIa8",
           "checkedAt": "2026-12-12"
         }
-      ]
+      ],
+      "hikingbiji": null
     },
     {
       "number": 2,
@@ -350,7 +353,8 @@
           "url": "https://www.youtube.com/watch?v=0iyAwu5niZs",
           "checkedAt": "2026-12-12"
         }
-      ]
+      ],
+      "hikingbiji": null
     },
     {
       "number": 1,
@@ -440,7 +444,27 @@
           "url": "https://www.youtube.com/watch?v=aJEFZouhlmc",
           "checkedAt": "2026-12-12"
         }
-      ]
+      ],
+      "hikingbiji": {
+        "tasks": [
+          {
+            "name": "小百岳集起來",
+            "note": "劍潭山為小百岳 #009，沿途抓寶石集徽章（常態任務）",
+            "url": "https://hiking.biji.co/"
+          },
+          {
+            "name": "台北大縱走尋寶任務 第5段",
+            "note": "捷運劍潭站至碧山巖，老地方觀機平台為寶石／手拿牌點；2026 至 12/31，完成證書＋毛巾＋徽章；一次只能解一個任務",
+            "url": "https://hiking.biji.co/"
+          }
+        ],
+        "routeUrl": "https://hiking.biji.co/index.php?act=detail&id=34&q=trail",
+        "gpxTitle": "劍潭山親山步道",
+        "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=418484",
+        "gpxDownloads": 1173,
+        "gpxNote": "同一步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描健行筆記劍潭山 GPX 清單前 60 頁約 1,200 條）；APP 路線頁查詢 GPX 下載，免費需登入",
+        "checkedAt": "2026-12-13"
+      }
     }
   ]
 }
