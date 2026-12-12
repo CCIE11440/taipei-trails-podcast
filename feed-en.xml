@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Taiwan Trails with Papa C</title>
+    <link>https://ccie11440.github.io/taipei-trails-podcast/</link>
+    <language>en</language>
+    <description>One Taiwan trail every morning at 6:30 Taiwan time: how to get there, which trailhead to choose, post-hike food, scenery, history, difficulty, distance and elevation. Hosted by Papa C and Sunny. Website with episodes and transcripts: https://ccie11440.github.io/taipei-trails-podcast/ Host voices are AI-generated.</description>
+    <atom:link href="https://ccie11440.github.io/taipei-trails-podcast/feed-en.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>Papa C and Sunny</itunes:author>
+    <itunes:owner>
+      <itunes:name>Papa C</itunes:name>
+      <itunes:email>ccie11440@muse.ai</itunes:email>
+    </itunes:owner>
+    <itunes:email>ccie11440@muse.ai</itunes:email>
+    <itunes:image href="https://ccie11440.github.io/taipei-trails-podcast/cover.png"/>
+    <image>
+      <url>https://ccie11440.github.io/taipei-trails-podcast/cover.png</url>
+      <title>Taiwan Trails with Papa C</title>
+      <link>https://ccie11440.github.io/taipei-trails-podcast/</link>
+    </image>
+    <itunes:category text="Leisure">
+      <itunes:category text="Hobbies"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Dongyan Mountain: Cedar Cathedral, Ancient Fossils, and a Peach Smoothie Finish</title>
+      <description>Papa C, Sunny and guest Hui hike Dongyan Mountain in Fuxing, Taoyuan: trailheads, Japanese cedar forest, fossil and forestry history, Dongman Trail warning, post-hike food, trekking pole tips and brand chat.</description>
+      <pubDate>Sat, 12 Dec 2026 06:30:00 +0800</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/TaiwanTrails-Ep04-DongyanMountain-EN.mp3" length="13313790" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-en-04</guid>
+      <itunes:duration>00:13:50</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Tiger Mountain: Taipei One-Oh-One Views and a Hulin Street Feast</title>
+      <description>Papa C and Sunny hike Tiger Mountain in Taipei's Xinyi District: trailheads, the loop trail, Four Beasts history, Taipei 101 views, Hulin Street food, layering tips and hiking brand chat.</description>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0800</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/TaiwanTrails-Ep03-TigerMountain-EN.mp3" length="10315134" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-en-03</guid>
+      <itunes:duration>00:10:43</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Battleship Rock: Four Ways Up Beitou's Stone Warship</title>
+      <description>Papa C and Sunny hike Battleship Rock in Beitou, Taipei: four trailheads compared, MRT and bus access, Shipai night market food, and how to choose a hiking backpack.</description>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0800</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/TaiwanTrails-Ep02-BattleshipRock-EN.mp3" length="9454590" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-en-02</guid>
+      <itunes:duration>00:09:49</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Jiantan Mountain: Planes Above, Night Market Below</title>
+      <description>Papa C and Sunny hike Jiantan Mountain in Taipei: trailheads by Jiantan MRT Station, plane-spotting platforms, local history, Shilin Night Market food, and hiking basics.</description>
+      <pubDate>Thu, 10 Dec 2026 06:30:00 +0800</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/TaiwanTrails-Ep01-JiantanMountain-EN.mp3" length="8900862" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-en-01</guid>
+      <itunes:duration>00:09:15</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
