@@ -1,0 +1,147 @@
+{
+  "site": "https://ccie11440.github.io/taipei-trails-podcast/",
+  "feed": "https://ccie11440.github.io/taipei-trails-podcast/feed.xml",
+  "spotify": "https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh",
+  "episodes": [
+    {
+      "number": 4,
+      "slug": "episode-367ca3bd-2026-12-11",
+      "title": "東眼山步道：柳杉林裡的小百岳",
+      "description": "C爸、小晴與特別來賓阿慧走桃園復興東眼山：多個登山口怎麼選、柳杉林與化石歷史、東滿步道提醒、下山角板山與大溪美食，登山小常識講登山杖怎麼使用。",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": 772,
+      "durationLabel": "12 分 52 秒",
+      "audioUrl": "https://muse.ai/podcasts/media/1372987289222377/d44a3773-4ea0-4beb-9325-ef479580de2d/ep-b657659e-57de-4a74-85af-a5135ef0e91f.mp3",
+      "county": "桃園市",
+      "district": "復興區",
+      "photos": [
+        {
+          "caption": "自導式步道穿過高聳柳杉林",
+          "sourceName": "台灣山林悠遊網",
+          "sourceUrl": "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200003",
+          "url": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0200003/01_%E6%9D%B1%E7%9C%BC%E5%B1%B1_%E6%9D%B1%E7%9C%BC%E5%B1%B1%E6%9F%B3%E6%9D%89%E6%9E%97(%E8%87%AA%E5%B0%8E%E5%BC%8F%E6%AD%A5%E9%81%932).jpg"
+        },
+        {
+          "caption": "柳杉林間的石階與步道岔路",
+          "sourceName": "台灣山林悠遊網",
+          "sourceUrl": "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200003",
+          "url": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0200003/08_IMG_9865.JPG"
+        },
+        {
+          "caption": "森林知性步道的木棧道",
+          "sourceName": "CP值",
+          "sourceUrl": "https://cpok.tw/8268",
+          "url": "https://cpok.tw/wp-content/uploads/2021/03/2-3.jpg"
+        },
+        {
+          "caption": "雲霧繚繞的柳杉林，像走進仙境",
+          "sourceName": "Mobile01",
+          "sourceUrl": "https://www.mobile01.com/topicdetail.php?f=628&t=6430482",
+          "url": "https://attach.mobile01.com/attach/202108/mobile01-b824aad9cf6105ca8a94a32a3565e41f.jpg"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "slug": "episode-df9232f8-2026-12-11",
+      "title": "虎山親山步道：一零一一路陪你上山",
+      "description": "C爸與小晴走信義虎山：慈惠堂與奉天宮多個登山口怎麼選、虎山環之徑甲進乙出、四獸山歷史與虎山溪生態，下山到永春市場虎林街吃炸雞、麻油腰花與豆花，附登山笑話、品牌閒聊與洋蔥式穿衣小常識。",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": 574,
+      "durationLabel": "9 分 34 秒",
+      "audioUrl": "https://muse.ai/podcasts/media/1372987289222377/d44a3773-4ea0-4beb-9325-ef479580de2d/ep-a0cce9ab-19b1-4742-b6c7-31e97705f33a.mp3",
+      "county": "台北市",
+      "district": "信義區",
+      "photos": [
+        {
+          "caption": "虎山溪上的石拱橋，虎山步道打卡熱點",
+          "sourceName": "寶寶溫旅行親子生活",
+          "sourceUrl": "https://bobowin.blog/category/travel/hiking/page/2/",
+          "url": "https://bobowin.blog/wp-content/uploads/20191004104348_84.jpg"
+        },
+        {
+          "caption": "林蔭間的木棧梯，往真光禪寺爬升",
+          "sourceName": "Sweet Tina 樂在生活分享",
+          "sourceUrl": "https://tinalife.tw/blog/post/362024151",
+          "url": "https://tinalife.tw/wp-content/uploads/__pic_pimg_tw_sweettina2016_1632462829-583280771-g_jpg.jpg"
+        },
+        {
+          "caption": "虎山石階步道與木扶手",
+          "sourceName": "Sweet Tina 樂在生活分享",
+          "sourceUrl": "https://tinalife.tw/blog/post/362024151",
+          "url": "https://tinalife.tw/wp-content/uploads/__pic_pimg_tw_sweettina2016_1632462830-2280189479-g_jpg.jpg"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "slug": "episode-2ae4f6ef-2026-12-10",
+      "title": "軍艦岩親山步道：北投山頂的白色艦艇",
+      "description": "C爸與小晴帶你走北投軍艦岩親山步道：多個登山口怎麼選、甲進乙出走法、山頂三百六十度景觀、烏尖連峰歷史，下山再吃石牌商城夜市鍋貼與燒麻糬，還有登山笑話和選購背包小常識。",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": 595,
+      "durationLabel": "9 分 55 秒",
+      "audioUrl": "https://muse.ai/podcasts/media/1372987289222377/d44a3773-4ea0-4beb-9325-ef479580de2d/ep-1fac07a0-002b-4a4e-a733-1544050427d2.mp3",
+      "county": "台北市",
+      "district": "北投區",
+      "photos": [
+        {
+          "caption": "軍艦岩山頂的白色砂岩，遠看就像一艘艦艇",
+          "sourceName": "JAMIE慢森活",
+          "sourceUrl": "https://www.jsimplelife.com/taipei-trip-61/",
+          "url": "https://www.jsimplelife.com/wp-content/uploads/2025/06/R0001907.jpg"
+        },
+        {
+          "caption": "白色巨岩與大屯山群峰",
+          "sourceName": "JAMIE慢森活",
+          "sourceUrl": "https://www.jsimplelife.com/tag/%E5%8C%97%E6%8A%95%E6%99%AF%E9%BB%9E/",
+          "url": "https://www.jsimplelife.com/wp-content/uploads/2025/06/R0001902-840-800x420.jpg"
+        },
+        {
+          "caption": "仰望軍艦岩巨岩本體，形狀像軍艦艦首",
+          "sourceName": "Hikingbook",
+          "sourceUrl": "https://zh-tw.hikingbook.net/nora813121?ref=hike-card",
+          "url": "https://assets.hikingbook.net/users/k4qifzd99q0sqjrxkmutxqa/sztnii1ptii1wfpzyqgjjq/c16dc3a1-113d-4724-acd6-d70b88dc20e7.jpg"
+        }
+      ]
+    },
+    {
+      "number": 1,
+      "slug": "episode-dcd54e54-2026-12-10",
+      "title": "劍潭山親山步道：捷運站旁的小百岳",
+      "description": "C爸與小晴走士林劍潭山：多個登山口怎麼選、老地方觀機平台、劍潭傳說與歷史，下山再吃士林夜市，附登山笑話與半日郊山裝備飲水小常識。",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": 563,
+      "durationLabel": "9 分 23 秒",
+      "audioUrl": "https://muse.ai/podcasts/media/1372987289222377/d44a3773-4ea0-4beb-9325-ef479580de2d/ep-415cb7f3-6cda-494e-88a0-8964da2012e7.mp3",
+      "county": "台北市",
+      "district": "士林區",
+      "photos": [
+        {
+          "caption": "老地方觀機平台：看松山機場起降與台北 101",
+          "sourceName": "abic 愛貝客親子遊",
+          "sourceUrl": "https://www.abic.com.tw/place/nearbyPlaces/id/10487/page/19",
+          "url": "https://images.abic.com.tw/photoDB/post/1578549028.jpg"
+        },
+        {
+          "caption": "老地方平台遠眺台北市景",
+          "sourceName": "可大王愛旅行",
+          "sourceUrl": "https://myjourney.tw/jiantan-mountain-trail/",
+          "url": "https://myjourney.tw/wp-content/uploads/2025/11/IMG_E6493.jpg"
+        },
+        {
+          "caption": "老地方觀機平台的木平台與石碑",
+          "sourceName": "Matters 少年維特",
+          "sourceUrl": "https://matters.town/a/yn0il4g24s2o",
+          "url": "https://assets.matters.news/embed/944594b9-c34c-47da-ae05-32f3a23cd6fe.jpeg"
+        },
+        {
+          "caption": "稜線觀景平台，歇腳看山景與市景",
+          "sourceName": "遊山玩水園地（痞客邦）",
+          "sourceUrl": "https://lsg2023.pixnet.net/blog/posts/16196927144",
+          "url": "https://pimg.1px.tw/lsg2023/1763541480-3839275978-g.jpg"
+        }
+      ]
+    }
+  ]
+}
