@@ -62,7 +62,7 @@ footer{text-align:center;color:#7a6a4f;padding:24px 16px 40px;font-size:14px}
 <div class="hero-strip" style="background-image:url('https://bobowin.blog/wp-content/uploads/20191004104348_84.jpg')"></div>
 <div class="hero-strip" style="background-image:url('https://www.jsimplelife.com/wp-content/uploads/2025/06/R0001907.jpg')"></div>
 <div class="hero-strip" style="background-image:url('https://images.abic.com.tw/photoDB/post/1578549028.jpg')"></div>
-<div class="hero-logo"><img src="cover.png" alt="跟著C爸走步道 logo"><h1>跟著C爸走步道</h1><p>每天早上 6:30 一集 · 主持 C爸 × 小晴</p></div>
+<div class="hero-logo"><img id="hero-logo-img" src="cover.png" alt="跟著C爸走步道 logo"><h1 id="hero-title">跟著C爸走步道</h1><p id="hero-subtitle">每天早上 6:30 一集 · 主持 C爸 × 小晴</p></div>
 </header>
 <main>
 <div class="tabs lang-toggle"><button class="tab active" data-lang="zh">中文</button><button class="tab" data-lang="en">English</button></div>
@@ -575,6 +575,11 @@ document.querySelectorAll(".lang-toggle .tab").forEach(function(b){b.onclick=fun
   document.getElementById("zh-section").hidden=en;
   document.getElementById("en-section").hidden=!en;
   document.documentElement.lang=en?"en":"zh-Hant-TW";
+  var logo=document.getElementById("hero-logo-img");
+  logo.src=en?"cover-en.png":"cover.png";
+  logo.alt=en?"Taiwan Trails with Papa C logo":"跟著C爸走步道 logo";
+  document.getElementById("hero-title").textContent=en?"Taiwan Trails with Papa C":"跟著C爸走步道";
+  document.getElementById("hero-subtitle").textContent=en?"A new episode every morning at 6:30 Taiwan time · Hosted by Papa C × Sunny":"每天早上 6:30 一集 · 主持 C爸 × 小晴";
 }});
 var copyEn=document.getElementById("copybtn-en");
 if(copyEn)copyEn.onclick=function(){
