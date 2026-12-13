@@ -137,9 +137,11 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A6%95%E6%A8%B9%E4%B8%8B%E9%BA%B5%E9%A4%A8%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E6%96%87%E6%98%8C%E8%A1%97123%E8%99%9F"
           },
           {
-            "name": "美濃樓飲食店",
-            "desc": "芎林客家飲食店，乾粄條、炒粄條與鴨肉切塊配九層塔，米粉湯也受歡迎。",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%BE%8E%E6%BF%83%E6%A8%93%E9%A3%B2%E9%A3%9F%E5%BA%97%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E6%96%87%E6%98%8C%E8%A1%97214%E8%99%9F"
+            "name": "柴木屋珈琲",
+            "desc": "飛鳳山腳原木小木屋，紅酒燉牛肉與冰滴咖啡，下山放鬆喝一杯。",
+            "rating": 4.6,
+            "reviews": 326,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9F%B4%E6%9C%A8%E5%B1%8B%E7%8F%88%E7%90%B2%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89"
           },
           {
             "name": "一哥炊粉",
@@ -303,9 +305,11 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E4%B9%8B%E9%84%89%E9%A2%A8%E5%91%B3%E9%A4%90%E5%BB%B3%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B51%E8%99%9F"
           },
           {
-            "name": "龍莊烤乳豬",
-            "desc": "手工窯烤乳豬與煲仔飯，適合一群人慶功，烤乳豬建議預約。",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%8E%8A%E7%83%A4%E4%B9%B3%E8%B1%AC%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B51%E5%B7%B78%E5%BC%848-1%E8%99%9F"
+            "name": "東山棧甕缸雞",
+            "desc": "東山路一段380號，龍眼木甕缸雞皮脆肉多汁，適合一群人下山慶功合菜。",
+            "rating": 4.3,
+            "reviews": 10300,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E5%B1%B1%E6%A3%A7%20%E7%94%95%E7%BC%B8%E9%9B%9E%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5380%E8%99%9F"
           }
         ]
       }
@@ -421,11 +425,11 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%A7%92%E6%9D%BF%E5%B1%B1%E8%80%81%E5%BA%97%E5%AE%B6%E5%B0%8F%E5%90%83%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%BE%A9%E8%88%88%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF7%E8%99%9F"
           },
           {
-            "name": "角板山公園水蜜桃冰沙",
-            "desc": "中山路6號一帶，復興代表性水蜜桃冰沙，下山來一杯清涼消暑。",
-            "rating": 4.3,
-            "reviews": 59,
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%A7%92%E6%9D%BF%E5%B1%B1%E5%85%AC%E5%9C%92%E6%B0%B4%E8%9C%9C%E6%A1%83%E5%86%B0%E6%B2%99%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%BE%A9%E8%88%88%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF6%E8%99%9F"
+            "name": "和風創意豆腐酪",
+            "desc": "大溪和平路54號，豆香奶香的豆腐酪口感綿密Q彈，順路大溪老街的清爽甜點。",
+            "rating": 4.2,
+            "reviews": 375,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E9%A2%A8%E5%89%B5%E6%84%8F%E8%B1%86%E8%85%90%E9%85%AA%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80%E5%92%8C%E5%B9%B3%E8%B7%AF54%E8%99%9F"
           },
           {
             "name": "老阿伯現滷豆干",
