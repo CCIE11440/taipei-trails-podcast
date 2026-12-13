@@ -117,7 +117,53 @@
         "reviewsNote": "網友分享心得（最高點閱優先，作者／點閱／查證日期標示）",
         "reviewsUrl": "https://hiking.biji.co/index.php?q=review&act=trails&id=593&name=%E9%A3%9B%E9%B3%B3%E5%B1%B1%E3%80%81%E8%A7%80%E6%97%A5%E5%9D%AA%E5%8F%A4%E9%81%93&page=1"
       },
-      "foodMap": null
+      "foodMap": {
+        "checkedAt": "2026-12-13",
+        "area": "飛鳳山／芎林・竹東周邊",
+        "embedQuery": "芎林 美食 新竹縣芎林鄉文昌街",
+        "places": [
+          {
+            "name": "風情萬景咖啡",
+            "desc": "步道途中約2K處，戶外座位看山景、寵物友善；僅週六日07:00–17:00營業，平日公休。",
+            "rating": 4.3,
+            "reviews": 502,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A2%A8%E6%83%85%E8%90%AC%E6%99%AF%E5%92%96%E5%95%A1%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E7%8E%8B%E7%88%BA%E5%9D%9183-1%E8%99%9F"
+          },
+          {
+            "name": "榕樹下麵館",
+            "desc": "文昌街123號農會斜對面，餛飩湯米粉、豬頭肉配辣醬與炸臭豆腐。",
+            "rating": 4.0,
+            "reviews": 759,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A6%95%E6%A8%B9%E4%B8%8B%E9%BA%B5%E9%A4%A8%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E6%96%87%E6%98%8C%E8%A1%97123%E8%99%9F"
+          },
+          {
+            "name": "美濃樓飲食店",
+            "desc": "芎林客家飲食店，乾粄條、炒粄條與鴨肉切塊配九層塔，米粉湯也受歡迎。",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%BE%8E%E6%BF%83%E6%A8%93%E9%A3%B2%E9%A3%9F%E5%BA%97%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E6%96%87%E6%98%8C%E8%A1%97214%E8%99%9F"
+          },
+          {
+            "name": "一哥炊粉",
+            "desc": "石潭村福昌街621號，純米蒸炊米粉與滷小菜；只賣早上9點到下午1點，週日休息。",
+            "rating": 4.0,
+            "reviews": 913,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E5%93%A5%E7%82%8A%E7%B2%89%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E7%9F%B3%E6%BD%AD%E6%9D%91%E7%A6%8F%E6%98%8C%E8%A1%97621%E8%99%9F"
+          },
+          {
+            "name": "新美珍布丁蛋糕專賣店",
+            "desc": "文昌街40號，1956年老店，原味與黑糖布丁蛋糕適合當伴手禮。",
+            "rating": 4.4,
+            "reviews": 383,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%BE%8E%E7%8F%8D%E5%B8%83%E4%B8%81%E8%9B%8B%E7%B3%95%E5%B0%88%E8%B3%A3%E5%BA%97%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E6%96%87%E6%98%8C%E8%A1%9740%E8%99%9F"
+          },
+          {
+            "name": "莊記牛肉麵",
+            "desc": "竹東仁愛路248號中央市場旁，紅燒牛肉麵是順路竹東的代表選擇。",
+            "rating": 4.0,
+            "reviews": 5744,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8E%8A%E8%A8%98%E7%89%9B%E8%82%89%E9%BA%B5%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E6%9D%B1%E9%8E%AE%E4%BB%81%E6%84%9B%E8%B7%AF248%E8%99%9F"
+          }
+        ]
+      }
     },
     {
       "number": 5,
@@ -223,7 +269,46 @@
         "gpxNote": "同一步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描大坑九號／大坑9號／大坑9/10 等關鍵字清單約 160 條，次高僅 10 次；後續分頁遇限流未窮盡，此為掃描範圍內最高）；APP 路線頁查詢 GPX 下載，免費需登入",
         "checkedAt": "2026-12-13"
       },
-      "foodMap": null
+      "foodMap": {
+        "checkedAt": "2026-12-13",
+        "area": "大坑九號步道／東山路周邊",
+        "embedQuery": "大坑 美食 台中市北屯區東山路",
+        "places": [
+          {
+            "name": "東東芋圓創始店",
+            "desc": "1995年開業，芋圓綜合冰與熱芋圓紅豆湯，大坑下山必吃。",
+            "rating": 4.2,
+            "reviews": 9212,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%9D%B1%E8%8A%8B%E5%9C%93%E5%89%B5%E5%A7%8B%E5%BA%97%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B548-3%E8%99%9F"
+          },
+          {
+            "name": "老芋仔芋圓",
+            "desc": "綜合芋圓冰與芋頭西米露人氣高，假日要有排隊心理準備。",
+            "rating": 4.3,
+            "reviews": 10983,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%80%81%E8%8A%8B%E4%BB%94%E8%8A%8B%E5%9C%93%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5408-2%E8%99%9F"
+          },
+          {
+            "name": "新凍嫩仙草",
+            "desc": "大坑圓環旁，柴燒嫩仙草配芋圓，清爽不膩。",
+            "rating": 4.5,
+            "reviews": 1850,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%87%8D%E5%AB%A9%E4%BB%99%E8%8D%89%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B534%E8%99%9F"
+          },
+          {
+            "name": "竹之鄉風味餐廳",
+            "desc": "1983年老店，竹筒飯、焢筍與竹筍湯是大坑竹筍料理代表，週一二公休。",
+            "rating": 4.4,
+            "reviews": 1745,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E4%B9%8B%E9%84%89%E9%A2%A8%E5%91%B3%E9%A4%90%E5%BB%B3%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B51%E8%99%9F"
+          },
+          {
+            "name": "龍莊烤乳豬",
+            "desc": "手工窯烤乳豬與煲仔飯，適合一群人慶功，烤乳豬建議預約。",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%8E%8A%E7%83%A4%E4%B9%B3%E8%B1%AC%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B51%E5%B7%B78%E5%BC%848-1%E8%99%9F"
+          }
+        ]
+      }
     },
     {
       "number": 4,
@@ -323,7 +408,55 @@
         "gpxNote": "東眼山登頂環線 GPX 中挑下載次數最高者（查證 2026-12-13，掃描東眼山／東眼山自導式步道等關鍵字清單 11 頁約 220 條；東滿步道軌跡下載更高但非自導式主線，未選）；APP 路線頁查詢 GPX 下載，免費需登入",
         "checkedAt": "2026-12-13"
       },
-      "foodMap": null
+      "foodMap": {
+        "checkedAt": "2026-12-13",
+        "area": "東眼山／角板山・大溪・三峽順路美食",
+        "embedQuery": "角板山 美食 桃園市復興區",
+        "places": [
+          {
+            "name": "角板山老店家小吃",
+            "desc": "復興區中正路7號，山產、山菜、土雞與客家菜，適合一家人坐下來吃正餐。",
+            "rating": 4.1,
+            "reviews": 539,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%A7%92%E6%9D%BF%E5%B1%B1%E8%80%81%E5%BA%97%E5%AE%B6%E5%B0%8F%E5%90%83%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%BE%A9%E8%88%88%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF7%E8%99%9F"
+          },
+          {
+            "name": "角板山公園水蜜桃冰沙",
+            "desc": "中山路6號一帶，復興代表性水蜜桃冰沙，下山來一杯清涼消暑。",
+            "rating": 4.3,
+            "reviews": 59,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%A7%92%E6%9D%BF%E5%B1%B1%E5%85%AC%E5%9C%92%E6%B0%B4%E8%9C%9C%E6%A1%83%E5%86%B0%E6%B2%99%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%BE%A9%E8%88%88%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF6%E8%99%9F"
+          },
+          {
+            "name": "老阿伯現滷豆干",
+            "desc": "大溪老街中正路37號，現滷豆干與滷味假日常排隊，順路回家可繞。",
+            "rating": 4.0,
+            "reviews": 10565,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%80%81%E9%98%BF%E4%BC%AF%E7%8F%BE%E6%BB%B7%E8%B1%86%E5%B9%B2%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF37%E8%99%9F"
+          },
+          {
+            "name": "黃日香本店",
+            "desc": "大溪和平路56號，1924年老字號豆干，適合買伴手禮。",
+            "rating": 3.9,
+            "reviews": 449,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%BB%83%E6%97%A5%E9%A6%99%E6%9C%AC%E5%BA%97%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80%E5%92%8C%E5%B9%B3%E8%B7%AF56%E8%99%9F"
+          },
+          {
+            "name": "賴媽媽豆花 和平老街店",
+            "desc": "大溪和平路44號，鹹食吃完換甜豆花，行程收尾剛剛好。",
+            "rating": 4.4,
+            "reviews": 1416,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%B3%B4%E5%AA%BD%E5%AA%BD%E8%B1%86%E8%8A%B1%20%E5%92%8C%E5%B9%B3%E8%80%81%E8%A1%97%E5%BA%97%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80%E5%92%8C%E5%B9%B3%E8%B7%AF44%E8%99%9F"
+          },
+          {
+            "name": "金三峽牛角 老街店",
+            "desc": "三峽民權街43號，牛角麵包外酥內軟，買回家當隔天早餐。",
+            "rating": 4.1,
+            "reviews": 208,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E4%B8%89%E5%B3%BD%E7%89%9B%E8%A7%92%20%E8%80%81%E8%A1%97%E5%BA%97%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E5%B3%BD%E5%8D%80%E6%B0%91%E6%AC%8A%E8%A1%9743%E8%99%9F"
+          }
+        ]
+      }
     },
     {
       "number": 3,
@@ -443,7 +576,48 @@
         "reviewsNote": "查無虎山專屬官方寶石任務（鄰近臺北大縱走第6段官方路線未列虎山、不可僅走虎山取得寶石），依使用者指示改列健行筆記網友分享心得，最高點閱優先",
         "reviewsUrl": "https://hiking.biji.co/index.php?q=review&act=trails&id=75&name=%E8%99%8E%E5%B1%B1%E8%A6%AA%E5%B1%B1%E6%AD%A5%E9%81%93"
       },
-      "foodMap": null
+      "foodMap": {
+        "checkedAt": "2026-12-13",
+        "area": "虎山／永春虎林街周邊",
+        "embedQuery": "永春市場 虎林街 美食 台北市信義區",
+        "places": [
+          {
+            "name": "東加炸雞",
+            "desc": "虎林街108巷黃昏市場人氣攤，下午開賣常很快賣光，外酥內嫩。",
+            "rating": 3.9,
+            "reviews": 604,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E5%8A%A0%E7%82%B8%E9%9B%9E%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%99%8E%E6%9E%97%E8%A1%97108%E5%B7%B71%E8%99%9F"
+          },
+          {
+            "name": "施家麻油腰花",
+            "desc": "松山路540巷，麻油香濃、腰花處理乾淨，爬完山喝碗熱湯暖身。",
+            "rating": 4.2,
+            "reviews": 5841,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%96%BD%E5%AE%B6%E9%BA%BB%E6%B2%B9%E8%85%B0%E8%8A%B1%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%B1%B1%E8%B7%AF540%E5%B7%B7538-2%E8%99%9F"
+          },
+          {
+            "name": "專一豆花",
+            "desc": "虎林街74巷口古早味豆花，價格親民，適合當下山甜點。",
+            "rating": 4.2,
+            "reviews": 202,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B0%88%E4%B8%80%E8%B1%86%E8%8A%B1%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%99%8E%E6%9E%97%E8%A1%9774%E5%B7%B7"
+          },
+          {
+            "name": "山西蕃茄刀削麵",
+            "desc": "松山路317號，刀削麵有嚼勁，蕃茄湯頭酸甜開胃。",
+            "rating": 4.3,
+            "reviews": 309,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E8%A5%BF%E8%95%83%E8%8C%84%E5%88%80%E5%89%8A%E9%BA%B5%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%B1%B1%E8%B7%AF317%E8%99%9F"
+          },
+          {
+            "name": "燕山湯圓 永春店",
+            "desc": "虎林街108巷，鹹湯圓與甜湯圓都有，永春在地小吃。",
+            "rating": 4.0,
+            "reviews": 183,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%87%95%E5%B1%B1%E6%B9%AF%E5%9C%93%20%E6%B0%B8%E6%98%A5%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%99%8E%E6%9E%97%E8%A1%97108%E5%B7%B711%E8%99%9F"
+          }
+        ]
+      }
     },
     {
       "number": 2,
@@ -549,7 +723,55 @@
         "gpxNote": "同一步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描軍艦岩／軍艦岩親山步道／軍艦岩丹鳳山等關鍵字清單約 9 頁逐筆比較，次高 94 次；清單約 2,000+ 筆未窮盡全部命名組合，此為掃描範圍內最高）；APP 路線頁查詢 GPX 下載，免費需登入",
         "checkedAt": "2026-12-13"
       },
-      "foodMap": null
+      "foodMap": {
+        "checkedAt": "2026-12-13",
+        "area": "軍艦岩／石牌商城夜市周邊",
+        "embedQuery": "石牌商城夜市 美食 台北市北投區裕民一路",
+        "places": [
+          {
+            "name": "阿財鍋貼水餃專賣店",
+            "desc": "裕民一路40巷5號，韭黃鮮肉鍋貼底部金黃酥脆，配酸辣湯最對味。",
+            "rating": 3.7,
+            "reviews": 6140,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%B2%A1%E9%8D%8B%E8%B2%BC%E6%B0%B4%E9%A4%83%E5%B0%88%E8%B3%A3%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E8%A3%95%E6%B0%91%E4%B8%80%E8%B7%AF40%E5%B7%B75%E8%99%9F"
+          },
+          {
+            "name": "蕭記大餛飩",
+            "desc": "裕民一路40巷21號，大餛飩皮薄餡多，鹹湯圓與肉圓也受歡迎。",
+            "rating": 4.1,
+            "reviews": 2495,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%95%AD%E8%A8%98%E5%A4%A7%E9%A4%9B%E9%A3%A9%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E8%A3%95%E6%B0%91%E4%B8%80%E8%B7%AF40%E5%B7%B721%E8%99%9F"
+          },
+          {
+            "name": "台南滷三塊五花肉飯",
+            "desc": "石牌宵夜名店，五花肉滷得透亮入味，配白飯補充登山消耗；主要賣晚上。",
+            "rating": 4.1,
+            "reviews": 4559,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E6%BB%B7%E4%B8%89%E5%A1%8A%E4%BA%94%E8%8A%B1%E8%82%89%E9%A3%AF%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E6%89%BF%E5%BE%B7%E8%B7%AF%E4%B8%83%E6%AE%B5100%E8%99%9F"
+          },
+          {
+            "name": "傑克牛排",
+            "desc": "石牌商城夜市平價鐵板牛排，想大口吃肉補蛋白質選這家，用餐時間常排隊。",
+            "rating": 4.2,
+            "reviews": 2890,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%82%91%E5%85%8B%E7%89%9B%E6%8E%92%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E8%A3%95%E6%B0%91%E4%B8%80%E8%B7%AF29%E8%99%9F"
+          },
+          {
+            "name": "石牌彈芽麵",
+            "desc": "裕民一路40巷15號，石牌在地麵店，麵條彈牙，下山吃一碗剛剛好。",
+            "rating": 4.1,
+            "reviews": 3462,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E7%89%8C%E5%BD%88%E8%8A%BD%E9%BA%B5%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E8%A3%95%E6%B0%91%E4%B8%80%E8%B7%AF40%E5%B7%B715%E8%99%9F"
+          },
+          {
+            "name": "水龜伯古早味",
+            "desc": "石牌路二段75巷8號，黑糖燒麻糬、雙仙鬧奶與豆花料多實在，甜點收尾。",
+            "rating": 4.3,
+            "reviews": 8362,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E9%BE%9C%E4%BC%AF%E5%8F%A4%E6%97%A9%E5%91%B3%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E7%9F%B3%E7%89%8C%E8%B7%AF%E4%BA%8C%E6%AE%B575%E5%B7%B78%E8%99%9F"
+          }
+        ]
+      }
     },
     {
       "number": 1,
