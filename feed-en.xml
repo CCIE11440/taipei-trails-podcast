@@ -6,7 +6,7 @@
     <title>Taiwan Trails with Papa C</title>
     <link>https://ccie11440.github.io/taipei-trails-podcast/</link>
     <language>en</language>
-    <description>One Taiwan trail every morning at 6:30 Taiwan time: how to get there, which trailhead to choose, post-hike food, scenery, history, difficulty, distance and elevation. Hosted by Papa C and Sunny. Website with episodes and transcripts: https://ccie11440.github.io/taipei-trails-podcast/ Host voices are AI-generated. Laughter generated with ElevenLabs.</description>
+    <description>One Taiwan trail every morning at 6:30 Taiwan time: how to get there, which trailhead to choose, post-hike food, scenery, history, difficulty, distance and elevation. Hosted by Papa C and Sunny. Website with episodes, transcripts and post-hike food maps (5-6 places with ratings, review counts and Google Maps links): https://ccie11440.github.io/taipei-trails-podcast/ Host voices are AI-generated. Laughter generated with ElevenLabs.</description>
     <atom:link href="https://ccie11440.github.io/taipei-trails-podcast/feed-en.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Papa C and Sunny</itunes:author>
     <itunes:owner>
@@ -27,11 +27,11 @@
     <itunes:type>episodic</itunes:type>
     <item>
       <title>Feifeng Mountain: Qionglin's Small Peak and a Weekends-Only Cafe</title>
-      <description>Papa C, Sunny and guest Wen, a Hsinchu local who hikes Feifeng Mountain more than a dozen times a year, explore Feifeng Mountain in Qionglin, Hsinchu: small peak number twenty-seven, three routes and the Daiquan Hall trailhead, a century-old temple and Sunrise Pavilion, the weekends-only Fengqing Wanjing Coffee, bus and taxi transport, five Hakka food picks, and hat tips. Laughter generated with ElevenLabs.</description>
+      <description>Papa C, Sunny and real guest Wen hike Feifeng Mountain in Qionglin, Hsinchu: weekly local experience, up the 1800 route and down the 2800, Taipei 101 from Guanyiting, the renovated 900 meter platform, weekends-only cafe with seasonal green mango and kumquats, a hidden triangulation point by the water tower, transport with no direct bus, and post-hike food. Laughter generated with ElevenLabs.</description>
       <pubDate>Sun, 13 Dec 2026 06:30:00 +0800</pubDate>
-      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep06-en.mp3" length="14224205" type="audio/mpeg"/>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep06-en.mp3" length="9572813" type="audio/mpeg"/>
       <guid isPermaLink="false">ep-en-06</guid>
-      <itunes:duration>00:14:49</itunes:duration>
+      <itunes:duration>00:09:58</itunes:duration>
       <itunes:episode>6</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>
