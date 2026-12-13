@@ -169,13 +169,13 @@
     },
     {
       "number": 5,
-      "slug": "episode-b9a74128-2026-12-12-f6eaba4e",
+      "slug": "episode-b9a74128-2026-12-13",
       "title": "大坑九號步道：邊爬邊逛的台中市集山",
-      "description": "C爸與小晴走台中北屯大坑九號步道：三登山口與連走、農夫市集與沿途攤販、台中火車站與高鐵轉乘公車、Uber建議、下山芋圓仙草竹筍美食，登山小常識講登山鞋。笑聲由ElevenLabs生成。",
-      "publishedAt": "2026-12-12",
-      "durationSeconds": 497,
-      "durationLabel": "8 分 17 秒",
-      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep05.mp3",
+      "description": "C爸、小晴與真人特別來賓小蓮走台中北屯大坑九號：小蓮爬過二十多次，最喜歡九號市集可逛可買、坡度平緩全家人一起走，沿途木造觀景台與寧靜海觀音亭，早餐不要吃太飽，下山老芋仔芋圓配大坑口店口虱目魚丸伯、豬頭三炸粿蚵嗲，交通與Uber評估，登山鞋小常識。笑聲由ElevenLabs生成。",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": 561,
+      "durationLabel": "9 分 21 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep05-v2.mp3",
       "county": "台中市",
       "district": "北屯區",
       "photos": [
@@ -277,18 +277,32 @@
         "embedQuery": "大坑 美食 台中市北屯區東山路",
         "places": [
           {
+            "name": "老芋仔芋圓",
+            "desc": "真人來賓小蓮推薦：不太餓先吃老芋仔芋圓，綜合芋圓冰與芋頭西米露，假日排隊。",
+            "rating": 4.3,
+            "reviews": 10983,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%80%81%E8%8A%8B%E4%BB%94%E8%8A%8B%E5%9C%93%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5408-2%E8%99%9F"
+          },
+          {
+            "name": "大坑口 店口虱目魚丸伯",
+            "desc": "真人來賓小蓮推薦：不太餓配老芋仔芋圓一起吃，平價虱目魚丸湯聞名。",
+            "rating": 4.6,
+            "reviews": 272,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%9D%91%E5%8F%A3%20%E5%BA%97%E5%8F%A3%E8%99%B1%E7%9B%AE%E9%AD%9A%E4%B8%B8%E4%BC%AF%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5"
+          },
+          {
+            "name": "豬頭三 大坑炸粿蚵嗲",
+            "desc": "真人來賓小蓮推薦：比較餓或直接吃午餐選這家，現點現炸炸粿、蚵嗲是招牌。東山路二段96-8號。",
+            "rating": 3.9,
+            "reviews": 3720,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%B1%AC%E9%A0%AD%E4%B8%89%20%E5%A4%A7%E5%9D%91%E7%82%B8%E7%B2%BF%E8%9A%B5%E5%97%B2%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B596-8%E8%99%9F"
+          },
+          {
             "name": "東東芋圓創始店",
             "desc": "1995年開業，芋圓綜合冰與熱芋圓紅豆湯，大坑下山必吃。",
             "rating": 4.2,
             "reviews": 9212,
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%9D%B1%E8%8A%8B%E5%9C%93%E5%89%B5%E5%A7%8B%E5%BA%97%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B548-3%E8%99%9F"
-          },
-          {
-            "name": "老芋仔芋圓",
-            "desc": "綜合芋圓冰與芋頭西米露人氣高，假日要有排隊心理準備。",
-            "rating": 4.3,
-            "reviews": 10983,
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%80%81%E8%8A%8B%E4%BB%94%E8%8A%8B%E5%9C%93%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5408-2%E8%99%9F"
           },
           {
             "name": "新凍嫩仙草",
@@ -303,13 +317,6 @@
             "rating": 4.4,
             "reviews": 1745,
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E4%B9%8B%E9%84%89%E9%A2%A8%E5%91%B3%E9%A4%90%E5%BB%B3%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B51%E8%99%9F"
-          },
-          {
-            "name": "東山棧甕缸雞",
-            "desc": "東山路一段380號，龍眼木甕缸雞皮脆肉多汁，適合一群人下山慶功合菜。",
-            "rating": 4.3,
-            "reviews": 10300,
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E5%B1%B1%E6%A3%A7%20%E7%94%95%E7%BC%B8%E9%9B%9E%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5380%E8%99%9F"
           }
         ]
       }
