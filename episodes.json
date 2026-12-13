@@ -4,6 +4,157 @@
   "spotify": "https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh",
   "episodes": [
     {
+      "number": 7,
+      "slug": "101-538400ff-2026-12-13",
+      "title": "仙跡岩步道：景美牌樓上山，眺遠亭看101",
+      "description": "C爸、小晴與真人特別來賓阿華走台北文山景美仙跡岩：每月約一次的在地經驗、早上跟老公約一個半小時、兩次上山看101跨年煙火、景興路牌樓、仙跡岩廟、眺遠亭、油桐花平台、隨性走法、下山景後街無名早餐與景美美食、Gaia GPS離線地圖、襪子小常識。跟著C爸走步道，每天早上6:30一集，歡迎分享！官網 https://ccie11440.github.io/taipei-trails-podcast/ 笑聲由ElevenLabs生成。",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": 595,
+      "durationLabel": "9 分 55 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep07.mp3",
+      "county": "台北市",
+      "district": "文山區",
+      "photos": [
+        {
+          "caption": "石刻「破曉登山好處多」",
+          "sourceName": "仁 2026-12-13 實地拍攝",
+          "sourceUrl": "https://ccie11440.github.io/taipei-trails-podcast/",
+          "url": "https://ccie11440.github.io/taipei-trails-podcast/images/ep07/ep07-01.jpg"
+        },
+        {
+          "caption": "仙巖廟石階",
+          "sourceName": "仁 2026-12-13 實地拍攝",
+          "sourceUrl": "https://ccie11440.github.io/taipei-trails-podcast/",
+          "url": "https://ccie11440.github.io/taipei-trails-podcast/images/ep07/ep07-02.jpg"
+        },
+        {
+          "caption": "景美、新店到台北盆地全景，右側遠處101",
+          "sourceName": "仁 2026-12-13 實地拍攝",
+          "sourceUrl": "https://ccie11440.github.io/taipei-trails-podcast/",
+          "url": "https://ccie11440.github.io/taipei-trails-podcast/images/ep07/ep07-03.jpg"
+        },
+        {
+          "caption": "綠蔭步道石板路與蕨類",
+          "sourceName": "仁 2026-12-13 實地拍攝",
+          "sourceUrl": "https://ccie11440.github.io/taipei-trails-podcast/",
+          "url": "https://ccie11440.github.io/taipei-trails-podcast/images/ep07/ep07-04.jpg"
+        },
+        {
+          "caption": "芒草前景、市區與101（宣傳首選）",
+          "sourceName": "仁 2026-12-13 實地拍攝",
+          "sourceUrl": "https://ccie11440.github.io/taipei-trails-podcast/",
+          "url": "https://ccie11440.github.io/taipei-trails-podcast/images/ep07/ep07-05.jpg"
+        }
+      ],
+      "youtube": [
+        {
+          "videoId": "Zx6pAoll-cI",
+          "title": "景美站下車6分鐘｜仙跡岩步道親民好走｜鵝媽媽鵝肉切仔麵",
+          "channel": "雄哥騎旅 Rafael Lee",
+          "publishedAt": "2026-11-14",
+          "views": 6070,
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=Zx6pAoll-cI",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "videoId": "KZgA80ZazJU",
+          "title": "《賈文青比你愛台灣》臺北市文山區（上）：仙跡岩傳說篇篇，指南宮仙氣飄飄，還可以收集十二生肖！",
+          "channel": "賈文青比你愛臺灣",
+          "publishedAt": "2025-03-07",
+          "views": 28911,
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=KZgA80ZazJU",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "videoId": "5J1LEzHeHpI",
+          "title": "搭捷運登山趣 景美 仙跡岩登山步道ep181『景美捷運站出發!仙跡岩步道20分鐘輕鬆登頂,溪子口山(景美山),蟾蜍山,很棒的觀景平台及涼亭,展望極佳!仙跡巖,集應廟拜拜』",
+          "channel": "CHIEN YU 我在路上",
+          "publishedAt": "2025-01-07",
+          "views": 5836,
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=5J1LEzHeHpI",
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "hikingbiji": {
+        "tasks": [],
+        "reviewsNote": "查無仙跡岩專屬官方任務（2026-12-14 查證），改列健行筆記網友分享最高點閱 2 篇；GPX 下載次數公開頁未顯示，無法挑最高者，不推測，請進路線頁查看相關 GPX（免費需登入）。",
+        "reviews": [
+          {
+            "title": "【台北-景美】【仙跡岩親山步道】 山不在高，有仙人傳說則靈",
+            "author": "Aiven Li",
+            "views": 20121,
+            "url": "https://hiking.biji.co/index.php?q=review&act=info&review_id=12756",
+            "checkedAt": "2026-12-14"
+          },
+          {
+            "title": "在都市叢林裡尋幽訪勝─景美仙跡岩",
+            "author": "歐陽良俊",
+            "views": 13315,
+            "url": "https://hiking.biji.co/index.php?q=review&act=info&review_id=10858",
+            "checkedAt": "2026-12-14"
+          }
+        ],
+        "reviewsUrl": "https://hiking.biji.co/index.php?q=review&act=trails&id=49&name=%E4%BB%99%E8%B7%A1%E5%B2%A9%E6%AD%A5%E9%81%93",
+        "routeUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=49",
+        "checkedAt": "2026-12-14"
+      },
+      "foodMap": {
+        "checkedAt": "2026-12-13",
+        "area": "景美／萬隆周邊",
+        "embedQuery": "景美美食 台北市文山區景後街",
+        "places": [
+          {
+            "name": "景後街無名早餐店",
+            "desc": "真人來賓阿華推薦：蛋餅表皮酥脆鐵板煎、豆漿、蘿蔔糕；店名對應待確認，口播不硬套地址。",
+            "rating": 3.9,
+            "reviews": 111,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%99%AF%E5%BE%8C%E8%A1%97%E6%97%A9%E9%BB%9E%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80"
+          },
+          {
+            "name": "阿枝米粉湯",
+            "desc": "真人來賓阿華推薦：景美市場裡的中式麵館，米粉湯配小菜。",
+            "rating": 4.1,
+            "reviews": 415,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%9E%9D%E7%B1%B3%E7%B2%89%E6%B9%AF%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E7%BE%8E%E8%A1%97113%E8%99%9F"
+          },
+          {
+            "name": "鵝媽媽鵝肉切仔麵",
+            "desc": "真人來賓阿華推薦：午晚餐鵝肉切仔麵，景美在地老味道。",
+            "rating": 4.2,
+            "reviews": 1099,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%B5%9D%E5%AA%BD%E5%AA%BD%E9%B5%9D%E8%82%89%E5%88%87%E4%BB%94%E9%BA%B5%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E5%BE%8C%E8%A1%97129%E8%99%9F"
+          },
+          {
+            "name": "MINT PASTA 綠薄荷麵食坊",
+            "desc": "真人來賓阿華推薦：想換口味吃義大利麵時的選擇。",
+            "rating": 4.4,
+            "reviews": 5143,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%B6%A0%E8%96%84%E8%8D%B7%E9%BA%B5%E9%A3%9F%E5%9D%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E8%88%88%E8%B7%AF274%E4%B9%8B2%E8%99%9F"
+          },
+          {
+            "name": "ConfitRémi 黑米",
+            "desc": "真人來賓阿華推薦：萬隆附近慢慢吃一頓。",
+            "rating": 4.5,
+            "reviews": 2578,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%BB%91%E7%B1%B3%20ConfitR%C3%A9mi%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E7%BE%85%E6%96%AF%E7%A6%8F%E8%B7%AF%E4%BA%94%E6%AE%B5269%E5%B7%B716%E8%99%9F"
+          },
+          {
+            "name": "東京廚房",
+            "desc": "真人來賓阿華推薦：萬隆附近午晚餐選擇。",
+            "rating": 4.8,
+            "reviews": 771,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E5%BB%9A%E6%88%BF%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E8%8F%AF%E8%A1%9724%E8%99%9F"
+          }
+        ]
+      }
+    },
+    {
       "number": 6,
       "slug": "episode-6fabf6bd-2026-12-13-759258e1",
       "title": "飛鳳山步道：芎林小百岳與假日限定咖啡",
