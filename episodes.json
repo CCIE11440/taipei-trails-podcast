@@ -116,7 +116,8 @@
         ],
         "reviewsNote": "網友分享心得（最高點閱優先，作者／點閱／查證日期標示）",
         "reviewsUrl": "https://hiking.biji.co/index.php?q=review&act=trails&id=593&name=%E9%A3%9B%E9%B3%B3%E5%B1%B1%E3%80%81%E8%A7%80%E6%97%A5%E5%9D%AA%E5%8F%A4%E9%81%93&page=1"
-      }
+      },
+      "foodMap": null
     },
     {
       "number": 5,
@@ -221,7 +222,8 @@
         "gpxDownloads": 43,
         "gpxNote": "同一步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描大坑九號／大坑9號／大坑9/10 等關鍵字清單約 160 條，次高僅 10 次；後續分頁遇限流未窮盡，此為掃描範圍內最高）；APP 路線頁查詢 GPX 下載，免費需登入",
         "checkedAt": "2026-12-13"
-      }
+      },
+      "foodMap": null
     },
     {
       "number": 4,
@@ -320,7 +322,8 @@
         "gpxDownloads": 128,
         "gpxNote": "東眼山登頂環線 GPX 中挑下載次數最高者（查證 2026-12-13，掃描東眼山／東眼山自導式步道等關鍵字清單 11 頁約 220 條；東滿步道軌跡下載更高但非自導式主線，未選）；APP 路線頁查詢 GPX 下載，免費需登入",
         "checkedAt": "2026-12-13"
-      }
+      },
+      "foodMap": null
     },
     {
       "number": 3,
@@ -439,7 +442,8 @@
         ],
         "reviewsNote": "查無虎山專屬官方寶石任務（鄰近臺北大縱走第6段官方路線未列虎山、不可僅走虎山取得寶石），依使用者指示改列健行筆記網友分享心得，最高點閱優先",
         "reviewsUrl": "https://hiking.biji.co/index.php?q=review&act=trails&id=75&name=%E8%99%8E%E5%B1%B1%E8%A6%AA%E5%B1%B1%E6%AD%A5%E9%81%93"
-      }
+      },
+      "foodMap": null
     },
     {
       "number": 2,
@@ -544,7 +548,8 @@
         "gpxDownloads": 109,
         "gpxNote": "同一步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描軍艦岩／軍艦岩親山步道／軍艦岩丹鳳山等關鍵字清單約 9 頁逐筆比較，次高 94 次；清單約 2,000+ 筆未窮盡全部命名組合，此為掃描範圍內最高）；APP 路線頁查詢 GPX 下載，免費需登入",
         "checkedAt": "2026-12-13"
-      }
+      },
+      "foodMap": null
     },
     {
       "number": 1,
@@ -654,6 +659,55 @@
         "gpxDownloads": 1173,
         "gpxNote": "同一步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描健行筆記劍潭山 GPX 清單前 60 頁約 1,200 條）；APP 路線頁查詢 GPX 下載，免費需登入",
         "checkedAt": "2026-12-13"
+      },
+      "foodMap": {
+        "checkedAt": "2026-12-13",
+        "area": "劍潭山／士林夜市周邊",
+        "embedQuery": "士林夜市 美食 台北市士林區",
+        "places": [
+          {
+            "name": "鍾原上海生煎包",
+            "desc": "士林夜市必比登生煎包，肉包菜包都熱門，下山先來一盤。",
+            "rating": 4.3,
+            "reviews": 1674,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%8D%BE%E5%8E%9F%E4%B8%8A%E6%B5%B7%E7%94%9F%E7%85%8E%E5%8C%85%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+          },
+          {
+            "name": "好朋友涼麵",
+            "desc": "必比登涼麵，麻醬加榨菜與檸檬，敢吃辣加辣更過癮。",
+            "rating": 4.1,
+            "reviews": 1711,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E6%9C%8B%E5%8F%8B%E6%B6%BC%E9%BA%B5%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+          },
+          {
+            "name": "辛發亭冰品名店",
+            "desc": "老字號冰品，爬完山來碗雪片冰消暑。",
+            "rating": 4.0,
+            "reviews": 2381,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%BE%9B%E7%99%BC%E4%BA%AD%E5%86%B0%E5%93%81%E5%90%8D%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+          },
+          {
+            "name": "王艇長酢醬麵",
+            "desc": "劍潭站旁麵店，酢醬麵份量實在，登山後補碳水首選。",
+            "rating": 4.5,
+            "reviews": 2080,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%8E%8B%E8%89%87%E9%95%B7%E9%85%A2%E9%86%AC%E9%BA%B5%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+          },
+          {
+            "name": "鵝肉川-劍潭總店",
+            "desc": "劍潭站步行約3分鐘，鵝肉與台式小吃，適合多人合菜。",
+            "rating": 4.1,
+            "reviews": 1889,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%B5%9D%E8%82%89%E5%B7%9D-%E5%8A%8D%E6%BD%AD%E7%B8%BD%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+          },
+          {
+            "name": "隱家拉麵 士林店",
+            "desc": "士林人氣拉麵，湯頭濃郁，假日要有排隊心理準備。",
+            "rating": 4.4,
+            "reviews": 3686,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%9A%B1%E5%AE%B6%E6%8B%89%E9%BA%B5%20%E5%A3%AB%E6%9E%97%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+          }
+        ]
       }
     }
   ]
