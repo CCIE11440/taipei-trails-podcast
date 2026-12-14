@@ -19,8 +19,9 @@ details{margin-top:8px}summary{color:#9fc1ff;cursor:pointer}
 <div class="tabs"><button id="tabC" class="on" onclick="show('c')">🎟 電影訂票</button><button id="tabS" onclick="show('s')">📺 線上影劇搜尋</button></div>
 <section id="secC">
 <div class="sub" id="snapInfo"></div>
-<select id="cinemaSel" onchange="render()"></select>
-<select id="dateSel" onchange="render()"></select>
+<label class="sub" for="cinemaSel">戲院</label><select id="cinemaSel" onchange="render()"></select>
+<label class="sub" for="movieSel">可訂票電影</label><select id="movieSel" onchange="render()"></select>
+<label class="sub" for="dateSel">日期</label><select id="dateSel" onchange="render()"></select>
 <div id="cinemaInfo"></div><div id="list"></div>
 </section>
 <section id="secS" style="display:none">
@@ -35,21 +36,25 @@ const D={"cinemas": [{"address": "台北市南港區經貿二路131號5樓（南
 const $=id=>document.getElementById(id);
 function show(x){$('secC').style.display=x=='c'?'':'none';$('secS').style.display=x=='s'?'':'none';$('tabC').className=x=='c'?'on':'';$('tabS').className=x=='s'?'on':''}
 $('snapInfo').textContent='場次快照日期：'+(D.asOf||'').slice(0,10)+'（來源：場次通 twshowtimes、開眼電影網 atmovies）；快照之後的異動以官方訂票頁為準。';
-$('cinemaSel').innerHTML=D.cinemas.map(c=>`<option value="${c.id}">${c.name}</option>`).join('');
+$('cinemaSel').innerHTML='<option value="">全部戲院</option>'+D.cinemas.map(c=>`<option value="${c.id}">${c.name}</option>`).join('');
+const movieTitles=[...new Set(D.entries.map(e=>e.title))].sort((a,b)=>a.localeCompare(b,'zh-Hant'));
+$('movieSel').innerHTML='<option value="">全部電影（'+movieTitles.length+' 部可訂票）</option>'+movieTitles.map(t=>`<option value="${t.replace(/"/g,'&quot;')}">${t}</option>`).join('');
 $('dateSel').innerHTML=D.dates.map(d=>`<option>${d}</option>`).join('');
+$('cinemaSel').value=D.cinemas[0].id;
 const movieBy={};D.movies.forEach(m=>movieBy[m.title]=m);
 function ytId(u){if(!u)return null;let m=u.match(/[?&]v=([\w-]{6,})/)||u.match(/youtu\.be\/([\w-]{6,})/)||u.match(/shorts\/([\w-]{6,})/);return m?m[1]:null}
 function render(){
- const c=D.cinemas.find(x=>x.id==$('cinemaSel').value),date=$('dateSel').value;
- $('cinemaInfo').innerHTML=`<div class="card"><h3>${c.name}</h3><div class="meta">${c.address}<br>${c.phone}・${c.features}</div><a class="btn" target="_blank" href="${c.bookingUrl}">官方訂票／即時場次</a></div>`;
- const es=D.entries.filter(e=>e.cinemaId==c.id&&e.date==date);
- $('list').innerHTML=es.length?es.map(e=>{const m=movieBy[e.title]||{};const vid=ytId(m.trailerUrl);
-  return `<div class="card"><div class="movie">${m.posterUrl?`<img class="poster" loading="lazy" alt="${e.title} 海報" src="${m.posterUrl}" onerror="this.outerHTML='<div class=poster-fallback>🎬</div>'">`:'<div class="poster-fallback">🎬</div>'}<div class="movie-body"><h3>${e.title}</h3><div class="meta">${e.rating||''}${e.runtimeMin?'・'+e.runtimeMin+' 分鐘':''}${m.releaseDate?'・上映 '+m.releaseDate:''}${m.castText?'・'+m.castText:''}</div>`+
+ const c=D.cinemas.find(x=>x.id==$('cinemaSel').value),date=$('dateSel').value,movie=$('movieSel').value;
+ $('cinemaInfo').innerHTML=(movie?`<div class="card"><h3>🎬 ${movie}</h3><div class="meta">快照內共 ${D.entries.filter(e=>e.title==movie&&(!c||e.cinemaId==c.id)).length} 個戲院／日期場次組合（選「全部戲院」看各戲院，日期選單在選電影時不限制）。</div></div>`:'')+(c?`<div class="card"><h3>${c.name}</h3><div class="meta">${c.address}<br>${c.phone}・${c.features}</div><a class="btn" target="_blank" href="${c.bookingUrl}">官方訂票／即時場次</a></div>`:'');
+ const es=D.entries.filter(e=>(!c||e.cinemaId==c.id)&&(movie?e.title==movie:e.date==date))
+   .sort((a,b)=>movie?(a.date.localeCompare(b.date)||a.cinemaId.localeCompare(b.cinemaId)):a.title.localeCompare(b.title,'zh-Hant'));
+ $('list').innerHTML=es.length?es.map(e=>{const m=movieBy[e.title]||{};const vid=ytId(m.trailerUrl);const ec=D.cinemas.find(x=>x.id==e.cinemaId)||{};
+  return `<div class="card"><div class="movie">${m.posterUrl?`<img class="poster" loading="lazy" alt="${e.title} 海報" src="${m.posterUrl}" onerror="this.outerHTML='<div class=poster-fallback>🎬</div>'">`:'<div class="poster-fallback">🎬</div>'}<div class="movie-body"><h3>${e.title}</h3><div class="meta">📍 ${ec.name||''}・${e.date}</div><div class="meta">${e.rating||''}${e.runtimeMin?'・'+e.runtimeMin+' 分鐘':''}${m.releaseDate?'・上映 '+m.releaseDate:''}${m.castText?'・'+m.castText:''}</div>`+
   e.versions.map(v=>`<div class="meta">${v.version}</div><div class="times">${v.times.map(t=>`<span>${t}</span>`).join('')}</div>`).join('')+
   (m.synopsis?`<details><summary>劇情簡介</summary><div class="meta">${m.synopsis}…</div></details>`:'')+
   (vid?`<details><summary>▶ 預告片</summary><iframe loading="lazy" allowfullscreen src="https://www.youtube.com/embed/${vid}"></iframe></details>`:'')+
-  `<br><a class="btn" target="_blank" href="${c.bookingUrl}">到官方訂票</a></div></div></div>`}).join('')
- :'<div class="card">這天快照裡沒有場次，請點上方官方訂票查即時場次。</div>';
+  `<br><a class="btn" target="_blank" href="${ec.bookingUrl}">到官方訂票</a></div></div></div>`}).join('')
+ :'<div class="card">這個組合（戲院／電影／日期）在快照裡沒有場次，換個電影或日期，或點官方訂票查即時場次。</div>';
 }
 const PLATFORMS=[
  ['Netflix',q=>'https://www.netflix.com/search?q='+q],
