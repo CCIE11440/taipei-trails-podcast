@@ -4,6 +4,158 @@
   "spotify": "https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh",
   "episodes": [
     {
+      "number": 8,
+      "slug": "episode-e68cca12-2026-12-14",
+      "title": "宜蘭抹茶山聖母登山步道：通天橋後一點六公里的綠色山稜",
+      "description": "C爸與小晴爬宜蘭礁溪抹茶山（聖母登山步道）：五峰旗停車場單程5.6公里、來回約11.2公里5到7小時，通天橋後1.6公里陡上，三角崙山小百岳第83號；台鐵礁溪站轉台灣好行綠11A、末班車與計程車備案，巴瑞士修士與1980年聖母顯靈傳說，礁溪美食柯氏蔥油餅、白水豆花、拾松、櫻桃谷、奕順軒，壓力褲小常識。節目聲音由AI生成，笑聲由ElevenLabs生成。官網 https://ccie11440.github.io/taipei-trails-podcast/",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": 699,
+      "durationLabel": "11 分 39 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep08.mp3",
+      "county": "宜蘭縣",
+      "district": "礁溪鄉",
+      "photos": [
+        {
+          "caption": "抹茶山翠綠山稜與觀景平台",
+          "sourceName": "輕旅行（travel.yam.com）",
+          "sourceUrl": "https://travel.yam.com/article/129326",
+          "url": "https://pic.pimg.tw/ajs0414/1664345650-2002703704-g_l.jpg"
+        },
+        {
+          "caption": "聖母登山步道陡上階梯",
+          "sourceName": "輕旅行（travel.yam.com）",
+          "sourceUrl": "https://travel.yam.com/article/129326",
+          "url": "https://pic.pimg.tw/ajs0414/1664345585-3273195393-g_l.jpg"
+        },
+        {
+          "caption": "稜線箭竹林與風衝矮林",
+          "sourceName": "輕旅行（travel.yam.com）",
+          "sourceUrl": "https://travel.yam.com/article/129326",
+          "url": "https://pic.pimg.tw/ajs0414/1664345600-1052158688-g_l.jpg"
+        },
+        {
+          "caption": "觀景平台與聖母山莊",
+          "sourceName": "輕旅行（travel.yam.com）",
+          "sourceUrl": "https://travel.yam.com/article/129326",
+          "url": "https://pic.pimg.tw/ajs0414/1664345639-2703731510-g_l.jpg"
+        },
+        {
+          "caption": "抹茶山攻略封面",
+          "sourceName": "Luna Life 旅食慢活筆記",
+          "sourceUrl": "https://lunalife.day/matcha-mountain-guide/",
+          "url": "https://lunalife.day/wp-content/uploads/2026/11/matcha-mountain-cover-v2.png"
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "抹茶山攻略｜聖母登山步道路線、時間、停車、裝備一次看（新手必讀）",
+          "sourceName": "Luna Life 旅食慢活筆記",
+          "url": "https://lunalife.day/matcha-mountain-guide/",
+          "image": "https://lunalife.day/wp-content/uploads/2026/11/matcha-mountain-cover-v2.png"
+        },
+        {
+          "title": "宜蘭｜抹茶山：健行聖母登山步道，欣賞如抹茶般的翠綠山頭",
+          "sourceName": "輕旅行",
+          "url": "https://travel.yam.com/article/129326",
+          "image": "https://pic.pimg.tw/ajs0414/1664345650-2002703704-g_l.jpg"
+        },
+        {
+          "title": "抹茶山+聖母山莊登山步道攻略 上山時間+難度+IG拍攝角度",
+          "sourceName": "阿一一之食意旅遊",
+          "url": "https://paulyear.com/matcha-mountain/"
+        }
+      ],
+      "spotifyUrl": "",
+      "youtube": [
+        {
+          "videoId": "MJW6gMev97g",
+          "title": "重新開放抹茶山聖母登山步道，全新開放五峰旗溫泉泡腳池",
+          "channel": "YouTube",
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=MJW6gMev97g",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "videoId": "ydjxyLKPxLs",
+          "title": "搭1572首都客運 宜蘭 礁溪 抹茶山 ep279 朝聖之路 聖母登山步道",
+          "channel": "YouTube",
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=ydjxyLKPxLs",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "videoId": "PGrrp7GBJbc",
+          "title": "宜蘭礁溪爬抹茶山泡溫泉小旅行",
+          "channel": "阿一一之食意旅遊",
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=PGrrp7GBJbc",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "videoId": "N0CMSxAqTEs",
+          "title": "Matcha Mountain Hike in Yilan",
+          "channel": "Unlocking Taiwan",
+          "lang": "en",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=N0CMSxAqTEs",
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "hikingbiji": {
+        "checkedAt": "2026-12-14",
+        "tasks": [],
+        "reviewsNote": "聖母登山步道鄰近三角崙山為小百岳第83號（2026-12-14查證）；健行筆記路線頁 id=382，心得與GPX下載次數公開頁本次未能讀取（404），不推測數字，請進路線頁查看離線地圖與相關GPX（免費需登入）。",
+        "routeUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=382",
+        "reviewsUrl": "https://hiking.biji.co/index.php?q=review&act=trails&id=382",
+        "reviews": []
+      },
+      "foodMap": {
+        "checkedAt": "2026-12-14",
+        "area": "礁溪市區",
+        "embedQuery": "礁溪美食 宜蘭縣礁溪鄉",
+        "places": [
+          {
+            "name": "柯氏蔥油餅",
+            "desc": "半煎半炸外酥內Q，加蛋刷醬撒三星蔥，趁熱吃；週三休息。",
+            "rating": 4.2,
+            "reviews": 19294,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9F%AF%E6%B0%8F%E8%94%A5%E6%B2%B9%E9%A4%85%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E7%A4%81%E6%BA%AA%E8%B7%AF%E5%9B%9B%E6%AE%B5128%E8%99%9F"
+          },
+          {
+            "name": "白水豆花（宜蘭礁溪創始店）",
+            "desc": "鹽滷豆花，麥芽糖花生粉圓豆花灑花生粉與香菜；週三週四休息。",
+            "rating": 3.8,
+            "reviews": 4046,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E6%B0%B4%E8%B1%86%E8%8A%B1%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E5%BE%B7%E9%99%BD%E8%B7%AF68%E8%99%9F"
+          },
+          {
+            "name": "拾松辦桌小吃－礁溪",
+            "desc": "宜蘭辦桌菜小份量，西魯肉加麵、糕渣、五味小章魚。",
+            "rating": 4.4,
+            "reviews": 1691,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%8B%BE%E6%9D%BE%E8%BE%A6%E6%A1%8C%E5%B0%8F%E5%90%83%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E5%A5%87%E5%B3%B0%E8%A1%9736%E8%99%9F"
+          },
+          {
+            "name": "礁溪庄櫻桃谷",
+            "desc": "桌邊片鴨，櫻桃愛大米、片皮鴨，適合多人分食。",
+            "rating": 4.3,
+            "reviews": 10621,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%81%E6%BA%AA%E5%BA%84%E6%AB%BB%E6%A1%83%E8%B0%B7%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E7%A4%81%E6%BA%AA%E8%B7%AF%E4%B8%83%E6%AE%B572%E8%99%9F"
+          },
+          {
+            "name": "奕順軒 礁溪店",
+            "desc": "奶凍捲、切達乳酪狀元餅、桂圓蛋糕、現烤三星蔥麵包；評分4.3（TripAdvisor 434則評論，2026-12-14查證）。",
+            "rating": 4.3,
+            "reviews": 434,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A5%95%E9%A0%86%E8%BB%92%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E7%A4%81%E6%BA%AA%E8%B7%AF%E4%BA%94%E6%AE%B596%E8%99%9F"
+          }
+        ]
+      }
+    },
+    {
       "number": 7,
       "slug": "101-538400ff-2026-12-13",
       "title": "仙跡岩步道：景美牌樓上山，眺遠亭看101",
