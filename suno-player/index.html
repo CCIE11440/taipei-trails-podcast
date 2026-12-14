@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SUNO AI 情歌播放器｜愛到深處。無怨尤</title>
+<meta name="description" content="八首歌，寫給三十年後重逢的初戀。C爸 SUNO AI 情歌專輯《愛到深處。無怨尤》播放器，可加入任何 SUNO 公開歌曲、專輯與使用者連結。">
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:#0a0a0a;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif}
+a{color:#1db954}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 300px}
+.hero{background:linear-gradient(180deg,#5b1f2e,#121212);border-radius:16px;padding:24px;display:flex;gap:20px;align-items:flex-end;flex-wrap:wrap}
+.hero img{width:180px;height:180px;object-fit:cover;border-radius:8px;box-shadow:0 8px 32px rgba(0,0,0,.6)}
+.hero h1{font-size:40px;margin:6px 0;line-height:1.15}
+.hero .sub{color:#e8c9d1}.hero .meta{color:#b3b3b3;font-size:14px}
+.card{background:#181818;border-radius:12px;padding:16px;margin-top:16px}
+.card h2{margin:0 0 12px;font-size:18px}
+.addrow{display:flex;gap:10px}.addrow input{flex:1;min-width:0;background:#242424;border:1px solid #333;color:#fff;border-radius:999px;padding:12px 16px;font-size:15px}
+button{cursor:pointer;border:0;border-radius:999px;font-size:15px}
+.btn{background:#1db954;color:#000;font-weight:700;padding:12px 22px}
+.hint{color:#b3b3b3;font-size:13px;line-height:1.7;margin-top:10px}
+.msg{margin-top:10px;font-size:14px;line-height:1.6}.msg.ok{color:#1ed760}.msg.err{color:#ff6b6b}
+.track{display:flex;align-items:center;gap:14px;padding:10px 8px;border-radius:8px;cursor:pointer}
+.track:hover{background:#232323}.track.active{background:#232323}
+.track.active .t{color:#1ed760}
+.track img{width:52px;height:52px;border-radius:6px;object-fit:cover;background:#333}
+.track .n{width:22px;text-align:center;color:#b3b3b3}
+.track .info{flex:1;min-width:0}.track .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track .a{color:#b3b3b3;font-size:13px}
+.track .d{color:#b3b3b3;font-size:14px}
+.del{background:transparent;color:#b3b3b3;font-size:17px;padding:6px}
+.danger{background:transparent;border:1px solid #e91429;color:#ff8f9a;padding:9px 16px;margin:6px 6px 0 0}
+.ghost{background:#2a2a2a;color:#fff;padding:9px 16px;margin:6px 6px 0 0}
+.player{position:fixed;left:0;right:0;bottom:0;background:#000;border-top:1px solid #282828;padding:10px 12px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.player .inner{max-width:760px;margin:0 auto}
+.now{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.now img{width:48px;height:48px;border-radius:6px;object-fit:cover;background:#333}
+.now .info{flex:1;min-width:0}.now .t{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.now .a{color:#b3b3b3;font-size:13px}
+.ctl{background:transparent;color:#fff;font-size:22px;padding:8px}
+.ctl.on{color:#1ed760}
+iframe.embed{display:block;width:100%;height:152px;border:0;border-radius:12px;background:#181818}
+.count{color:#1ed760;font-size:13px;margin-top:8px}
+.foot{color:#777;font-size:12px;line-height:1.7;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img src="https://cdn2.suno.ai/1fb0ebe7-c3c2-45c7-9fda-fcca70746a00_57459728.jpeg" alt="專輯封面">
+    <div>
+      <div class="sub">專輯・SUNO AI 情歌</div>
+      <h1>愛到深處。無怨尤</h1>
+      <div class="sub">初戀重逢的八首情歌，從愛到深處，唱到人海裡的回眸。</div>
+      <div class="meta" id="heroMeta">@ccie11440</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>＋ 加入 SUNO 歌曲、專輯或使用者</h2>
+    <div class="addrow">
+      <input id="linkInput" type="text" inputmode="url" placeholder="貼上 SUNO 連結…">
+      <button class="btn" id="addBtn">加入</button>
+    </div>
+    <div class="hint">可貼單曲（suno.com/song/…）或分享連結（suno.com/s/…，含 Hook 短影音，會加入對應完整歌曲）；專輯 / EP（suno.com/album/…）一次加入整張全部曲目；使用者 profile（suno.com/@username）加入該使用者公開發布的歌曲。保留原順序、自動略過已在清單中的歌，加入後保存在這台裝置的瀏覽器。</div>
+    <div class="msg" id="msg"></div>
+  </div>
+
+  <div class="card">
+    <h2>播放清單</h2>
+    <div id="batch"></div>
+    <div id="list"></div>
+    <button class="ghost" id="restoreBtn">還原專輯曲目</button>
+  </div>
+
+  <div class="foot">播放使用 SUNO 官方 embed；自動切歌以歌曲時長計時（SUNO 播放器無法偵測結束），倒數與播放器進度分開。切換到其他 App 或鎖屏時，瀏覽器可能暫停聲音，屬 iOS 網頁限制。</div>
+</div>
+
+<div class="player">
+  <div class="inner">
+    <div class="now">
+      <img id="nowCover" alt="">
+      <div class="info"><div class="t" id="nowTitle">點清單中的一首歌載入播放器</div><div class="a" id="nowMeta"></div></div>
+      <button class="ctl" id="shuffleBtn" title="隨機播放">⇄</button>
+      <button class="ctl" id="prevBtn" title="上一首">⏮</button>
+      <button class="ctl" id="nextBtn" title="下一首">⏭</button>
+      <button class="ctl" id="loopBtn" title="循環模式">🔁</button>
+    </div>
+    <iframe class="embed" id="embed" title="SUNO 播放器" allow="autoplay; encrypted-media" loading="lazy"></iframe>
+    <div class="count" id="count"></div>
+  </div>
+</div>
+
+<script>
+const ALBUM=[
+{id:"1fb0ebe7-c3c2-45c7-9fda-fcca70746a00",title:"愛到深處無怨尤（女聲版）",artist:"@ccie11440",dur:258,cover:"https://cdn2.suno.ai/1fb0ebe7-c3c2-45c7-9fda-fcca70746a00_57459728.jpeg",album:true},
+{id:"4a9b9093-54da-460a-8313-16a115ea4d38",title:"愛到深處無怨尤（男聲版）",artist:"@ccie11440",dur:242.84,cover:"https://cdn2.suno.ai/4a9b9093-54da-460a-8313-16a115ea4d38_ed8b293a.jpeg",album:true},
+{id:"54a3191b-0f8e-4fb2-9155-c5e68af637d8",title:"第二次心動，還是妳（思念如風版）",artist:"@ccie11440",dur:237.2,cover:"https://cdn2.suno.ai/68caf8ea-e1ba-41c2-ae84-9d083fe7f45e.jpeg",album:true},
+{id:"9cfbb635-4575-4eb5-a791-de7ae18f446d",title:"清晨的第一句早安",artist:"@ccie11440",dur:237.6,cover:"https://cdn2.suno.ai/d253ce49-2225-4620-aa1f-c5efabcba17b.jpeg",album:true},
+{id:"43719d64-1ded-4ed7-902d-4bbc661de010",title:"妳笑起來的樣子",artist:"@ccie11440",dur:266.6,cover:"https://cdn2.suno.ai/9e6877a5-9ee4-4727-9fec-89ee87fd1afc.jpeg",album:true},
+{id:"56a6ad4a-a4e8-41fb-b67a-a6c4279b7566",title:"心痛過的人（女聲版）",artist:"@ccie11440",dur:242.4,cover:"https://cdn2.suno.ai/1afc8e12-c142-4e55-a253-aa17d5f57165.jpeg",album:true},
+{id:"b8e7a940-777f-44b9-9683-c332d6666fe6",title:"心痛過的人（男聲版）",artist:"@ccie11440",dur:242.4,cover:"https://cdn2.suno.ai/9fe1c2dd-9a13-498e-a587-4aab6b470b4e.jpeg",album:true},
+{id:"90a0de24-7f3c-46a5-976e-23b0b33f6f33",title:"人海裡的回眸（滄桑對唱版）",artist:"@ccie11440",dur:203.2,cover:"https://cdn2.suno.ai/73972701-4019-4ad4-a2c4-03f4a1152fd2.jpeg",album:true},
+{id:"911bb980-68e7-4d18-b0a7-c14d4c165c85",title:"那年北京(Remix，live)",artist:"@pspace",dur:372.36,cover:"https://cdn2.suno.ai/video_upload_deac3768-9fc4-5c6f-a141-9a23afafefb0_video_upload_deac3768-9fc4-5c6f-a141-9a23afafefb0_cover_snapshot_0s_1795806363_image.jpeg"}
+];
+const KEY="suno-love-player-v1";
+let tracks,current=-1,loopMode="off",shuffle=false,timer=null,remain=0;
+try{tracks=JSON.parse(localStorage.getItem(KEY))||null}catch(e){tracks=null}
+if(!Array.isArray(tracks)||!tracks.length)tracks=JSON.parse(JSON.stringify(ALBUM));
+const $=id=>document.getElementById(id);
+const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(tracks))}catch(e){}}
+function msg(t,ok){const m=$("msg");m.textContent=t;m.className="msg "+(ok?"ok":"err")}
+function render(){
+  $("heroMeta").textContent="@ccie11440・"+tracks.length+" 首歌・約 "+Math.round(tracks.reduce((a,t)=>a+(t.dur||0),0)/60)+" 分鐘";
+  const list=$("list");list.innerHTML="";
+  tracks.forEach((t,i)=>{
+    const d=document.createElement("div");d.className="track"+(i===current?" active":"");
+    d.innerHTML='<div class="n">'+(i===current?"♪":i+1)+'</div><img src="'+(t.cover||"")+'" alt=""><div class="info"><div class="t"></div><div class="a"></div></div><div class="d">'+fmt(t.dur)+'</div>';
+    d.querySelector(".t").textContent=t.title;d.querySelector(".a").textContent=t.artist||"";
+    const del=document.createElement("button");del.className="del";del.textContent="🗑";del.title="刪除";
+    del.onclick=e=>{e.stopPropagation();if(confirm("刪除《"+t.title+"》？")){tracks.splice(i,1);if(current===i)current=-1;else if(current>i)current--;save();render()}};
+    d.appendChild(del);d.onclick=()=>play(i);list.appendChild(d);
+  });
+  const by={};tracks.forEach(t=>{by[t.artist||"未知"]=(by[t.artist||"未知"]||0)+1});
+  const b=$("batch");b.innerHTML='<div style="color:#b3b3b3;font-size:13px">批次清除曲目：加了一位 SUNO user 的全部歌曲想一次清掉？依作者清除即可。</div>';
+  Object.keys(by).forEach(a=>{
+    const btn=document.createElement("button");btn.className="danger";btn.textContent="清除 "+a+" 全部 "+by[a]+" 首";
+    btn.onclick=()=>{if(confirm("確定清除 "+a+" 全部 "+by[a]+" 首？")){tracks=tracks.filter(t=>(t.artist||"未知")!==a);current=-1;save();render();msg("已清除 "+a+"，播放清單剩 "+tracks.length+" 首",true)}};
+    b.appendChild(btn);
+  });
+  if(tracks.length){const c=document.createElement("button");c.className="danger";c.textContent="清空播放清單（共 "+tracks.length+" 首）";
+    c.onclick=()=>{if(confirm("確定清空整個播放清單？專輯曲目之後可用還原加回。")){tracks=[];current=-1;save();render()}};b.appendChild(c)}
+}
+function play(i){
+  if(i<0||i>=tracks.length)return;current=i;const t=tracks[i];
+  $("nowCover").src=t.cover||"";$("nowTitle").textContent=t.title;
+  $("nowMeta").textContent=(t.artist||"")+"・"+loopLabel()+(shuffle?"・隨機":"")+"・按下方播放器 ▶ 播放";
+  $("embed").src="https://suno.com/embed/"+t.id;
+  remain=(t.dur||240)+6;clearInterval(timer);
+  const tick=()=>{$("count").textContent="自動切歌倒數 "+fmt(remain)+"（依歌曲時長估算，與播放器進度分開）"};
+  tick();timer=setInterval(()=>{remain--;tick();if(remain<=0){clearInterval(timer);advance()}},1000);
+  render();
+}
+function loopLabel(){return loopMode==="one"?"單曲循環":loopMode==="all"?"全部循環":"不循環"}
+function advance(){
+  if(!tracks.length)return;
+  if(loopMode==="one")return play(current);
+  let n=shuffle?Math.floor(Math.random()*tracks.length):current+1;
+  if(n>=tracks.length){if(loopMode==="all")n=0;else{$("count").textContent="播放完畢";return}}
+  play(n);
+}
+$("nextBtn").onclick=()=>{if(tracks.length)play(shuffle?Math.floor(Math.random()*tracks.length):(current+1)%tracks.length)};
+$("prevBtn").onclick=()=>{if(tracks.length)play((current-1+tracks.length)%tracks.length)};
+$("loopBtn").onclick=()=>{loopMode=loopMode==="off"?"all":loopMode==="all"?"one":"off";$("loopBtn").className="ctl"+(loopMode!=="off"?" on":"");$("loopBtn").textContent=loopMode==="one"?"🔂":"🔁";msg("循環模式："+loopLabel(),true);if(current>=0)play(current)};
+$("shuffleBtn").onclick=()=>{shuffle=!shuffle;$("shuffleBtn").className="ctl"+(shuffle?" on":"");msg(shuffle?"隨機播放開":"隨機播放關",true)};
+$("restoreBtn").onclick=()=>{let added=0;ALBUM.forEach(t=>{if(!tracks.some(x=>x.id===t.id)){tracks.push(JSON.parse(JSON.stringify(t)));added++}});save();render();msg(added?"已還原 "+added+" 首":"專輯曲目已在清單中",true)};
+
+async function apiJson(path){
+  const url="https://studio-api-prod.suno.com/"+path;
+  try{const r=await fetch(url);if(r.ok)return await r.json()}catch(e){}
+  const r=await fetch("https://api.allorigins.win/get?url="+encodeURIComponent(url));
+  if(!r.ok)throw new Error("proxy");
+  const d=await r.json();return JSON.parse(d.contents);
+}
+function clipToTrack(c){return{id:c.id,title:c.title||"未命名",artist:"@"+(c.handle||c.display_name||"suno"),dur:(c.metadata&&c.metadata.duration)||240,cover:c.image_url||c.image_large_url||""}}
+async function resolveShare(url){
+  for(const u of["https://api.allorigins.win/get?url="+encodeURIComponent(url),"https://api.allorigins.win/raw?url="+encodeURIComponent(url)]){
+    try{const r=await fetch(u);if(!r.ok)continue;const txt=await r.text();
+      const m=txt.match(/(song|album|hook)\/([0-9a-f]{8}-[0-9a-f-]{27,})/i)||txt.match(/@([A-Za-z0-9_.-]+)/);
+      if(m)return m[0].startsWith("@")?"https://suno.com/"+m[0]:"https://suno.com/"+m[1]+"/"+m[2];
+    }catch(e){}
+  }
+  throw new Error("share");
+}
+async function addLink(raw){
+  let url=raw.trim();if(!url)return;
+  if(url.startsWith("@"))url="https://suno.com/"+url;
+  if(!/^https?:\/\//.test(url))url="https://"+url;
+  msg("解析中…",true);
+  try{
+    if(/suno\.com\/s\//.test(url))url=await resolveShare(url);
+    let added=[],skipped=0;
+    const push=t=>{if(tracks.some(x=>x.id===t.id))skipped++;else{tracks.push(t);added.push(t.title)}};
+    let m;
+    if(m=url.match(/song\/([0-9a-f-]{36})/i)){push(clipToTrack(await apiJson("api/clip/"+m[1])))}
+    else if(m=url.match(/hook\/([0-9a-f-]{36})/i)){const h=await apiJson("api/video/hooks/"+m[1]);push(clipToTrack(await apiJson("api/clip/"+h.original_clip_id)))}
+    else if(m=url.match(/album\/([0-9a-f-]{36})/i)){const p=await apiJson("api/playlist/"+m[1]);(p.playlist_clips||[]).slice(0,50).forEach(pc=>push(clipToTrack(pc.clip||pc)))}
+    else if(m=url.match(/suno\.com\/@([A-Za-z0-9_.-]+)/)){const p=await apiJson("api/profiles/"+m[1]+"?playlists_sort_by=created_at&clips_sort_by=created_at");(p.clips||[]).slice(0,50).forEach(c=>push(clipToTrack(c)))}
+    else throw new Error("unknown");
+    save();render();
+    msg(added.length?("已加入 "+added.length+" 首："+added.slice(0,3).join("、")+(added.length>3?"…":"")):("已在清單中（自動略過 "+skipped+" 首）"),true);
+    $("linkInput").value="";
+  }catch(e){msg("這個連結解析不到歌曲、專輯或使用者，請確認內容是公開發布，或改貼歌曲 / 專輯 / profile 頁連結。",false)}
+}
+$("addBtn").onclick=()=>addLink($("linkInput").value);
+$("linkInput").addEventListener("keydown",e=>{if(e.key==="Enter")addLink(e.target.value)});
+save();render();
+</script>
+</body>
+</html>
