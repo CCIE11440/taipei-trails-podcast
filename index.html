@@ -950,10 +950,11 @@ document.querySelectorAll(".lang-toggle .tab").forEach(function(b){b.onclick=fun
   document.querySelectorAll(".spotify-show-link").forEach(function(a){
     a.href=en?"https://open.spotify.com/show/65KOVyRqe0d13SRqi2ALqw":"https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh";
   });
-  var np=document.getElementById("nav-podcast"),nr=document.getElementById("nav-reels"),nf=document.getElementById("nav-fb");
+  var np=document.getElementById("nav-podcast"),nr=document.getElementById("nav-reels"),nf=document.getElementById("nav-fb"),ni=document.getElementById("nav-invite");
   if(np)np.textContent=en?"🎧 Podcast Episodes":"🎧 Podcast 集數";
   if(nr)nr.textContent=en?"🎬 Hiking Knowledge Reels":"🎬 登山知識 Reel";
   if(nf)nf.textContent=en?"📘 Facebook Page":"📘 FB 粉專";
+  if(ni)ni.textContent=en?"🤝 Invite Code Exchange":"🤝 邀請碼互助";
 }});
 var copyEn=document.getElementById("copybtn-en");
 if(copyEn)copyEn.onclick=function(){
