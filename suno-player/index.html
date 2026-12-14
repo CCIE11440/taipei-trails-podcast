@@ -8,7 +8,7 @@
 <style>
 *{box-sizing:border-box}html,body{margin:0;padding:0;background:#0a0a0a;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif}
 a{color:#1db954}
-.wrap{max-width:760px;margin:0 auto;padding:20px 16px 300px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 240px}
 .hero{background:linear-gradient(180deg,#5b1f2e,#121212);border-radius:16px;padding:24px;display:flex;gap:20px;align-items:flex-end;flex-wrap:wrap}
 .hero img{width:180px;height:180px;object-fit:cover;border-radius:8px;box-shadow:0 8px 32px rgba(0,0,0,.6)}
 .hero h1{font-size:40px;margin:6px 0;line-height:1.15}
@@ -39,8 +39,12 @@ button{cursor:pointer;border:0;border-radius:999px;font-size:15px}
 .now .a{color:#b3b3b3;font-size:13px}
 .ctl{background:transparent;color:#fff;font-size:22px;padding:8px}
 .ctl.on{color:#1ed760}
-iframe.embed{display:block;width:100%;height:152px;border:0;border-radius:12px;background:#181818}
-.count{color:#1ed760;font-size:13px;margin-top:8px}
+.audiobar{display:flex;align-items:center;gap:12px;background:#181818;border-radius:12px;padding:12px}
+.playbtn{width:56px;height:56px;flex:0 0 56px;border-radius:50%;background:#fff;color:#000;font-size:22px;font-weight:700}
+.prog{flex:1;min-width:0}
+.prog input{width:100%;accent-color:#e91e63}
+.times{display:flex;justify-content:space-between;color:#b3b3b3;font-size:13px;margin-top:2px}
+.state{color:#1ed760;font-size:13px;margin-top:8px;min-height:18px}
 .foot{color:#777;font-size:12px;line-height:1.7;margin-top:18px}
 </style>
 </head>
@@ -73,7 +77,7 @@ iframe.embed{display:block;width:100%;height:152px;border:0;border-radius:12px;b
     <button class="ghost" id="restoreBtn">還原專輯曲目</button>
   </div>
 
-  <div class="foot">播放使用 SUNO 官方 embed；自動切歌以歌曲時長計時（SUNO 播放器無法偵測結束），倒數與播放器進度分開。切換到其他 App 或鎖屏時，瀏覽器可能暫停聲音，屬 iOS 網頁限制。</div>
+  <div class="foot">播放器會依實際播放進度切歌：暫停時不會自動切換，播完才進下一首。鎖屏或切換 App 時請用系統播放控制繼續。</div>
 </div>
 
 <div class="player">
@@ -86,8 +90,15 @@ iframe.embed{display:block;width:100%;height:152px;border:0;border-radius:12px;b
       <button class="ctl" id="nextBtn" title="下一首">⏭</button>
       <button class="ctl" id="loopBtn" title="循環模式">🔁</button>
     </div>
-    <iframe class="embed" id="embed" title="SUNO 播放器" allow="autoplay; encrypted-media" loading="lazy"></iframe>
-    <div class="count" id="count"></div>
+    <div class="audiobar">
+      <button class="playbtn" id="playBtn" title="播放／暫停">▶</button>
+      <div class="prog">
+        <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="播放進度">
+        <div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div>
+      </div>
+    </div>
+    <div class="state" id="state"></div>
+    <audio id="audio" preload="metadata" playsinline></audio>
   </div>
 </div>
 
@@ -103,7 +114,7 @@ const ALBUM=[
 {id:"90a0de24-7f3c-46a5-976e-23b0b33f6f33",title:"人海裡的回眸（滄桑對唱版）",artist:"愛到深處。無怨尤",dur:203.2,cover:"https://cdn2.suno.ai/73972701-4019-4ad4-a2c4-03f4a1152fd2.jpeg",album:true}
 ];
 const KEY="suno-love-player-v1";
-let tracks,current=-1,loopMode="off",shuffle=false,timer=null,remain=0;
+let tracks,current=-1,loopMode="off",shuffle=false,retried=false;const audio=document.getElementById("audio");
 try{tracks=JSON.parse(localStorage.getItem(KEY))||null}catch(e){tracks=null}
 if(!Array.isArray(tracks)||!tracks.length)tracks=JSON.parse(JSON.stringify(ALBUM));
 try{if(!localStorage.getItem(KEY+"-cleaned-v2")){tracks=tracks.filter(t=>t.id!==["911bb980","68e7","4d18","b0a7","c14d4c165c85"].join("-"));tracks.forEach(t=>{if(/^@ccie\d+$/.test(t.artist||""))t.artist="愛到深處。無怨尤"});localStorage.setItem(KEY,JSON.stringify(tracks));localStorage.setItem(KEY+"-cleaned-v2","1")}}catch(e){}
@@ -132,27 +143,52 @@ function render(){
   if(tracks.length){const c=document.createElement("button");c.className="danger";c.textContent="清空播放清單（共 "+tracks.length+" 首）";
     c.onclick=()=>{if(confirm("確定清空整個播放清單？專輯曲目之後可用還原加回。")){tracks=[];current=-1;save();render()}};b.appendChild(c)}
 }
+function audioUrl(t){return t.audio||("https://d2lwuy8qc234o3.cloudfront.net/1/clip/"+t.id+".m4a")}
 function play(i){
-  if(i<0||i>=tracks.length)return;current=i;const t=tracks[i];
+  if(i<0||i>=tracks.length)return;current=i;retried=false;const t=tracks[i];
   $("nowCover").src=t.cover||"";$("nowTitle").textContent=t.title;
-  $("nowMeta").textContent=(t.artist||"")+"・"+loopLabel()+(shuffle?"・隨機":"")+"・按下方播放器 ▶ 播放";
-  $("embed").src="https://suno.com/embed/"+t.id;
-  remain=(t.dur||240)+6;clearInterval(timer);
-  const tick=()=>{$("count").textContent="自動切歌倒數 "+fmt(remain)+"（依歌曲時長估算，與播放器進度分開）"};
-  tick();timer=setInterval(()=>{remain--;tick();if(remain<=0){clearInterval(timer);advance()}},1000);
+  $("nowMeta").textContent=(t.artist||"")+"・"+loopLabel()+(shuffle?"・隨機":"");
+  $("dur").textContent=fmt(t.dur);$("cur").textContent="0:00";$("seek").value=0;
+  audio.src=audioUrl(t);audio.load();
+  audio.play().catch(()=>{$("state").textContent="點 ▶ 播放"});
+  if("mediaSession" in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:t.title,artist:t.artist||"",artwork:t.cover?[{src:t.cover}]:[]})}catch(e){}}
   render();
 }
+audio.addEventListener("play",()=>{$("playBtn").textContent="❚❚";$("state").textContent="播放中"});
+audio.addEventListener("pause",()=>{$("playBtn").textContent="▶";if(!audio.ended)$("state").textContent="已暫停（不會自動切歌）"});
+audio.addEventListener("ended",()=>{advance()});
+audio.addEventListener("loadedmetadata",()=>{if(isFinite(audio.duration))$("dur").textContent=fmt(audio.duration)});
+audio.addEventListener("timeupdate",()=>{if(audio.duration){$("seek").value=Math.round(audio.currentTime/audio.duration*1000);$("cur").textContent=fmt(audio.currentTime)}});
+audio.addEventListener("error",async()=>{
+  if(current<0||retried){$("state").textContent="這首暫時無法播放，請點下一首或稍後再試";return}
+  retried=true;$("state").textContent="重新取得播放來源…";
+  try{const c=await apiJson("api/clip/"+tracks[current].id);
+    const u=(c.media_urls&&c.media_urls[0]&&c.media_urls[0].url)||(c.audio_url&&!/forbidden/.test(c.audio_url)?c.audio_url:null);
+    if(!u)throw 0;tracks[current].audio=u;save();audio.src=u;audio.load();await audio.play();
+  }catch(e){$("state").textContent="這首暫時無法播放，請點下一首或稍後再試"}
+});
+$("playBtn").onclick=()=>{
+  if(current<0){if(tracks.length)play(0);return}
+  if(audio.paused)audio.play().catch(()=>{});else audio.pause();
+};
+$("seek").addEventListener("input",e=>{if(audio.duration)audio.currentTime=e.target.value/1000*audio.duration});
+if("mediaSession" in navigator){try{
+  navigator.mediaSession.setActionHandler("play",()=>audio.play());
+  navigator.mediaSession.setActionHandler("pause",()=>audio.pause());
+  navigator.mediaSession.setActionHandler("nexttrack",()=>$("nextBtn").click());
+  navigator.mediaSession.setActionHandler("previoustrack",()=>$("prevBtn").click());
+}catch(e){}}
 function loopLabel(){return loopMode==="one"?"單曲循環":loopMode==="all"?"全部循環":"不循環"}
 function advance(){
   if(!tracks.length)return;
   if(loopMode==="one")return play(current);
   let n=shuffle?Math.floor(Math.random()*tracks.length):current+1;
-  if(n>=tracks.length){if(loopMode==="all")n=0;else{$("count").textContent="播放完畢";return}}
+  if(n>=tracks.length){if(loopMode==="all")n=0;else{$("state").textContent="播放完畢";$("playBtn").textContent="▶";return}}
   play(n);
 }
 $("nextBtn").onclick=()=>{if(tracks.length)play(shuffle?Math.floor(Math.random()*tracks.length):(current+1)%tracks.length)};
 $("prevBtn").onclick=()=>{if(tracks.length)play((current-1+tracks.length)%tracks.length)};
-$("loopBtn").onclick=()=>{loopMode=loopMode==="off"?"all":loopMode==="all"?"one":"off";$("loopBtn").className="ctl"+(loopMode!=="off"?" on":"");$("loopBtn").textContent=loopMode==="one"?"🔂":"🔁";msg("循環模式："+loopLabel(),true);if(current>=0)play(current)};
+$("loopBtn").onclick=()=>{loopMode=loopMode==="off"?"all":loopMode==="all"?"one":"off";$("loopBtn").className="ctl"+(loopMode!=="off"?" on":"");$("loopBtn").textContent=loopMode==="one"?"🔂":"🔁";msg("循環模式："+loopLabel(),true);if(current>=0)$("nowMeta").textContent=(tracks[current].artist||"")+"・"+loopLabel()+(shuffle?"・隨機":"")};
 $("shuffleBtn").onclick=()=>{shuffle=!shuffle;$("shuffleBtn").className="ctl"+(shuffle?" on":"");msg(shuffle?"隨機播放開":"隨機播放關",true)};
 $("restoreBtn").onclick=()=>{let added=0;ALBUM.forEach(t=>{if(!tracks.some(x=>x.id===t.id)){tracks.push(JSON.parse(JSON.stringify(t)));added++}});save();render();msg(added?"已還原 "+added+" 首":"專輯曲目已在清單中",true)};
 
@@ -163,7 +199,7 @@ async function apiJson(path){
   if(!r.ok)throw new Error("proxy");
   const d=await r.json();return JSON.parse(d.contents);
 }
-function clipToTrack(c){return{id:c.id,title:c.title||"未命名",artist:"@"+(c.handle||c.display_name||"suno"),dur:(c.metadata&&c.metadata.duration)||240,cover:c.image_url||c.image_large_url||""}}
+function clipToTrack(c){return{id:c.id,title:c.title||"未命名",artist:"@"+(c.handle||c.display_name||"suno"),dur:(c.metadata&&c.metadata.duration)||240,cover:c.image_url||c.image_large_url||"",audio:(c.media_urls&&c.media_urls[0]&&c.media_urls[0].url)||undefined}}
 async function resolveShare(url){
   for(const u of["https://api.allorigins.win/get?url="+encodeURIComponent(url),"https://api.allorigins.win/raw?url="+encodeURIComponent(url)]){
     try{const r=await fetch(u);if(!r.ok)continue;const txt=await r.text();
