@@ -17,6 +17,9 @@
 .hero-logo img{width:150px;height:150px;border-radius:50%;border:4px solid #fff;box-shadow:0 6px 24px rgba(0,0,0,.45)}
 .hero-logo h1{margin:12px 0 2px;font-size:32px;text-shadow:0 2px 8px rgba(0,0,0,.6)}
 .hero-logo p{margin:0;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+nav.site-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:16px 12px 2px}
+nav.site-nav a{background:#fff;color:#1e3d2f;border:2px solid #1e3d2f;border-radius:999px;padding:6px 16px;font-size:15px;font-weight:700;text-decoration:none}
+nav.site-nav a.active{background:#1e3d2f;color:#fff}
 main{max-width:860px;margin:0 auto;padding:20px 16px 48px}
 .intro,.subscribe{background:#fff;border-radius:16px;padding:18px 20px;margin:18px 0;box-shadow:0 2px 10px rgba(30,61,47,.08)}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 10px}
@@ -68,11 +71,17 @@ footer{text-align:center;color:#7a6a4f;padding:24px 16px 40px;font-size:14px}
 <div class="hero-strip" style="background-image:url('https://www.jsimplelife.com/wp-content/uploads/2025/06/R0001907.jpg')"></div>
 <div class="hero-logo"><img id="hero-logo-img" src="cover.png" alt="跟著C爸走步道 logo"><h1 id="hero-title">跟著C爸走步道</h1><p id="hero-subtitle">每天早上 6:30 一集 · 主持 C爸 × 小晴</p></div>
 </header>
+<nav class="site-nav">
+<a class="active" href="./">🎧 Podcast 集數</a>
+<a href="reels.html">🎬 登山知識 Reel</a>
+<a href="https://www.facebook.com/bayc7475" target="_blank" rel="noopener">FB 粉專</a>
+<a href="https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh" target="_blank" rel="noopener">Spotify</a>
+</nav>
 <main>
 <div class="tabs lang-toggle"><button class="tab active" data-lang="zh">中文</button><button class="tab" data-lang="en">English</button></div>
 <div id="zh-section">
 <section class="intro">
-<p>每天早上 6:30 一集，一條台灣各地步道：交通與登山口怎麼選、周邊美食、風景名勝、歷史沿革、難易度與階梯、距離走法與高度變化。主持 C爸與小晴，偶爾邀請特別來賓一起聊。每集官網最後附下山美食地圖：5-6家評分評論數與Google Map連結。本節目主持聲音為 AI 生成。</p>
+<p>每天早上 6:30 一集，一條台灣各地步道：交通與登山口怎麼選、周邊美食、風景名勝、歷史沿革、難易度與階梯、距離走法與高度變化。主持 C爸與小晴，偶爾邀請特別來賓一起聊。每集官網最後附下山美食地圖：5-6家評分評論數與Google Map連結。另有<a href="reels.html">🎬 登山知識 Reel 專頁</a>：每日一支產品比較、價格 CP 值與通路比較，可搜尋。本節目主持聲音為 AI 生成。</p>
 </section>
 <h2>集數索引</h2>
 <div class="tabs"><button class="tab active" data-filter="">全部集數</button><button class="tab" data-filter="台北市">台北市 · 4 集</button><button class="tab" data-filter="新竹縣">新竹縣 · 1 集</button><button class="tab" data-filter="台中市">台中市 · 1 集</button><button class="tab" data-filter="桃園市">桃園市 · 1 集</button></div>
