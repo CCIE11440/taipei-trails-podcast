@@ -144,7 +144,7 @@ function render(){
   if(tracks.length){const c=document.createElement("button");c.className="danger";c.textContent="清空播放清單（共 "+tracks.length+" 首）";
     c.onclick=()=>{if(confirm("確定清空整個播放清單？專輯曲目之後可用還原加回。")){tracks=[];current=-1;save();render()}};b.appendChild(c)}
 }
-function audioUrl(t){return t.album?("audio/"+t.id+".m4a"):("https://d2lwuy8qc234o3.cloudfront.net/1/clip/"+t.id+".m4a")}
+function audioUrl(t){return t.album?("audio/"+t.id+".mp3"):("https://d2lwuy8qc234o3.cloudfront.net/1/clip/"+t.id+".m4a")}
 function play(i){
   if(i<0||i>=tracks.length)return;current=i;retried=false;const t=tracks[i];
   $("nowCover").src=t.cover||"";$("nowTitle").textContent=t.title;
