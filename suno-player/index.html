@@ -98,7 +98,7 @@ button{cursor:pointer;border:0;border-radius:999px;font-size:15px}
       </div>
     </div>
     <div class="state" id="state"></div>
-    <audio id="audio" playsinline preload="auto" preload="metadata" playsinline></audio>
+    <audio id="audio" playsinline preload="metadata"></audio>
   </div>
 </div>
 
@@ -117,7 +117,8 @@ const KEY="suno-love-player-v1";
 let tracks,current=-1,loopMode="off",shuffle=false,retried=false;const audio=document.getElementById("audio");
 try{tracks=JSON.parse(localStorage.getItem(KEY))||null}catch(e){tracks=null}
 if(!Array.isArray(tracks)||!tracks.length)tracks=JSON.parse(JSON.stringify(ALBUM));
-try{if(!localStorage.getItem(KEY+"-cleaned-v2")){tracks=tracks.filter(t=>t.id!==["911bb980","68e7","4d18","b0a7","c14d4c165c85"].join("-"));tracks.forEach(t=>{if(/^@ccie\d+$/.test(t.artist||""))t.artist="愛到深處。無怨尤"});localStorage.setItem(KEY,JSON.stringify(tracks));localStorage.setItem(KEY+"-cleaned-v2","1")}catch(e){}try{if(!localStorage.getItem(KEY+"-cleaned-v3")){tracks.forEach(t=>{delete t.audio});localStorage.setItem(KEY,JSON.stringify(tracks));localStorage.setItem(KEY+"-cleaned-v3","1")}}catch(e){}
+try{if(!localStorage.getItem(KEY+"-cleaned-v2")){tracks=tracks.filter(t=>t.id!==["911bb980","68e7","4d18","b0a7","c14d4c165c85"].join("-"));tracks.forEach(t=>{if(/^@ccie\d+$/.test(t.artist||""))t.artist="愛到深處。無怨尤"});localStorage.setItem(KEY+"-cleaned-v2","1")}}catch(e){}
+try{tracks.forEach(t=>{delete t.audio});if(!tracks.length)tracks=JSON.parse(JSON.stringify(ALBUM));localStorage.setItem(KEY,JSON.stringify(tracks))}catch(e){}
 const $=id=>document.getElementById(id);
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
 function save(){try{localStorage.setItem(KEY,JSON.stringify(tracks))}catch(e){}}
