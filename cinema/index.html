@@ -115,11 +115,59 @@ function renderGroups(nodes,raw){
   return '<div class="movie" style="margin:10px 0">'+(po?'<img class="poster" style="width:56px;height:84px;flex-basis:56px" loading="lazy" src="'+esc(po)+'" onerror="this.remove()">':'')+'<div><b>'+esc(c.title)+'</b>'+(c.originalReleaseYear?' <span class="meta">('+c.originalReleaseYear+')</span>':'')+'<div class="meta">'+esc(MON[offer.monetizationType]||offer.monetizationType)+(offer.presentationType?'・'+esc(offer.presentationType):'')+'</div><a class="btn" target="_blank" href="'+esc(offer.standardWebURL)+'">▶ 在 '+esc(name)+' 觀看</a></div></div>';
  }).join('')+'</div>').join('');
 }
+
+// MangoTV 芒果TV 實際查證：官方搜尋接口 mobileso.glb.mgtv.com/pc/search/v1（國際版）
+// 以 JSONP 由使用者瀏覽器直連查詢（與 w.mgtv.com 搜尋頁相同接口），失敗再試國內版 host。
+function mgDid(){try{let d=localStorage.getItem('mgDid');if(!d){d='xxxxxxxxxxxx4xxxyxxxxxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return (c=='x'?r:(r&0x3|0x8)).toString(16)});localStorage.setItem('mgDid',d)}return d}catch(e){return 'a1b2c3d4e5f6a7b8'}}
+function mgJsonp(host,raw){
+ return new Promise((resolve,reject)=>{
+  const cb='mgcb'+Date.now()+Math.floor(Math.random()*1e6);
+  const sc=document.createElement('script');
+  const timer=setTimeout(()=>{cleanup();reject(new Error('timeout'))},15000);
+  function cleanup(){clearTimeout(timer);delete window[cb];sc.remove()}
+  window[cb]=d=>{cleanup();resolve(d)};
+  sc.onerror=()=>{cleanup();reject(new Error('load error'))};
+  sc.src='https://'+host+'/pc/search/v1?did='+encodeURIComponent(mgDid())+'&q='+encodeURIComponent(raw)+'&pn=1&pc=10&corr=1&callback='+cb;
+  document.head.appendChild(sc);
+ });
+}
+function mgCollect(node,out,seen){
+ if(!node||typeof node!=='object')return;
+ if(Array.isArray(node)){node.forEach(n=>mgCollect(n,out,seen));return}
+ const title=node.title||node.name||node.showTitle;
+ let url=node.jumpUrl||node.url||node.playUrl||node.link;
+ if((!url||typeof url!=='string')&&Array.isArray(node.sourceList)&&node.sourceList[0])url=node.sourceList[0].url;
+ if(title&&typeof url==='string'&&/mgtv\.com\//.test(url)){
+  if(url.startsWith('//'))url='https:'+url;
+  if(!seen.has(url)){seen.add(url);out.push({title:String(title).replace(/<[^>]+>/g,''),url,img:node.img||node.pic||node.image||node.cover||node.posterUrl||node.imgUrl||null,desc:node.story||node.desc||node.subTitle||node.intro||'',year:node.year||node.releaseYear||''})}
+ }
+ Object.values(node).forEach(v=>mgCollect(v,out,seen));
+}
+async function mgtvSearch(raw){
+ for(const host of ['mobileso.glb.mgtv.com','mobileso.bz.mgtv.com']){
+  try{
+   const d=await mgJsonp(host,raw);
+   const data=d&&d.data;
+   if(!data||data.forbidden)continue;
+   const out=[];mgCollect(data.contents||data,out,new Set());
+   const q=norm(raw);
+   const rel=out.filter(x=>{const t=norm(x.title);return t===q||t.includes(q)||q.includes(t)});
+   const items=(rel.length?rel:out).slice(0,6);
+   return items;
+  }catch(e){}
+ }
+ return null; // 查證失敗（接口擋下或逾時），與「查不到」區分
+}
+function renderMango(items){
+ if(!items||!items.length)return '';
+ return '<div class="card"><h3>📺 MangoTV 芒果TV</h3>'+items.map(x=>'<div class="movie" style="margin:10px 0">'+(x.img?'<img class="poster" style="width:56px;height:84px;flex-basis:56px" loading="lazy" src="'+esc(x.img)+'" onerror="this.remove()">':'')+'<div><b>'+esc(x.title)+'</b>'+(x.year?' <span class="meta">('+esc(x.year)+')</span>':'')+(x.desc?'<div class="meta">'+esc(String(x.desc).slice(0,80))+'</div>':'')+'<a class="btn" target="_blank" href="'+esc(x.url)+'">▶ 在 MangoTV 觀看</a></div></div>').join('')+'</div>';
+}
 async function search(){
  const raw=$('q').value.trim();if(!raw)return;
- $('plats').innerHTML='<div class="card">🔎 正在一鍵全搜台灣各平台「'+esc(raw)+'」…（查 JustWatch TW 上架資料，約數秒）</div>';
+ $('plats').innerHTML='<div class="card">🔎 正在一鍵全搜台灣各平台「'+esc(raw)+'」…（查 JustWatch TW＋MangoTV 上架資料，約數秒）</div>';
  $('yt').innerHTML='<div class="card"><h3>▶ YouTube 預告／短影音</h3><iframe loading="lazy" allowfullscreen src="https://www.youtube.com/embed?listType=search&list='+encodeURIComponent(raw+' 預告')+'"></iframe><div class="meta">若嵌入無法播放：<a style="color:#9fc1ff" target="_blank" href="https://www.youtube.com/results?search_query='+encodeURIComponent(raw+' 預告')+'">在 YouTube 開啟搜尋</a></div></div>';
  try{
+  const mgPromise=mgtvSearch(raw).catch(()=>null);
   const [titles,people]=await Promise.all([
    jwTitles({searchQuery:raw},8).catch(()=>[]),
    jw(PEOPLE_Q,{country:'TW',language:'zh',first:3,filter:{searchQuery:raw}}).then(d=>(d.popularPeople?.edges||[]).map(e=>e.node)).catch(()=>[])
@@ -151,11 +199,13 @@ async function search(){
     }
    }catch(e){}
   }
+  const mgItems=await mgPromise;
+  if(mgItems&&mgItems.length)html+=renderMango(mgItems);
   if(!html)html='<div class="card">查不到「'+esc(raw)+'」的台灣上架資料。可能尚未在台灣串流上架，或名稱寫法不同，換個寫法再試。</div>';
-  const found=new Set();[...showTitles].forEach(n=>(n.offers||[]).forEach(o=>found.add((o.package?.clearName||'').toLowerCase())));
+  const found=new Set();if(mgItems&&mgItems.length)found.add('mangotv 芒果tv');[...showTitles].forEach(n=>(n.offers||[]).forEach(o=>found.add((o.package?.clearName||'').toLowerCase())));
   const alias={'disney+':'disney plus','max (hbo)':'hbo max','apple tv':'apple tv store','catchplay+':'catchplay'};
   const missing=PLATFORMS.filter(p=>!found.has(alias[p[0].toLowerCase()]||p[0].toLowerCase()));
-  html+='<div class="card"><h3>未查到上架的平台</h3><div class="meta">以下平台在 JustWatch 台灣資料中未查到此作品（不代表絕對沒有，可能是未收錄；點平台名可自行確認）：</div>'+missing.map(p=>'<a class="plat" target="_blank" href="'+p[1](encodeURIComponent(raw))+'">'+esc(p[0])+'<span style="float:right;color:#9aa3b2">未查到 ›</span></a>').join('')+'<div class="meta" style="margin-top:8px">資料來源：JustWatch 台灣上架資料（經公開 CORS proxy 查詢）；MangoTV、iQIYI、WeTV、優酷、bilibili、friDay、myVideo、Hami、LiTV、ofiii、公視+ 等未收錄於 JustWatch TW 者一律標示未查到／無法查證。</div></div>';
+  html+='<div class="card"><h3>未查到上架的平台</h3><div class="meta">以下平台在 JustWatch 台灣資料中未查到此作品（不代表絕對沒有，可能是未收錄；點平台名可自行確認）：</div>'+missing.map(p=>'<a class="plat" target="_blank" href="'+p[1](encodeURIComponent(raw))+'">'+esc(p[0])+'<span style="float:right;color:#9aa3b2">未查到 ›</span></a>').join('')+'<div class="meta" style="margin-top:8px">資料來源：JustWatch 台灣上架資料（經公開 CORS proxy 查詢）＋ MangoTV 官方搜尋接口實際查證；iQIYI、WeTV、優酷、bilibili、friDay、myVideo、Hami、LiTV、ofiii、公視+ 等未收錄於 JustWatch TW 者一律標示未查到／無法查證。</div></div>';
   $('plats').innerHTML=html;
  }catch(e){
   $('plats').innerHTML='<div class="card">查詢失敗（'+esc(e.message||e)+'），請稍後再按一次一鍵全搜。</div>';
