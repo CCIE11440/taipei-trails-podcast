@@ -15,7 +15,7 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;margin-top:10px}
 details{margin-top:8px}summary{color:#9fc1ff;cursor:pointer}
 </style></head><body><div class="wrap">
 <h1>🎬 影劇線上搜尋及電影訂票系統</h1>
-<div class="sub">GitHub Pages 靜態版。場次為快照（見下方日期），訂票請點官方連結確認即時場次與劃位；串流搜尋一次產生 18 平台搜尋連結，點開即查該平台是否有上架。</div>
+<div class="sub">GitHub Pages 靜態版。場次為快照（見下方日期），訂票請點官方連結確認即時場次與劃位；線上影劇一鍵全搜：輸入片名、演員或角色，系統實際查台灣各平台上架狀況，依平台分組顯示。</div>
 <div class="tabs"><button id="tabC" class="on" onclick="show('c')">🎟 電影訂票</button><button id="tabS" onclick="show('s')">📺 線上影劇搜尋</button></div>
 <section id="secC">
 <div class="sub" id="snapInfo"></div>
@@ -25,7 +25,7 @@ details{margin-top:8px}summary{color:#9fc1ff;cursor:pointer}
 </section>
 <section id="secS" style="display:none">
 <input id="q" placeholder="輸入片名、演員藝名或劇中角色名字">
-<button class="btn" style="width:100%;border:0;font-size:16px" onclick="search()">一次搜尋 18 個平台</button>
+<button class="btn" style="width:100%;border:0;font-size:16px" onclick="search()">🔎 一鍵全搜各平台</button>
 <div id="yt"></div><div id="plats"></div>
 </section>
 <p class="sub"><a href="../apps/" style="color:#9fc1ff">← 回 GitHub App 專頁</a></p>
@@ -70,11 +70,91 @@ const PLATFORMS=[
  ['LiTV',q=>'https://www.litv.tv/search?keyword='+q],
  ['ofiii 歐飛',q=>'https://www.ofiii.com/search?keyword='+q],
  ['公視+ PTS+',q=>'https://www.ptsplus.tv/search?keyword='+q]];
-function search(){
- const raw=$('q').value.trim();if(!raw)return;const q=encodeURIComponent(raw);
- $('yt').innerHTML=`<div class="card"><h3>▶ YouTube 預告／短影音</h3><iframe loading="lazy" allowfullscreen src="https://www.youtube.com/embed?listType=search&list=${encodeURIComponent(raw+' 預告')}"></iframe>
- <div class="meta">若嵌入無法播放：<a style="color:#9fc1ff" target="_blank" href="https://www.youtube.com/results?search_query=${encodeURIComponent(raw+' 預告')}">在 YouTube 開啟搜尋</a></div></div>`;
- $('plats').innerHTML='<h3>18 個平台搜尋「'+raw+'」</h3>'+PLATFORMS.map(p=>`<a class="plat" target="_blank" href="${p[1](q)}">📺 ${p[0]}<span style="float:right;color:#9aa3b2">搜尋 ›</span></a>`).join('');
+
+const JW='https://apis.justwatch.com/graphql';
+const PROXIES=[u=>'https://corsproxy.link/?url='+encodeURIComponent(u),u=>'https://api.codetabs.com/v1/proxy/?quest='+encodeURIComponent(u),u=>'https://api.allorigins.win/raw?url='+encodeURIComponent(u),u=>'https://api.cors.lol/?url='+encodeURIComponent(u)];
+const MON={FLATRATE:'訂閱',ADS:'免費(廣告)',FREE:'免費',RENT:'租借',BUY:'購買',CINEMA:'戲院'};
+function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+async function jw(query,variables){
+ let lastErr;
+ for(const px of [...PROXIES,...PROXIES]){
+  try{
+   const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),18000);
+   const r=await fetch(px(JW),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query,variables}),signal:ctl.signal});
+   clearTimeout(t);
+   if(!r.ok)throw new Error('HTTP '+r.status);
+   const d=await r.json();
+   if(d.errors&&!d.data)throw new Error(d.errors[0].message);
+   return d.data;
+  }catch(e){lastErr=e}
+ }
+ throw lastErr||new Error('查詢失敗');
+}
+const TITLE_Q='query($country:Country!,$language:Language!,$first:Int!,$filter:TitleFilter){popularTitles(country:$country,first:$first,filter:$filter){edges{node{id objectType content(country:$country,language:$language){title originalReleaseYear posterUrl credits{role name characterName}} offers(country:$country,platform:WEB){monetizationType presentationType standardWebURL package{clearName technicalName}}}}}}';
+const PEOPLE_Q='query($country:Country!,$language:Language!,$first:Int!,$filter:PersonFilter){popularPeople(country:$country,first:$first,filter:$filter){edges{node{id content(country:$country,language:$language){fullName}}}}}';
+async function jwTitles(filter,first){const d=await jw(TITLE_Q,{country:'TW',language:'zh',first:first||8,filter});return (d.popularTitles?.edges||[]).map(e=>e.node)}
+function poster(c){return c&&c.posterUrl?'https://images.justwatch.com'+c.posterUrl.replace('{profile}','s166').replace('{format}','jpg'):null}
+const T2S={'遊':'游','戲':'戏','獸':'兽','決':'决','鬥':'斗','門':'门','豪':'豪','與':'与','麼':'么','這':'这','裡':'里','還':'还','過':'过','後':'后','來':'来','對':'对','開':'开','關':'关','風':'风','雲':'云','龍':'龙','鳳':'凤','華':'华','夢':'梦','靈':'灵','戰':'战','殺':'杀','復':'复','聯':'联','終':'终','傳':'传','說':'说','記':'记','錄':'录','實':'实','線':'线','網':'网','視':'视','聽':'听','聲':'声','樂':'乐','歡':'欢','傷':'伤','淚':'泪','紅':'红','藍':'蓝','綠':'绿','黃':'黄','銀':'银','鐵':'铁','鋼':'钢','俠':'侠','偵':'侦','賊':'贼','盜':'盗','寶':'宝','島':'岛','際':'际','飛':'飞','機':'机','車':'车','馬':'马','鳥':'鸟','貓':'猫','豬':'猪','獅':'狮','龜':'龟','蟲':'虫','櫻':'樱','蘭':'兰','蓮':'莲','張':'张','劉':'刘','陳':'陈','楊':'杨','吳':'吴','鄭':'郑','謝':'谢','許':'许','蘇':'苏','盧':'卢','蔣':'蒋','賈':'贾','魏':'魏','薛':'薛','葉':'叶','閻':'阎','餘':'余','鍾':'钟','譚':'谭','廖':'廖','鄒':'邹','陸':'陆','顧':'顾','邵':'邵','萬':'万','錢':'钱','湯':'汤','黎':'黎','賀':'贺','賴':'赖','龔':'龚','達':'达','魷':'鱿','魚':'鱼','國':'国','劇':'剧','場':'场','電':'电','愛':'爱','戀':'恋','時':'时','間':'间','們':'们','個':'个','為':'为','魷':'鱿','魚':'鱼','達':'达','與':'与','神':'神','國':'国','劇':'剧','場':'场','電':'电','影':'影','愛':'爱','戀':'恋','時':'时','間':'间','這':'这','裡':'里','們':'们','個':'个','為':'为','麼':'么','還':'还','過':'过','後':'后','來':'来','對':'对','開':'开','關':'关','門':'门','風':'风','雲':'云','龍':'龙','鳳':'凤','華':'华','麗':'丽','夢':'梦','靈':'灵','戰':'战','爭':'争','殺':'杀','復':'复','仇':'仇','聯':'联','盟':'盟','終':'终','結':'结','傳':'传','說':'说','記':'记','錄':'录','實':'实','際':'际','線':'线','網':'网','絡':'络','視':'视','聽':'听','聲':'声','樂':'乐','歡':'欢','喜':'喜','悲':'悲','傷':'伤','淚':'泪','笑':'笑','哭':'哭','紅':'红','藍':'蓝','綠':'绿','黃':'黄','黑':'黑','白':'白','銀':'银','鐵':'铁','鋼':'钢','俠':'侠','客':'客','探':'探','偵':'侦','警':'警','賊':'贼','盜':'盗','寶':'宝','藏':'藏','島':'岛','海':'海','洋':'洋','星':'星','際':'际','銀':'银','河':'河','宇':'宇','宙':'宙','飛':'飞','機':'机','車':'车','馬':'马','鳥':'鸟','貓':'猫','狗':'狗','豬':'猪','熊':'熊','獅':'狮','虎':'虎','狼':'狼','狐':'狐','兔':'兔','龜':'龟','蛇':'蛇','蟲':'虫','蝶':'蝶','蜂':'蜂','櫻':'樱','蘭':'兰','蓮':'莲','菊':'菊','梅':'梅','桃':'桃','李':'李','王':'王','張':'张','劉':'刘','陳':'陈','楊':'杨','黃':'黄','周':'周','吳':'吴','鄭':'郑','謝':'谢','郭':'郭','許':'许','蘇':'苏','盧':'卢','蔣':'蒋','蔡':'蔡','賈':'贾','丁':'丁','魏':'魏','薛':'薛','葉':'叶','閻':'阎','餘':'余','潘':'潘','杜':'杜','戴':'戴','夏':'夏','鍾':'钟','汪':'汪','田':'田','任':'任','姜':'姜','範':'范','方':'方','石':'石','姚':'姚','譚':'谭','廖':'廖','鄒':'邹','熊':'熊','金':'金','陸':'陆','郝':'郝','孔':'孔','白':'白','崔':'崔','康':'康','毛':'毛','邱':'邱','秦':'秦','江':'江','史':'史','顧':'顾','侯':'侯','邵':'邵','孟':'孟','龍':'龙','萬':'万','段':'段','雷':'雷','錢':'钱','湯':'汤','尹':'尹','黎':'黎','易':'易','常':'常','武':'武','莫':'莫','賀':'贺','賴':'赖','龔':'龚','文':'文'};
+function norm(x){return String(x||'').split('').map(c=>T2S[c]||c).join('').toLowerCase().replace(/[\s:：·・\-—_，,。.!！?？]/g,'')}
+function relevance(node,raw){const t=norm(node.content?.title),q=norm(raw);if(t===q)return 3;if(t.startsWith(q))return 2;const cr=(node.content?.credits||[]).some(c=>norm(c.name)===q||norm(c.characterName)===q);return cr?2:1}
+function groupByPlatform(nodes){
+ const groups={};
+ nodes.forEach(n=>{const seen=new Set();const rank={'_4K':3,'HD':2,'SD':1};[...(n.offers||[])].sort((a,b)=>(rank[b.presentationType]||0)-(rank[a.presentationType]||0)).forEach(o=>{const name=o.package?.clearName;if(!name)return;const key=name+'|'+n.id+'|'+o.monetizationType;if(seen.has(key))return;seen.add(key);(groups[name]=groups[name]||[]).push({node:n,offer:o})})});
+ return groups;
+}
+function renderGroups(nodes,raw){
+ const groups=groupByPlatform(nodes);const names=Object.keys(groups).sort((a,b)=>groups[b].length-groups[a].length);
+ if(!names.length)return '<div class="card">台灣平台未查到上架（JustWatch TW 無 offer 資料，不代表絕對沒有）。</div>';
+ return names.map(name=>'<div class="card"><h3>📺 '+esc(name)+'</h3>'+groups[name].map(({node,offer})=>{
+  const c=node.content||{};const po=poster(c);
+  return '<div class="movie" style="margin:10px 0">'+(po?'<img class="poster" style="width:56px;height:84px;flex-basis:56px" loading="lazy" src="'+esc(po)+'" onerror="this.remove()">':'')+'<div><b>'+esc(c.title)+'</b>'+(c.originalReleaseYear?' <span class="meta">('+c.originalReleaseYear+')</span>':'')+'<div class="meta">'+esc(MON[offer.monetizationType]||offer.monetizationType)+(offer.presentationType?'・'+esc(offer.presentationType):'')+'</div><a class="btn" target="_blank" href="'+esc(offer.standardWebURL)+'">▶ 在 '+esc(name)+' 觀看</a></div></div>';
+ }).join('')+'</div>').join('');
+}
+async function search(){
+ const raw=$('q').value.trim();if(!raw)return;
+ $('plats').innerHTML='<div class="card">🔎 正在一鍵全搜台灣各平台「'+esc(raw)+'」…（查 JustWatch TW 上架資料，約數秒）</div>';
+ $('yt').innerHTML='<div class="card"><h3>▶ YouTube 預告／短影音</h3><iframe loading="lazy" allowfullscreen src="https://www.youtube.com/embed?listType=search&list='+encodeURIComponent(raw+' 預告')+'"></iframe><div class="meta">若嵌入無法播放：<a style="color:#9fc1ff" target="_blank" href="https://www.youtube.com/results?search_query='+encodeURIComponent(raw+' 預告')+'">在 YouTube 開啟搜尋</a></div></div>';
+ try{
+  const [titles,people]=await Promise.all([
+   jwTitles({searchQuery:raw},8).catch(()=>[]),
+   jw(PEOPLE_Q,{country:'TW',language:'zh',first:3,filter:{searchQuery:raw}}).then(d=>(d.popularPeople?.edges||[]).map(e=>e.node)).catch(()=>[])
+  ]);
+  let html='';
+  const strong=titles.filter(n=>relevance(n,raw)>=2);
+  const exact=titles.filter(n=>relevance(n,raw)===3);
+  const showTitles=(people.length&&!exact.length?[]:(strong.length?[...strong].sort((a,b)=>relevance(b,raw)-relevance(a,raw)):titles)).slice(0,5);
+  if(showTitles.length){
+   html+='<h3>🎬 作品搜尋「'+esc(raw)+'」— 台灣上架平台（依平台分組）</h3>'+renderGroups(showTitles,raw);
+   const others=titles.filter(n=>!showTitles.includes(n));
+   if(others.length)html+='<div class="card"><h3>其他相關作品</h3>'+others.map(n=>{const pkgs=[...new Set((n.offers||[]).map(o=>o.package?.clearName).filter(Boolean))];return '<div class="meta" style="margin:6px 0"><b style="color:#f2f3f5">'+esc(n.content?.title)+'</b>'+(n.content?.originalReleaseYear?' ('+n.content.originalReleaseYear+')':'')+'：'+(pkgs.length?esc(pkgs.join('、')):'未查到上架')+'</div>'}).join('')+'</div>';
+  }
+  // 人物（演員）作品
+  const person=people[0];
+  if(person){
+   const works=await jwTitles({personId:person.id},10).catch(()=>[]);
+   if(works.length)html+='<h3>👤 人物「'+esc(person.content?.fullName||raw)+'」的作品 — 台灣上架平台</h3>'+renderGroups(works.slice(0,10),raw);
+  }
+  if(!html){
+   // 角色名等查不到時，用中文維基解析作品名再查一次
+   try{
+    const wr=await fetch('https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch='+encodeURIComponent(raw)+'&format=json&origin=*&srlimit=3');
+    const wd=await wr.json();const hits=(wd.query?.search||[]).map(x=>x.title).filter(t=>norm(t)!==norm(raw));
+    for(const hit of hits){
+     const wt=await jwTitles({searchQuery:hit},5).catch(()=>[]);
+     const s2=wt.filter(n=>relevance(n,hit)>=2);
+     if(s2.length){html='<h3>🎬 「'+esc(raw)+'」相關作品「'+esc(hit)+'」— 台灣上架平台</h3>'+renderGroups(s2.slice(0,4),hit);break}
+    }
+   }catch(e){}
+  }
+  if(!html)html='<div class="card">查不到「'+esc(raw)+'」的台灣上架資料。可能尚未在台灣串流上架，或名稱寫法不同，換個寫法再試。</div>';
+  const found=new Set();[...showTitles].forEach(n=>(n.offers||[]).forEach(o=>found.add((o.package?.clearName||'').toLowerCase())));
+  const alias={'disney+':'disney plus','max (hbo)':'hbo max','apple tv':'apple tv store','catchplay+':'catchplay'};
+  const missing=PLATFORMS.filter(p=>!found.has(alias[p[0].toLowerCase()]||p[0].toLowerCase()));
+  html+='<div class="card"><h3>未查到上架的平台</h3><div class="meta">以下平台在 JustWatch 台灣資料中未查到此作品（不代表絕對沒有，可能是未收錄；點平台名可自行確認）：</div>'+missing.map(p=>'<a class="plat" target="_blank" href="'+p[1](encodeURIComponent(raw))+'">'+esc(p[0])+'<span style="float:right;color:#9aa3b2">未查到 ›</span></a>').join('')+'<div class="meta" style="margin-top:8px">資料來源：JustWatch 台灣上架資料（經公開 CORS proxy 查詢）；MangoTV、iQIYI、WeTV、優酷、bilibili、friDay、myVideo、Hami、LiTV、ofiii、公視+ 等未收錄於 JustWatch TW 者一律標示未查到／無法查證。</div></div>';
+  $('plats').innerHTML=html;
+ }catch(e){
+  $('plats').innerHTML='<div class="card">查詢失敗（'+esc(e.message||e)+'），請稍後再按一次一鍵全搜。</div>';
+ }
 }
 render();
 </script></body></html>
