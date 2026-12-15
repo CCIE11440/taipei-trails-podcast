@@ -1420,12 +1420,13 @@
         ]
       },
       "trailMap": {
-        "title": "軍艦岩親山步道地形路線圖",
-        "imageUrl": "https://assets.hikingbook.net/users/jluuirovt4uxoedn91hvjyq/3th90qazktkqbqnsq91w2b99a/2c3c4b1e-707e-4807-9080-012607785b93.jpg",
-        "sourceName": "Hikingbook 路線分享（官方大地處導覽圖主機目前無法外連，暫用此圖）",
-        "sourceUrl": "https://zh-tw.hikingbook.net/hikes/%E8%BB%8D%E8%89%A6%E5%B2%A9%E8%A6%AA%E5%B1%B1%E6%AD%A5%E9%81%93%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8%E7%99%BB%E5%B1%B1%E5%8F%A3-662ceb1d",
+        "title": "軍艦岩、丹鳳山步道地圖 1000×818",
+        "imageUrl": "images/maps/ep02-junjianyan-map.jpg",
+        "downloadUrl": "images/maps/ep02-junjianyan-map.jpg",
+        "sourceName": "TRAVELER Luxe 旅人誌",
+        "sourceUrl": "https://www.travelerluxe.com/article/desc/230008922",
         "checkedAt": "2026-12-15",
-        "note": "官方導覽圖待大地處主機恢復後換回；版權屬來源。"
+        "note": "使用者指定改用此圖；版權屬 TRAVELER Luxe 旅人誌／原來源。"
       }
     },
     {
