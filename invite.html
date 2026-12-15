@@ -97,7 +97,7 @@ function draw(){
   for(var i=list.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=list[i];list[i]=list[j];list[j]=t;}
   var five=list.slice(0,5);
   document.getElementById("people").innerHTML=five.map(function(p){
-    var gh=(p.github&&/^https:\/\//.test(p.github))?'<div style="margin-top:8px"><a href="'+esc(p.github)+'" target="_blank" rel="noopener">'+T("githubLink")+'</a></div>':'';
+    var gh=(p.github&&/^https:\/\//.test(p.github))?'<div style="margin-top:8px;word-break:break-all"><a href="'+esc(p.github)+'" target="_blank" rel="noopener">'+T("githubLink")+'<br>'+esc(p.github)+'</a></div>':'';
     return '<div class="person"><div class="ava">'+esc(p.avatar)+'</div><div class="name">'+esc(p.name)+'</div><div class="code">'+esc(p.code)+'</div><button data-code="'+esc(p.code)+'">'+T("copy")+'</button>'+gh+'</div>';
   }).join("");
   document.querySelectorAll("#people button").forEach(function(b){
