@@ -4,6 +4,163 @@
   "spotify": "https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh",
   "episodes": [
     {
+      "number": 10,
+      "slug": "episode-f72951c9-2026-12-15",
+      "title": "三峽大板根步道：付費雨林三環、溫泉套票與末班車全攻略",
+      "description": "C爸與小晴走新北三峽大板根付費森林步道：一環30分鐘親子、二環60到90分鐘、三環90到120分鐘挑戰，門票全票250元、學生軍警200元、優待150元，森林08:00到17:00。一日遊套票逍遙遊平日550元假日650元含露天SPA，椰林遊與精緻遊價格、住大板根森林溫泉酒店兩天一夜行程與房價、溫泉公車假日末班車與807插角大板根站班次、三峽老街美食六家，附帶比較東眼山與滿月圓怎麼選怎麼串。價格時刻2026-12-16查證，以官網為準。節目聲音由AI生成，笑聲由ElevenLabs生成。每天早上6:30一集，歡迎分享！",
+      "publishedAt": "2026-12-16",
+      "durationSeconds": 848,
+      "durationLabel": "14 分 08 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep10.mp3",
+      "county": "新北市",
+      "district": "三峽區",
+      "photos": [
+        {
+          "caption": "大板根原始森林步道",
+          "sourceName": "小蚊子愛飛飛",
+          "sourceUrl": "https://litwenblog.com/sanxia-thegreatroots/",
+          "url": "https://litwenblog.com/wp-content/uploads/2026/12/20261027052.jpg"
+        },
+        {
+          "caption": "大板根幹花榕板根",
+          "sourceName": "小蚊子愛飛飛",
+          "sourceUrl": "https://litwenblog.com/sanxia-thegreatroots/",
+          "url": "https://litwenblog.com/wp-content/uploads/2026/12/20261027064.jpg"
+        },
+        {
+          "caption": "大板根彩虹吊橋",
+          "sourceName": "小蚊子愛飛飛",
+          "sourceUrl": "https://litwenblog.com/sanxia-thegreatroots/",
+          "url": "https://litwenblog.com/wp-content/uploads/2026/12/20261027067.jpg"
+        },
+        {
+          "caption": "大板根森林步道石階",
+          "sourceName": "阿一一之食意旅遊",
+          "sourceUrl": "https://paulyear.com/thegreatrootsresort/",
+          "url": "https://paulyear.com/wp-content/uploads/20240121220342_0.jpg"
+        },
+        {
+          "caption": "大板根九丁榕板根",
+          "sourceName": "阿一一之食意旅遊",
+          "sourceUrl": "https://paulyear.com/thegreatrootsresort/",
+          "url": "https://paulyear.com/wp-content/uploads/20240121220350_0.jpg"
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "三峽景點「大板根森林溫泉酒店」熱帶雨林步道、美人湯SPA、恐龍展探險",
+          "sourceName": "小蚊子愛飛飛",
+          "url": "https://litwenblog.com/sanxia-thegreatroots/",
+          "image": "https://litwenblog.com/wp-content/uploads/2026/12/20261027024.jpg"
+        },
+        {
+          "title": "大板根森林溫泉酒店｜台北親子飯店～森林步道、美人湯、可愛大恐龍一次滿足",
+          "sourceName": "阿一一之食意旅遊",
+          "url": "https://paulyear.com/thegreatrootsresort/",
+          "image": "https://paulyear.com/wp-content/uploads/20240121220505_0.jpg"
+        },
+        {
+          "title": "〖大板根森林溫泉渡假村〗門票、泡湯價格、住宿與接駁車（2026最新）",
+          "sourceName": "藝文玩台灣",
+          "url": "https://evenwang.tw/dabangen-forest-hot-spring/",
+          "image": "https://litwenblog.com/wp-content/uploads/2026/12/20261027002.jpg"
+        }
+      ],
+      "spotifyUrl": "",
+      "youtube": [
+        {
+          "videoId": "Stnncj_GVp0",
+          "title": "大板根一泊二食小旅行精華影片",
+          "channel": "阿一一之食意旅遊",
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=Stnncj_GVp0",
+          "checkedAt": "2026-12-16"
+        },
+        {
+          "videoId": "M-HtnxumATk",
+          "title": "大板根森林溫泉酒店住宿與恐龍森林",
+          "channel": "緹雅瑪 美食旅遊趣",
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=M-HtnxumATk",
+          "checkedAt": "2026-12-16"
+        },
+        {
+          "videoId": "4jAYRCnDU5E",
+          "title": "大板根森林溫泉酒店園區介紹",
+          "channel": "緹雅瑪 美食旅遊趣",
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=4jAYRCnDU5E",
+          "checkedAt": "2026-12-16"
+        }
+      ],
+      "hikingbiji": {
+        "checkedAt": "2026-12-16",
+        "tasks": [],
+        "reviewsNote": "大板根為付費園區步道，查無健行筆記專屬任務與公開GPX路線頁，不推測數字；請用本集官方高畫質導覽圖選環，並查網友心得參考最新路況，門票與班次以官網為準。"
+      },
+      "foodMap": {
+        "checkedAt": "2026-12-16",
+        "area": "三峽老街",
+        "embedQuery": "三峽老街美食 新北市三峽區",
+        "places": [
+          {
+            "name": "山泉水手工豆花店",
+            "desc": "民生街手工豆花，山泉水製作滑嫩綿密，招牌豆花選兩種配料，紅豆、花生、湯圓都受歡迎。",
+            "rating": 4.3,
+            "reviews": 3815,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E6%B3%89%E6%B0%B4%E6%89%8B%E5%B7%A5%E8%B1%86%E8%8A%B1%E5%BA%97%20%E6%B0%91%E7%94%9F%E8%A1%97149%E8%99%9F%20%E4%B8%89%E5%B3%BD%E5%8D%80"
+          },
+          {
+            "name": "河南砂鍋手工扯麵",
+            "desc": "光明路寬扯麵像皮帶，番茄蛋麵酸香開胃，清燉牛肉麵湯頭清甜，小碗份量就很威。",
+            "rating": 4.1,
+            "reviews": 2846,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%B3%E5%8D%97%E7%A0%82%E9%8D%8B%E6%89%8B%E5%B7%A5%E6%89%AF%E9%BA%B5%20%E5%85%89%E6%98%8E%E8%B7%AF26%E8%99%9F%20%E4%B8%89%E5%B3%BD%E5%8D%80"
+          },
+          {
+            "name": "東道飲食亭",
+            "desc": "仁愛街古早味排骨飯、炸雞腿飯加碎冰冬瓜茶，平價大份量，在地人從小吃到大。",
+            "rating": 3.9,
+            "reviews": 3466,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E9%81%93%E9%A3%B2%E9%A3%9F%E4%BA%AD%20%E4%BB%81%E6%84%9B%E8%A1%977%E8%99%9F%20%E4%B8%89%E5%B3%BD%E5%8D%80"
+          },
+          {
+            "name": "古伯手工米苔目",
+            "desc": "民權街手工米苔目滑溜Q彈，乾淋醬、濕配切仔麵湯頭，再切油豆腐和大腸。",
+            "rating": 4.0,
+            "reviews": 1354,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%A4%E4%BC%AF%E6%89%8B%E5%B7%A5%E7%B1%B3%E8%8B%94%E7%9B%AE%20%E6%B0%91%E6%AC%8A%E8%A1%979%E8%99%9F%20%E4%B8%89%E5%B3%BD%E5%8D%80"
+          },
+          {
+            "name": "勇伯豆花",
+            "desc": "民權街老街口人氣豆花，配芋圓和綠豆，料好實在，避開尖峰不用久等。",
+            "rating": 4.4,
+            "reviews": 1250,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8B%87%E4%BC%AF%E8%B1%86%E8%8A%B1%20%E6%B0%91%E6%AC%8A%E8%A1%97139%E8%99%9F%20%E4%B8%89%E5%B3%BD%E5%8D%80"
+          },
+          {
+            "name": "甘樂食堂",
+            "desc": "清水街百年古厝大地料理，在地食材天然釀酵，想吃慢一點選這家。",
+            "rating": 4.3,
+            "reviews": 949,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%94%98%E6%A8%82%E9%A3%9F%E5%A0%82%20%E6%B8%85%E6%B0%B4%E8%A1%97317%E8%99%9F%20%E4%B8%89%E5%B3%BD%E5%8D%80"
+          }
+        ]
+      },
+      "trailMap": {
+        "title": "大板根園區導覽圖（一/二/三環步道、植物導覽、館舍交通）1655×3119",
+        "imageUrl": "images/maps/ep10-dabangan-map.jpg",
+        "downloadUrl": "images/maps/ep10-dabangan-map.jpg",
+        "sourceName": "大板根森林溫泉酒店官網",
+        "sourceUrl": "https://www.thegreatroots.com/dinosaur2/",
+        "checkedAt": "2026-12-15",
+        "note": "官方2026年新版高畫質導覽圖；版權屬大板根森林溫泉酒店。"
+      }
+    },
+    {
       "number": 9,
       "slug": "episode-9121a2a7-2026-12-14",
       "title": "台北文山指南宮千階：竹柏參道一千兩百階上仙公廟",
