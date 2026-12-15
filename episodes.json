@@ -499,12 +499,13 @@
         ]
       },
       "trailMap": {
-        "title": "仙跡岩步道導覽圖（兩端登山口與支線）1220×946",
-        "imageUrl": "https://megapx-assets.dcard.tw/images/27b708a1-90c9-4944-97be-679a94cced9f/1280.jpeg",
-        "sourceName": "Dcard 登山版轉載（北市府親山步道圖風格；官方主機圖較舊較小）",
-        "sourceUrl": "https://www.dcard.tw/f/hiking/p/253474571",
+        "title": "仙跡岩步道導覽圖 600×463",
+        "imageUrl": "images/maps/ep07-xianjiyan-map.jpg",
+        "downloadUrl": "images/maps/ep07-xianjiyan-map.jpg",
+        "sourceName": "健行筆記",
+        "sourceUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=49",
         "checkedAt": "2026-12-15",
-        "note": "版權屬原來源。"
+        "note": "使用者指定改用此圖；版權屬健行筆記／原來源。"
       }
     },
     {
