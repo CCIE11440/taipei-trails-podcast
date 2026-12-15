@@ -160,6 +160,14 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ruins%20Coffee%20Roasters%20%E5%BB%A2%E5%A2%9F%20%E6%B9%96%E6%9D%91%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80"
           }
         ]
+      },
+      "trailMap": {
+        "title": "指南宮導覽資訊圖（含千階親山步道）4002×2400",
+        "imageUrl": "https://www.chih-nan-temple.org/upload_files/web/uploadfile/2023031714/original/230317142343745260.jpg",
+        "sourceName": "台北指南宮官網",
+        "sourceUrl": "https://www.chih-nan-temple.org/?act=menuinfo&ml_id=20221018027",
+        "checkedAt": "2026-12-15",
+        "note": "官方全覽導覽圖，千階步道在左側；版權屬來源。"
       }
     },
     {
@@ -312,6 +320,14 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A5%95%E9%A0%86%E8%BB%92%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E7%A4%81%E6%BA%AA%E8%B7%AF%E4%BA%94%E6%AE%B596%E8%99%9F"
           }
         ]
+      },
+      "trailMap": {
+        "title": "聖母登山步道（抹茶山）詳細路線圖 2150×3024",
+        "imageUrl": "https://recreation.forest.gov.tw/Files/RT/Photo/009/01/009_MAP.jpg",
+        "sourceName": "農業部林業及自然保育署 台灣山林悠遊網",
+        "sourceUrl": "https://recreation.forest.gov.tw/Trail/RT?tr_id=009",
+        "checkedAt": "2026-12-15",
+        "note": "官方等高線路線圖含里程與海拔剖面；版權屬來源。"
       }
     },
     {
@@ -481,6 +497,14 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E5%BB%9A%E6%88%BF%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E8%8F%AF%E8%A1%9724%E8%99%9F"
           }
         ]
+      },
+      "trailMap": {
+        "title": "仙跡岩步道導覽圖（兩端登山口與支線）1220×946",
+        "imageUrl": "https://megapx-assets.dcard.tw/images/27b708a1-90c9-4944-97be-679a94cced9f/1280.jpeg",
+        "sourceName": "Dcard 登山版轉載（北市府親山步道圖風格；官方主機圖較舊較小）",
+        "sourceUrl": "https://www.dcard.tw/f/hiking/p/253474571",
+        "checkedAt": "2026-12-15",
+        "note": "版權屬原來源。"
       }
     },
     {
@@ -666,6 +690,14 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8E%8A%E8%A8%98%E7%89%9B%E8%82%89%E9%BA%B5%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E6%9D%B1%E9%8E%AE%E4%BB%81%E6%84%9B%E8%B7%AF248%E8%99%9F"
           }
         ]
+      },
+      "trailMap": {
+        "title": "飛鳳山・觀日坪健身步道導覽圖（現場官方導覽牌）850×566",
+        "imageUrl": "https://cdn.walkerland.com.tw/images/upload/article/2023/07/m73892/1585e8dc60193afff0e20b6b90c7935766fca6ec.jpg",
+        "sourceName": "WalkerLand 窩客島（牌面為新竹縣衛生局、芎林鄉公所等官方製作；官方無數位圖檔）",
+        "sourceUrl": "https://www.walkerland.com.tw/article/view/365103",
+        "checkedAt": "2026-12-15",
+        "note": "版權屬來源。"
       }
     },
     {
@@ -835,6 +867,14 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E4%B9%8B%E9%84%89%E9%A2%A8%E5%91%B3%E9%A4%90%E5%BB%B3%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B51%E8%99%9F"
           }
         ]
+      },
+      "trailMap": {
+        "title": "臺中市大坑登山步道總導覽圖（含9號步道）1024×724",
+        "imageUrl": "https://taichung.travel/content/images/attractions/50040/1024x768_image637683474360894097.jpg",
+        "sourceName": "臺中市政府觀光旅遊局 臺中觀光旅遊網",
+        "sourceUrl": "https://travel.taichung.gov.tw/en/attractions/intro/1474",
+        "checkedAt": "2026-12-15",
+        "note": "官方總導覽圖，9號步道標示1.6公里；版權屬來源。"
       }
     },
     {
@@ -1004,6 +1044,14 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E4%B8%89%E5%B3%BD%E7%89%9B%E8%A7%92%20%E8%80%81%E8%A1%97%E5%BA%97%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E5%B3%BD%E5%8D%80%E6%B0%91%E6%AC%8A%E8%A1%9743%E8%99%9F"
           }
         ]
+      },
+      "trailMap": {
+        "title": "東眼山國家森林遊樂區導覽圖（115年6月版）1920×1295",
+        "imageUrl": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/0200003/01/%E5%85%AC%E5%85%B1%E5%9C%96%E6%A8%99_%E6%9D%B1%E7%9C%BC%E5%B1%B1%E5%96%AE%E5%BC%B5%E5%9C%B0%E5%9C%96(115.06.15.p%E5%9C%96%E7%89%88)202606150.jpg",
+        "sourceName": "農業部林業及自然保育署 台灣山林悠遊網",
+        "sourceUrl": "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200003",
+        "checkedAt": "2026-12-15",
+        "note": "官方最新版導覽圖；版權屬來源。"
       }
     },
     {
@@ -1186,6 +1234,14 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%87%95%E5%B1%B1%E6%B9%AF%E5%9C%93%20%E6%B0%B8%E6%98%A5%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%99%8E%E6%9E%97%E8%A1%97108%E5%B7%B711%E8%99%9F"
           }
         ]
+      },
+      "trailMap": {
+        "title": "臺北大縱走第六段路線圖（經四獸山含虎山）1291×829",
+        "imageUrl": "https://www-ws.gov.taipei/001/Upload/785/relpic/57359/8453009/aa6104d4-a9bb-45c9-9ea6-5717985feaf6.png",
+        "sourceName": "臺北大縱走官網（臺北市政府工務局大地工程處）",
+        "sourceUrl": "https://taipeigrandtrail.gov.taipei/News_Content.aspx?n=C94E32183886B2B7&sms=0D4775CC3E9CCAF5&s=F3CDC95BDEB533D2",
+        "checkedAt": "2026-12-15",
+        "note": "官方高解析路線圖；版權屬來源，點圖至官方原圖下載。"
       }
     },
     {
@@ -1361,6 +1417,14 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E9%BE%9C%E4%BC%AF%E5%8F%A4%E6%97%A9%E5%91%B3%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E7%9F%B3%E7%89%8C%E8%B7%AF%E4%BA%8C%E6%AE%B575%E5%B7%B78%E8%99%9F"
           }
         ]
+      },
+      "trailMap": {
+        "title": "軍艦岩親山步道地形路線圖",
+        "imageUrl": "https://assets.hikingbook.net/users/jluuirovt4uxoedn91hvjyq/3th90qazktkqbqnsq91w2b99a/2c3c4b1e-707e-4807-9080-012607785b93.jpg",
+        "sourceName": "Hikingbook 路線分享（官方大地處導覽圖主機目前無法外連，暫用此圖）",
+        "sourceUrl": "https://zh-tw.hikingbook.net/hikes/%E8%BB%8D%E8%89%A6%E5%B2%A9%E8%A6%AA%E5%B1%B1%E6%AD%A5%E9%81%93%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8%E7%99%BB%E5%B1%B1%E5%8F%A3-662ceb1d",
+        "checkedAt": "2026-12-15",
+        "note": "官方導覽圖待大地處主機恢復後換回；版權屬來源。"
       }
     },
     {
@@ -1541,6 +1605,14 @@
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%9A%B1%E5%AE%B6%E6%8B%89%E9%BA%B5%20%E5%A3%AB%E6%9E%97%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
           }
         ]
+      },
+      "trailMap": {
+        "title": "臺北大縱走第五段路線圖（含劍潭山親山步道、老地方觀機平台）1284×741",
+        "imageUrl": "https://www-ws.gov.taipei/001/Upload/785/relpic/57359/8453003/78c0456e-17ea-4580-9a1b-5be6a5c58294.png",
+        "sourceName": "臺北大縱走官網（臺北市政府工務局大地工程處）",
+        "sourceUrl": "https://taipeigrandtrail.gov.taipei/News_Content.aspx?n=C94E32183886B2B7&sms=0D4775CC3E9CCAF5&s=BBF500B26F7707BA",
+        "checkedAt": "2026-12-15",
+        "note": "官方高解析路線圖，範圍含整段大縱走第五段；版權屬來源，點圖至官方原圖下載。"
       }
     }
   ]
