@@ -4,6 +4,165 @@
   "spotify": "https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh",
   "episodes": [
     {
+      "number": 11,
+      "slug": "episode-f6b6b004-2026-12-16",
+      "title": "平溪孝子山三峰：鋼梯上的小黃山與情侶的約定",
+      "description": "跟著C爸走步道第十一集：新北平溪孝子山、慈母峰、普陀山三峰連走。靜安路二段登山口封閉改道、鋼梯登頂、平溪線與795公車末班車、平溪老街美食5家、虎頭蜂避蜂小常識。本集特別來賓子翔與庭妤為虛構角色，聲音由AI生成。笑聲由 ElevenLabs 生成。",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": 673,
+      "durationLabel": "11 分 13 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep11.mp3",
+      "county": "新北市",
+      "district": "平溪區",
+      "photos": [
+        {
+          "caption": "孝子山鋼梯沿瘦削岩峰向上",
+          "sourceName": "Hikingbook 孝子山三峰攻略",
+          "sourceUrl": "https://zh-tw.hikingbook.net/posts/%E5%AD%9D%E5%AD%90%E5%B1%B1-%E6%85%88%E6%AF%8D%E5%B3%B0-%E6%99%AE%E9%99%80%E5%B1%B1-%E7%99%BB%E5%B1%B1%E6%94%BB%E7%95%A5-gpx",
+          "url": "https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c49-4872-7b44-be56-55061c512133.jfif"
+        },
+        {
+          "caption": "林間苔蘚石階",
+          "sourceName": "Hikingbook 孝子山三峰攻略",
+          "sourceUrl": "https://zh-tw.hikingbook.net/posts/%E5%AD%9D%E5%AD%90%E5%B1%B1-%E6%85%88%E6%AF%8D%E5%B3%B0-%E6%99%AE%E9%99%80%E5%B1%B1-%E7%99%BB%E5%B1%B1%E6%94%BB%E7%95%A5-gpx",
+          "url": "https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c48-bac4-7de6-9648-836ee12d1057.jfif"
+        },
+        {
+          "caption": "慈母峰岩面階梯與扶繩",
+          "sourceName": "Hikingbook 孝子山三峰攻略",
+          "sourceUrl": "https://zh-tw.hikingbook.net/posts/%E5%AD%9D%E5%AD%90%E5%B1%B1-%E6%85%88%E6%AF%8D%E5%B3%B0-%E6%99%AE%E9%99%80%E5%B1%B1-%E7%99%BB%E5%B1%B1%E6%94%BB%E7%95%A5-gpx",
+          "url": "https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c4a-c8f9-78f8-98f8-4a7212b8df5f.jfif"
+        },
+        {
+          "caption": "平溪群峰遠景",
+          "sourceName": "Hikingbook 孝子山三峰攻略",
+          "sourceUrl": "https://zh-tw.hikingbook.net/posts/%E5%AD%9D%E5%AD%90%E5%B1%B1-%E6%85%88%E6%AF%8D%E5%B3%B0-%E6%99%AE%E9%99%80%E5%B1%B1-%E7%99%BB%E5%B1%B1%E6%94%BB%E7%95%A5-gpx",
+          "url": "https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c4e-d518-7655-86db-e7817f455939.jfif"
+        },
+        {
+          "caption": "觀音洞岩壁與觀音像",
+          "sourceName": "Hikingbook 孝子山三峰攻略",
+          "sourceUrl": "https://zh-tw.hikingbook.net/posts/%E5%AD%9D%E5%AD%90%E5%B1%B1-%E6%85%88%E6%AF%8D%E5%B3%B0-%E6%99%AE%E9%99%80%E5%B1%B1-%E7%99%BB%E5%B1%B1%E6%94%BB%E7%95%A5-gpx",
+          "url": "https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c51-062c-70fe-b378-176992ac89a3.jfif"
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "孝子山、慈母峰、普陀山登山攻略：附路線 GPX、交通與難度",
+          "sourceName": "Hikingbook",
+          "url": "https://zh-tw.hikingbook.net/posts/%E5%AD%9D%E5%AD%90%E5%B1%B1-%E6%85%88%E6%AF%8D%E5%B3%B0-%E6%99%AE%E9%99%80%E5%B1%B1-%E7%99%BB%E5%B1%B1%E6%94%BB%E7%95%A5-gpx",
+          "image": "https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c49-4872-7b44-be56-55061c512133.jfif"
+        }
+      ],
+      "spotifyUrl": "",
+      "youtube": [
+        {
+          "videoId": "lj_iFekC5ks",
+          "title": "挑戰平溪三峰!孝子山，慈母峰，普陀山｜驚險又美麗的登山｜最後吃在地美食小吃",
+          "channel": "",
+          "lang": "zh",
+          "tier": "unverified-views",
+          "views": null,
+          "url": "https://www.youtube.com/watch?v=lj_iFekC5ks",
+          "checkedAt": "2026-12-17"
+        },
+        {
+          "videoId": "oYUVa1IurRo",
+          "title": "〖4K 60fps〗平溪神級奇景：五月雪桐花、孝子山雲海全紀錄｜山海一瞬間",
+          "channel": "山海一瞬間",
+          "lang": "zh",
+          "tier": "unverified-views",
+          "views": null,
+          "url": "https://www.youtube.com/watch?v=oYUVa1IurRo",
+          "checkedAt": "2026-12-17"
+        },
+        {
+          "videoId": "rGTzeUtvslA",
+          "title": "Pingxi Crags: Xiaozishan Aerial Tour",
+          "channel": "Foreigners in Taiwan",
+          "lang": "en",
+          "tier": "unverified-views",
+          "views": null,
+          "url": "https://www.youtube.com/watch?v=rGTzeUtvslA",
+          "checkedAt": "2026-12-17"
+        }
+      ],
+      "hikingbiji": {
+        "checkedAt": "2026-12-17",
+        "tasks": [],
+        "reviewsNote": "孝子山查無健行筆記專屬任務，站上亦未查得直接路線頁；改列網友心得2篇（經健行筆記同步至LINE TODAY，點閱數公開頁未顯示，不推測）。GPX與離線地圖可參考Hikingbook三峰攻略（下載次數未公開顯示）。",
+        "reviews": [
+          {
+            "title": "孝子山.慈母峰.普陀山〖母慈子孝 風雨再大都不怕〗",
+            "author": "李斯特",
+            "views": null,
+            "url": "https://today.line.me/tw/v3/article/QYv9lz",
+            "checkedAt": "2026-12-17",
+            "note": "健行筆記網友心得（LINE TODAY同步），2020-09-05發布，點閱數未顯示"
+          },
+          {
+            "title": "新北。平溪孝子山｜慈母峰｜普陀山一次挑戰三個刺激攀岩展望佳的小山峰",
+            "author": "珠珠",
+            "views": null,
+            "url": "https://today.line.me/tw/v3/article/wxD3mG",
+            "checkedAt": "2026-12-17",
+            "note": "健行筆記網友心得（LINE TODAY同步），2021-02-16行程，點閱數未顯示"
+          }
+        ]
+      },
+      "foodMap": {
+        "checkedAt": "2026-12-17",
+        "area": "平溪老街、菁桐、十分",
+        "embedQuery": "平溪老街美食 新北市平溪區",
+        "places": [
+          {
+            "name": "鐵道熱腸-平溪香腸雞排",
+            "desc": "平溪街18號，炭烤高粱黑豬肉香腸、大腸包小腸與五味大雞排，老街排隊攤。",
+            "rating": 4.3,
+            "reviews": 473,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%90%B5%E9%81%93%E7%86%B1%E8%85%B8%20%E5%B9%B3%E6%BA%AA%E9%A6%99%E8%85%B8%E9%9B%9E%E6%8E%92"
+          },
+          {
+            "name": "平溪小希臘（蒙愛的城）",
+            "desc": "靜安路二段449號，藍白地中海風海鮮餐廳，在往孝子山路上，下山好好吃一餐。",
+            "rating": 4.9,
+            "reviews": 2177,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E6%BA%AA%E5%B0%8F%E5%B8%8C%E8%87%98%20%E8%92%99%E6%84%9B%E7%9A%84%E5%9F%8E"
+          },
+          {
+            "name": "平溪祖傳切仔麵",
+            "desc": "靜安路二段393號，古早味切仔麵、炒珠蔥、滷肉飯與小菜，在地老店。",
+            "rating": 4.4,
+            "reviews": 133,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E6%BA%AA%E7%A5%96%E5%82%B3%E5%88%87%E4%BB%94%E9%BA%B5"
+          },
+          {
+            "name": "楊家雞捲",
+            "desc": "菁桐街127號，菁桐車站斜對面三代老店，雞捲為豆皮包豬肉、芋頭絲、洋蔥現炸，週四公休。",
+            "rating": 3.8,
+            "reviews": 184,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A5%8A%E5%AE%B6%E9%9B%9E%E6%8D%B2%20%E8%8F%81%E6%A1%90"
+          },
+          {
+            "name": "十分柑ma店",
+            "desc": "十分老街旁咖啡下午茶，橘白貓店長，逛完十分瀑布來坐一下。",
+            "rating": 4.9,
+            "reviews": 159,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%81%E5%88%86%E6%9F%91ma%E5%BA%97"
+          }
+        ]
+      },
+      "trailMap": {
+        "title": "平溪觀音巖步道暨孝子山登山口改道標示圖（微笑山線官方圖，含封閉路段標示）",
+        "imageUrl": "images/maps/ep11-xiaozishan-map.png",
+        "downloadUrl": "images/maps/ep11-xiaozishan-map.png",
+        "sourceName": "新北市政府觀光旅遊網（微笑山線）",
+        "sourceUrl": "https://newtaipei.travel/zh-tw/news/detail/1480",
+        "checkedAt": "2026-12-17",
+        "note": "孝子山全線官方高解析導覽圖未公開線上版（缺口如實註明）；本圖為新北市政府官方改道標示圖，顯示觀音巖步道、封閉路段、平溪老街與平溪車站位置，版權屬新北市政府。完整三峰路線請搭配 Hikingbook GPX 攻略。"
+      }
+    },
+    {
       "number": 10,
       "slug": "episode-f72951c9-2026-12-15",
       "title": "三峽大板根步道：付費雨林三環、溫泉套票與末班車全攻略",
