@@ -4,6 +4,213 @@
   "spotify": "https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh",
   "episodes": [
     {
+      "number": 13,
+      "slug": "episode-12-huoyanshan-sanyi-miaoli-taiwans-grand-canyon-and-the-retreating-cliffs-2026-12-17",
+      "title": "Episode 12 Huoyanshan, Sanyi Miaoli: Taiwan's Grand Canyon and the Retreating Cliffs",
+      "description": "Taiwan Trails with Papa C, Episode 12: Huoyanshan in Sanyi, Miaoli (Small Hundred Peaks #035). A 6.4 km loop to the 602 m summit. The Forestry and Nature Conservation Agency reported on Dec 3, 2026 that the cliffs retreat up to 2.6 m per year, with green/yellow/red risk poles on site. Transport (TRA Sanyi Station plus taxi, last buses 5818/839), nature reserve permit boundary, six post-hike restaurants in Sanyi and Shengxing, Hiking Biji route 387. Laughter generated with ElevenLabs",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": 766,
+      "durationLabel": "12 分 46 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep13.mp3",
+      "county": "",
+      "district": "",
+      "photos": [],
+      "blogPosts": [],
+      "spotifyUrl": "",
+      "youtube": [],
+      "hikingbiji": null,
+      "foodMap": null,
+      "trailMap": null
+    },
+    {
+      "number": 12,
+      "slug": "episode-b808de93-2026-12-17",
+      "title": "第十二集 苗栗三義火炎山：台版大峽谷與崖壁退縮警示",
+      "description": "跟著C爸走步道第十二集：苗栗三義火炎山（小百岳#035）O型環狀6.4公里、三角點602公尺。林保署2026-12-03公布崖壁每年退縮最高2.6公尺、現場綠黃紅風險標桿；交通（台鐵三義站轉計程車、5818/839公車末班）、自然保留區申請界線、三義與勝興下山美食6家、健行筆記路線頁387。笑聲由 ElevenLabs 生成 / Laughter generated with ElevenLabs",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": 716,
+      "durationLabel": "11 分 56 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep12.mp3",
+      "county": "苗栗縣",
+      "district": "三義鄉",
+      "photos": [
+        {
+          "caption": "火炎山登山口出發段",
+          "sourceName": "健行筆記網友心得（broderick_hiking）",
+          "sourceUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+          "url": "https://cdntwrunning.biji.co/800_c6684392a63a1917b79f59e5f412ef81.jpg"
+        },
+        {
+          "caption": "小峽谷前原始土路與稜線初段",
+          "sourceName": "健行筆記網友心得（broderick_hiking）",
+          "sourceUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+          "url": "https://cdntwrunning.biji.co/800_5521f9f9f1e1a25d7b4d852920c31ba2.jpg"
+        },
+        {
+          "caption": "小峽谷觀景（勿近崖邊）",
+          "sourceName": "健行筆記網友心得（broderick_hiking）",
+          "sourceUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+          "url": "https://cdntwrunning.biji.co/800_54d43feb41667912c9479f530a8e23cd.jpg"
+        },
+        {
+          "caption": "大峽谷赤壁全景（台版大峽谷）",
+          "sourceName": "健行筆記網友心得（broderick_hiking）",
+          "sourceUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+          "url": "https://cdntwrunning.biji.co/800_faae0705c7548fbfe69cffee534fa627.jpg"
+        },
+        {
+          "caption": "火炎山三角點（602m、三等三角點159號）",
+          "sourceName": "健行筆記網友心得（broderick_hiking）",
+          "sourceUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+          "url": "https://cdntwrunning.biji.co/800_0df3437004d237708d63907b7fb5b4b9.jpg"
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "火炎山連走北鞍古道O型（健行筆記網友心得）",
+          "sourceName": "健行筆記",
+          "url": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+          "image": "https://cdntwrunning.biji.co/800_faae0705c7548fbfe69cffee534fa627.jpg"
+        },
+        {
+          "title": "三義木雕博物館、慈濟山茶園、火炎山北南稜縱走（健行筆記網友心得）",
+          "sourceName": "健行筆記",
+          "url": "https://hiking.biji.co/index.php?act=info&q=review&review_id=16290",
+          "image": "https://cdntwrunning.biji.co/800_5521f9f9f1e1a25d7b4d852920c31ba2.jpg"
+        }
+      ],
+      "spotifyUrl": "",
+      "youtube": [
+        {
+          "videoId": "TapbnjGIhPY",
+          "title": "〖苗栗三義〗現在去火炎山要小心了！林保署急設警示牌「年退縮2.6公尺」紅土惡地驚人現況！",
+          "channel": "亞洲旅遊台",
+          "lang": "zh",
+          "tier": "unverified-views",
+          "views": null,
+          "url": "https://www.youtube.com/watch?v=TapbnjGIhPY",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "videoId": "yILBFTMA3FU",
+          "title": "百大登山步道 火炎山部分崖壁每年退縮2.6公尺",
+          "channel": "TTV News 台視新聞",
+          "lang": "zh",
+          "tier": "unverified-views",
+          "views": null,
+          "url": "https://www.youtube.com/watch?v=yILBFTMA3FU",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "videoId": "YiNXpGiAQcc",
+          "title": "火炎山崖壁年退縮達2.6公尺 林保署監測地質、設警示牌｜20261206 公視午間新聞",
+          "channel": "公視新聞網",
+          "lang": "zh",
+          "tier": "below",
+          "views": 2282,
+          "url": "https://www.youtube.com/watch?v=YiNXpGiAQcc",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "videoId": "CHyc7nkrtvU",
+          "title": "Learn to Hike in Taiwan 1: Fire Mountain (火炎山)",
+          "channel": "The Map Room Explorers",
+          "lang": "en",
+          "tier": "unverified-views",
+          "views": null,
+          "url": "https://www.youtube.com/watch?v=CHyc7nkrtvU",
+          "checkedAt": "2026-12-18"
+        }
+      ],
+      "hikingbiji": {
+        "checkedAt": "2026-12-18",
+        "tasks": [],
+        "routeUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=387",
+        "gpxTitle": "火炎山、南鞍古道O走（APP路線頁查詢GPX）",
+        "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=387",
+        "gpxDownloads": null,
+        "gpxNote": "健行筆記公開頁未顯示各GPX下載次數，未查得、不推測；請於APP路線頁「查詢GPX」下載，免費需登入",
+        "reviewsNote": "火炎山查無健行筆記當期專屬任務（小百岳#035、2019百大必訪步道票選第一名為頭銜、非當期任務），改列網友心得2篇；心得點閱數公開頁未顯示，不推測。",
+        "reviewsUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=387",
+        "reviews": [
+          {
+            "title": "火炎山連走北鞍古道O型，苗栗虎頭山，通霄神社，通霄漁港，龍貓公車站，龍騰斷橋，四十二份坪步道，獅潭新店老街，觀魚步道，新鳳吊橋，神秘小徑，清安豆腐街，鷂婆山休閒步道",
+            "author": "broderick_hiking",
+            "views": null,
+            "url": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+            "checkedAt": "2026-12-18",
+            "note": "健行筆記網友心得，839公車伯公坑下車、O型6.4-6.5K，點閱數未顯示"
+          },
+          {
+            "title": "三義木雕博物館、慈濟山茶園、火炎山北南稜縱走",
+            "author": "陳生",
+            "views": null,
+            "url": "https://hiking.biji.co/index.php?act=info&q=review&review_id=16290",
+            "checkedAt": "2026-12-18",
+            "note": "健行筆記網友心得，2021-01-29，點閱數未顯示"
+          }
+        ]
+      },
+      "foodMap": {
+        "checkedAt": "2026-12-18",
+        "area": "三義市區、勝興車站周邊",
+        "embedQuery": "三義美食 苗栗縣三義鄉",
+        "places": [
+          {
+            "name": "三義鄉村小吃店",
+            "desc": "西湖村伯公坑155號近登山口，客家乾麵、牛肉麵配滷味小菜，下山最順路（評分沿用2026-12-16查證）。",
+            "rating": 4.1,
+            "reviews": 1966,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E7%BE%A9%E9%84%89%E6%9D%91%E5%B0%8F%E5%90%83%E5%BA%97%20%E4%B8%89%E7%BE%A9"
+          },
+          {
+            "name": "金榜麵館",
+            "desc": "中正路170-7號，客家粄條、豬頭肉麵，平價大碗，山友下山愛店。",
+            "rating": 4.0,
+            "reviews": 13967,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%A6%9C%E9%BA%B5%E9%A4%A8%20%E4%B8%89%E7%BE%A9"
+          },
+          {
+            "name": "叁代堂",
+            "desc": "水美街283-1號，傳承三代客家菜，招牌叁代湯、客家小封、白斬土雞。",
+            "rating": 4.4,
+            "reviews": 2692,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%81%E4%BB%A3%E5%A0%82%20%E4%B8%89%E7%BE%A9"
+          },
+          {
+            "name": "吉祥樓餐廳",
+            "desc": "木雕街一帶客家合菜老店，招牌白玉三寶、椒鹽豬腳。",
+            "rating": 4.4,
+            "reviews": 2529,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%90%89%E7%A5%A5%E6%A8%93%20%E4%B8%89%E7%BE%A9"
+          },
+          {
+            "name": "穎川美食館",
+            "desc": "廣盛村94號三合院老宅，招牌椒鹽豬腳先滷後炸、客家小炒。",
+            "rating": 4.3,
+            "reviews": 1428,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A9%8E%E5%B7%9D%E7%BE%8E%E9%A3%9F%E9%A4%A8%20%E4%B8%89%E7%BE%A9"
+          },
+          {
+            "name": "勝興客棧",
+            "desc": "勝興車站旁，客家小炒、薑絲大腸，下山順遊勝興老街。",
+            "rating": 4.2,
+            "reviews": 1148,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8B%9D%E8%88%88%E5%AE%A2%E6%A3%A7%20%E4%B8%89%E7%BE%A9"
+          }
+        ]
+      },
+      "trailMap": {
+        "title": "火炎山、南鞍古道O走路線圖（替代圖，非官方高解析圖）",
+        "imageUrl": "https://cdntwrunning.biji.co/600_b1129da19c76e6be729e02df60f44761.jpg",
+        "downloadUrl": "https://cdntwrunning.biji.co/600_b1129da19c76e6be729e02df60f44761.jpg",
+        "sourceName": "健行筆記",
+        "sourceUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=387",
+        "checkedAt": "2026-12-18",
+        "note": "查無林保署／苗栗縣政府／三義鄉公所官方高解析導覽圖下載檔（2026-12-18查證，缺口如實註明）；本圖為健行筆記路線圖（600px）縮圖展示，版權屬健行筆記。現場登山口設有官方環狀線路導覽圖，出發前請搭配健行筆記APP離線地圖。"
+      }
+    },
+    {
       "number": 11,
       "slug": "episode-f6b6b004-2026-12-16",
       "title": "平溪孝子山三峰：鋼梯上的小黃山與情侶的約定",
