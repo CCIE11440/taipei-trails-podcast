@@ -1,0 +1,1982 @@
+{
+ "_說明": "官網與 feed 產生器共用的集數補充資料，key 為 podcast slug。每集發布後新增一筆：county/district、transcript（script.txt 路徑，~ 開頭）、photos（每集 5 張可外連實景照片 url/caption/sourceName/sourceUrl，先以跨站 Referer 驗證 200 image 再寫入）、youtube（3 支中文＋1 支英文同步道介紹影片：videoId/title/channel/publishedAt/views/lang/tier/url/checkedAt；中文篩選優先一年內觀看破萬 tier=strict，不足放寬三年內破5000 tier=relaxed；英文門檻觀看超過1000 tier=en1000，找不到達標就不放、不湊數）。 foodMap（2026-12-13 使用者新增）：每集最後美食地圖區，{checkedAt, area, embedQuery, places:[{name,desc,rating,reviews,address?,mapsUrl}]} 5-6家，評分/評論數查證 Google Maps 資料標日期，查不到如實標未查證不推測。 重產/修正版必須換新音檔名（如 ep06-v2.mp3／ep06-en-v2.mp3）並更新 audioFile，Spotify 對同 enclosure URL 不換檔。",
+ "episode-2ae4f6ef-2026-12-10": {
+  "county": "台北市",
+  "district": "北投區",
+  "photos": [
+   {
+    "caption": "軍艦岩山頂的白色砂岩，遠看就像一艘艦艇",
+    "sourceName": "JAMIE慢森活",
+    "sourceUrl": "https://www.jsimplelife.com/taipei-trip-61/",
+    "url": "https://www.jsimplelife.com/wp-content/uploads/2025/06/R0001907.jpg"
+   },
+   {
+    "caption": "白色巨岩與大屯山群峰",
+    "sourceName": "JAMIE慢森活",
+    "sourceUrl": "https://www.jsimplelife.com/tag/%E5%8C%97%E6%8A%95%E6%99%AF%E9%BB%9E/",
+    "url": "https://www.jsimplelife.com/wp-content/uploads/2025/06/R0001902-840-800x420.jpg"
+   },
+   {
+    "caption": "仰望軍艦岩巨岩本體，形狀像軍艦艦首",
+    "sourceName": "Hikingbook",
+    "sourceUrl": "https://zh-tw.hikingbook.net/nora813121?ref=hike-card",
+    "url": "https://assets.hikingbook.net/users/k4qifzd99q0sqjrxkmutxqa/sztnii1ptii1wfpzyqgjjq/c16dc3a1-113d-4724-acd6-d70b88dc20e7.jpg"
+   },
+   {
+    "url": "https://annieko.tw/wp-content/uploads/20191014075550_65.jpg",
+    "caption": "軍艦岩岩頂平台，遊客坐著俯瞰台北盆地與市區高樓",
+    "sourceName": "安妮的天空",
+    "sourceUrl": "https://annieko.tw/warship-rock/"
+   },
+   {
+    "url": "https://annieko.tw/wp-content/uploads/20191014075534_78.jpg",
+    "caption": "從軍艦岩岩頂俯瞰山腳下的紅瓦聚落與綠色山林",
+    "sourceName": "安妮的天空",
+    "sourceUrl": "https://annieko.tw/warship-rock/"
+   }
+  ],
+  "transcript": "~/workspace/podcasts/episode-2ae4f6ef-2026-12-10/script.txt",
+  "youtube": [
+   {
+    "videoId": "55jYFD2Vdu8",
+    "title": "登山口距離捷運站100公尺！我竟然沒爬過這座山!? 一條展望絕佳的稜線步道，奇岩山、唭哩岸山、軍艦岩",
+    "channel": "Tony Huang",
+    "publishedAt": "2026-05-20",
+    "views": 83977,
+    "lang": "zh",
+    "tier": "strict",
+    "url": "https://www.youtube.com/watch?v=55jYFD2Vdu8",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "gV3TkSrM23Q",
+    "title": "搭捷運爬郊山｜走訪外國人超愛的軍艦岩.女巫岩秘境! 最後吃新北投美食",
+    "channel": "雄哥騎旅 Rafael Lee",
+    "publishedAt": "2026-09-26",
+    "views": 6888,
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=gV3TkSrM23Q",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "bSTvR6kF5N0",
+    "title": "搭捷運登山趣 北投徒步之旅 軍艦岩縱走大師岩 ep230",
+    "channel": "CHIEN YU 我在路上",
+    "publishedAt": "2025-04-18",
+    "views": 18488,
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=bSTvR6kF5N0",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "0iyAwu5niZs",
+    "title": "Hiking To Find Stunning City Views in Taipei City, Taiwan｜Ep. 11｜City Escape",
+    "channel": "Taiwan Food & Travel",
+    "publishedAt": "2024-10-03",
+    "views": 1257,
+    "lang": "en",
+    "tier": "en1000",
+    "url": "https://www.youtube.com/watch?v=0iyAwu5niZs",
+    "checkedAt": "2026-12-12"
+   }
+  ],
+  "hikingbiji": {
+   "tasks": [
+    {
+     "name": "臺灣百大必訪步道尋寶任務",
+     "note": "軍艦岩、丹鳳山親山步道為台北入選 Top 7，APP 沿途抓寶石、集滿台北市寶石解鎖線上成就徽章；官方公告延長至 2027 年底，已下載者須重新下載離線任務。未查得軍艦岩專屬任務，台北大縱走與微笑山線均不經此步道",
+     "url": "https://hiking.biji.co/index.php?id=186&q=minisite"
+    }
+   ],
+   "routeUrl": "https://hiking.biji.co/index.php?act=detail&id=74&q=trail",
+   "gpxTitle": "軍艦岩丹鳳山",
+   "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=1989",
+   "gpxDownloads": 109,
+   "gpxNote": "同一步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描軍艦岩／軍艦岩親山步道／軍艦岩丹鳳山等關鍵字清單約 9 頁逐筆比較，次高 94 次；清單約 2,000+ 筆未窮盡全部命名組合，此為掃描範圍內最高）；APP 路線頁查詢 GPX 下載，免費需登入",
+   "checkedAt": "2026-12-13"
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-13",
+   "area": "軍艦岩／石牌商城夜市周邊",
+   "embedQuery": "石牌商城夜市 美食 台北市北投區裕民一路",
+   "places": [
+    {
+     "name": "阿財鍋貼水餃專賣店",
+     "desc": "裕民一路40巷5號，韭黃鮮肉鍋貼底部金黃酥脆，配酸辣湯最對味。",
+     "rating": 3.7,
+     "reviews": 6140,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%B2%A1%E9%8D%8B%E8%B2%BC%E6%B0%B4%E9%A4%83%E5%B0%88%E8%B3%A3%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E8%A3%95%E6%B0%91%E4%B8%80%E8%B7%AF40%E5%B7%B75%E8%99%9F"
+    },
+    {
+     "name": "蕭記大餛飩",
+     "desc": "裕民一路40巷21號，大餛飩皮薄餡多，鹹湯圓與肉圓也受歡迎。",
+     "rating": 4.1,
+     "reviews": 2495,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%95%AD%E8%A8%98%E5%A4%A7%E9%A4%9B%E9%A3%A9%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E8%A3%95%E6%B0%91%E4%B8%80%E8%B7%AF40%E5%B7%B721%E8%99%9F"
+    },
+    {
+     "name": "台南滷三塊五花肉飯",
+     "desc": "石牌宵夜名店，五花肉滷得透亮入味，配白飯補充登山消耗；主要賣晚上。",
+     "rating": 4.1,
+     "reviews": 4559,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E6%BB%B7%E4%B8%89%E5%A1%8A%E4%BA%94%E8%8A%B1%E8%82%89%E9%A3%AF%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E6%89%BF%E5%BE%B7%E8%B7%AF%E4%B8%83%E6%AE%B5100%E8%99%9F"
+    },
+    {
+     "name": "傑克牛排",
+     "desc": "石牌商城夜市平價鐵板牛排，想大口吃肉補蛋白質選這家，用餐時間常排隊。",
+     "rating": 4.2,
+     "reviews": 2890,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%82%91%E5%85%8B%E7%89%9B%E6%8E%92%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E8%A3%95%E6%B0%91%E4%B8%80%E8%B7%AF29%E8%99%9F"
+    },
+    {
+     "name": "石牌彈芽麵",
+     "desc": "裕民一路40巷15號，石牌在地麵店，麵條彈牙，下山吃一碗剛剛好。",
+     "rating": 4.1,
+     "reviews": 3462,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E7%89%8C%E5%BD%88%E8%8A%BD%E9%BA%B5%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E8%A3%95%E6%B0%91%E4%B8%80%E8%B7%AF40%E5%B7%B715%E8%99%9F"
+    },
+    {
+     "name": "水龜伯古早味",
+     "desc": "石牌路二段75巷8號，黑糖燒麻糬、雙仙鬧奶與豆花料多實在，甜點收尾。",
+     "rating": 4.3,
+     "reviews": 8362,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E9%BE%9C%E4%BC%AF%E5%8F%A4%E6%97%A9%E5%91%B3%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E7%9F%B3%E7%89%8C%E8%B7%AF%E4%BA%8C%E6%AE%B575%E5%B7%B78%E8%99%9F"
+    }
+   ]
+  },
+  "number": 2,
+  "spotifyUrl": "https://open.spotify.com/episode/5yjItygPHzTWziN90mQ59I"
+ },
+ "episode-dcd54e54-2026-12-10": {
+  "county": "台北市",
+  "district": "士林區",
+  "photos": [
+   {
+    "caption": "老地方觀機平台：看松山機場起降與台北 101",
+    "sourceName": "abic 愛貝客親子遊",
+    "sourceUrl": "https://www.abic.com.tw/place/nearbyPlaces/id/10487/page/19",
+    "url": "https://images.abic.com.tw/photoDB/post/1578549028.jpg"
+   },
+   {
+    "caption": "老地方平台遠眺台北市景",
+    "sourceName": "可大王愛旅行",
+    "sourceUrl": "https://myjourney.tw/jiantan-mountain-trail/",
+    "url": "https://myjourney.tw/wp-content/uploads/2025/11/IMG_E6493.jpg"
+   },
+   {
+    "caption": "老地方觀機平台的木平台與石碑",
+    "sourceName": "Matters 少年維特",
+    "sourceUrl": "https://matters.town/a/yn0il4g24s2o",
+    "url": "https://assets.matters.news/embed/944594b9-c34c-47da-ae05-32f3a23cd6fe.jpeg"
+   },
+   {
+    "caption": "稜線觀景平台，歇腳看山景與市景",
+    "sourceName": "遊山玩水園地（痞客邦）",
+    "sourceUrl": "https://lsg2023.pixnet.net/blog/posts/16196927144",
+    "url": "https://pimg.1px.tw/lsg2023/1763541480-3839275978-g.jpg"
+   },
+   {
+    "url": "https://img.jfsblog.com/2023/04/20230424042915_42.jpg",
+    "caption": "北眼平台的純白球體造型，與微風平台相連俯瞰士林市景",
+    "sourceName": "撰風旅行誌",
+    "sourceUrl": "https://jfsblog.com/taiwan/taipei/shilin/jiantanshan-breeze-observation-deck"
+   }
+  ],
+  "transcript": "~/workspace/podcasts/episode-dcd54e54-2026-12-10/script.txt",
+  "youtube": [
+   {
+    "videoId": "0uY-3SKgnX8",
+    "title": "[台北士林] 劍潭山變了！森林方舟平台開放、步道路線也改了",
+    "channel": "詹姆士的健行筆記",
+    "publishedAt": "2026-03-11",
+    "views": 12411,
+    "lang": "zh",
+    "tier": "strict",
+    "url": "https://www.youtube.com/watch?v=0uY-3SKgnX8",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "JGxs2MVET2w",
+    "title": "最佳觀賞大台北夕陽餘暉及夜景的劍潭山步道，老地方、微風平台熱門拍照點輕鬆入手",
+    "channel": "Aiky一點GO瘋旅行",
+    "publishedAt": "2025-08-23",
+    "views": 34643,
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=JGxs2MVET2w",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "AUcARRlrW4M",
+    "title": "劍潭山山稜也有原始土徑，也有不同選擇走法環繞。",
+    "channel": "輕旅足跡",
+    "publishedAt": "2026-11-08",
+    "views": 7200,
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=AUcARRlrW4M",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "aJEFZouhlmc",
+    "title": "TAIWAN DAYTRIP GUIDE 🇹🇼 DIY TO QINGTIANGANG, JIANTANSHAN TRAIL, CAFE & SHILIN MARKET",
+    "channel": "Doc Sammy",
+    "publishedAt": "2025-10-27",
+    "views": 12721,
+    "lang": "en",
+    "tier": "en1000",
+    "url": "https://www.youtube.com/watch?v=aJEFZouhlmc",
+    "checkedAt": "2026-12-12"
+   }
+  ],
+  "hikingbiji": {
+   "tasks": [
+    {
+     "name": "小百岳集起來",
+     "note": "劍潭山為小百岳 #009，沿途抓寶石集徽章（常態任務）；任務專區直達連結（2026-12-13 查證，非首頁）",
+     "url": "https://hiking.biji.co/index.php?id=186&q=minisite"
+    },
+    {
+     "name": "台北大縱走尋寶任務 第5段",
+     "note": "捷運劍潭站至碧山巖，老地方觀機平台為寶石／手拿牌點；2026 至 12/31，完成證書＋毛巾＋徽章；一次只能解一個任務；2026臺北大縱走專區直達連結（2026-12-13 查證）",
+     "url": "https://hiking.biji.co/index.php?q=minisite&id=318"
+    }
+   ],
+   "routeUrl": "https://hiking.biji.co/index.php?act=detail&id=34&q=trail",
+   "gpxTitle": "劍潭山親山步道",
+   "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=418484",
+   "gpxDownloads": 1173,
+   "gpxNote": "同一步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描健行筆記劍潭山 GPX 清單前 60 頁約 1,200 條）；APP 路線頁查詢 GPX 下載，免費需登入",
+   "checkedAt": "2026-12-13"
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-13",
+   "area": "劍潭山／士林夜市周邊",
+   "embedQuery": "士林夜市 美食 台北市士林區",
+   "places": [
+    {
+     "name": "鍾原上海生煎包",
+     "desc": "士林夜市必比登生煎包，肉包菜包都熱門，下山先來一盤。",
+     "rating": 4.3,
+     "reviews": 1674,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%8D%BE%E5%8E%9F%E4%B8%8A%E6%B5%B7%E7%94%9F%E7%85%8E%E5%8C%85%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+    },
+    {
+     "name": "好朋友涼麵",
+     "desc": "必比登涼麵，麻醬加榨菜與檸檬，敢吃辣加辣更過癮。",
+     "rating": 4.1,
+     "reviews": 1711,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E6%9C%8B%E5%8F%8B%E6%B6%BC%E9%BA%B5%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+    },
+    {
+     "name": "辛發亭冰品名店",
+     "desc": "老字號冰品，爬完山來碗雪片冰消暑。",
+     "rating": 4.0,
+     "reviews": 2381,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%BE%9B%E7%99%BC%E4%BA%AD%E5%86%B0%E5%93%81%E5%90%8D%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+    },
+    {
+     "name": "王艇長酢醬麵",
+     "desc": "劍潭站旁麵店，酢醬麵份量實在，登山後補碳水首選。",
+     "rating": 4.5,
+     "reviews": 2080,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%8E%8B%E8%89%87%E9%95%B7%E9%85%A2%E9%86%AC%E9%BA%B5%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+    },
+    {
+     "name": "鵝肉川-劍潭總店",
+     "desc": "劍潭站步行約3分鐘，鵝肉與台式小吃，適合多人合菜。",
+     "rating": 4.1,
+     "reviews": 1889,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%B5%9D%E8%82%89%E5%B7%9D-%E5%8A%8D%E6%BD%AD%E7%B8%BD%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+    },
+    {
+     "name": "隱家拉麵 士林店",
+     "desc": "士林人氣拉麵，湯頭濃郁，假日要有排隊心理準備。",
+     "rating": 4.4,
+     "reviews": 3686,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%9A%B1%E5%AE%B6%E6%8B%89%E9%BA%B5%20%E5%A3%AB%E6%9E%97%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+    }
+   ]
+  },
+  "number": 1,
+  "spotifyUrl": "https://open.spotify.com/episode/4l9Md0T24SEly0FKMON9gG"
+ },
+ "episode-df9232f8-2026-12-11": {
+  "county": "台北市",
+  "district": "信義區",
+  "photos": [
+   {
+    "caption": "虎山溪上的石拱橋，虎山步道打卡熱點",
+    "sourceName": "寶寶溫旅行親子生活",
+    "sourceUrl": "https://bobowin.blog/category/travel/hiking/page/2/",
+    "url": "https://bobowin.blog/wp-content/uploads/20191004104348_84.jpg"
+   },
+   {
+    "caption": "林蔭間的木棧梯，往真光禪寺爬升",
+    "sourceName": "Sweet Tina 樂在生活分享",
+    "sourceUrl": "https://tinalife.tw/blog/post/362024151",
+    "url": "https://tinalife.tw/wp-content/uploads/__pic_pimg_tw_sweettina2016_1632462829-583280771-g_jpg.jpg"
+   },
+   {
+    "caption": "虎山石階步道與木扶手",
+    "sourceName": "Sweet Tina 樂在生活分享",
+    "sourceUrl": "https://tinalife.tw/blog/post/362024151",
+    "url": "https://tinalife.tw/wp-content/uploads/__pic_pimg_tw_sweettina2016_1632462830-2280189479-g_jpg.jpg"
+   },
+   {
+    "url": "https://i0.wp.com/boo2k.com/wp-content/uploads/2777/08/2K4A9338.jpg?resize=860%2C573&ssl=1",
+    "caption": "虎山溪畔的涼亭與石砌溪岸，林蔭清幽",
+    "sourceName": "小布少爺",
+    "sourceUrl": "https://boo2k.com/hushan-creek-trail/"
+   },
+   {
+    "url": "https://i0.wp.com/boo2k.com/wp-content/uploads/2777/08/2K4A9589.jpg?resize=860%2C573&ssl=1",
+    "caption": "虎山高處遠眺台北盆地，山腳下是信義區市景",
+    "sourceName": "小布少爺",
+    "sourceUrl": "https://boo2k.com/hushan-creek-trail/"
+   }
+  ],
+  "transcript": "~/workspace/podcasts/episode-df9232f8-2026-12-11/script.txt",
+  "youtube": [
+   {
+    "videoId": "nbX1WLvxs1I",
+    "title": "捷運輕旅行 廣慈奉天宮站 ep426 奉天宮 虎山親山步道 虎山峰 小環狀路線",
+    "channel": "CHIEN YU 我在路上",
+    "publishedAt": "2026-09-27",
+    "views": 57525,
+    "lang": "zh",
+    "tier": "strict",
+    "url": "https://www.youtube.com/watch?v=nbX1WLvxs1I",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "mkFckKEU3qY",
+    "title": "搭捷運去爬山！四獸山縱走～虎山獨角仙季、獅山已有正式步道！",
+    "channel": "Tony Huang",
+    "publishedAt": "2026-07-07",
+    "views": 36587,
+    "lang": "zh",
+    "tier": "strict",
+    "url": "https://www.youtube.com/watch?v=mkFckKEU3qY",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "y3ZeikvDzi4",
+    "title": "下雨也好走？『四獸山』輕鬆走只要2小時🙌🏻一次連走虎豹獅象CP值超高💯搭捷運就能抵達｜台北信義",
+    "channel": "小依 Sweat Diary",
+    "publishedAt": "2026-02-06",
+    "views": 10696,
+    "lang": "zh",
+    "tier": "strict",
+    "url": "https://www.youtube.com/watch?v=y3ZeikvDzi4",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "EQ_ZUMvMIa8",
+    "title": "Another Way To See Taipei 101: Tiger Mountain Trail｜Ep. 20｜City Escape",
+    "channel": "Taiwan Food & Travel",
+    "publishedAt": "2024-11-04",
+    "views": 2337,
+    "lang": "en",
+    "tier": "en1000",
+    "url": "https://www.youtube.com/watch?v=EQ_ZUMvMIa8",
+    "checkedAt": "2026-12-12"
+   }
+  ],
+  "hikingbiji": {
+   "tasks": [],
+   "routeUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=75",
+   "gpxTitle": "虎山親山步道",
+   "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=6668",
+   "gpxDownloads": 73,
+   "gpxNote": "純虎山步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描虎山／虎山親山步道／四獸山關鍵字清單多頁；四獸山縱走軌跡下載更高但非純虎山路線，未選）；APP 路線頁查詢 GPX 下載，免費需登入",
+   "checkedAt": "2026-12-13",
+   "reviews": [
+    {
+     "title": "【四獸山縱走】台北頂級的Chill行程",
+     "author": "KobeNi",
+     "views": 116021,
+     "url": "https://hiking.biji.co/index.php?q=review&act=info&review_id=26831",
+     "checkedAt": "2026-12-13",
+     "note": "虎山親山步道心得專區最高點閱（掃描專區全部3頁59篇，含虎山之四獸山縱走）"
+    },
+    {
+     "title": "輕鬆好走 綠意盎然＠虎山溪環狀步道",
+     "author": "Shannon Wang",
+     "views": 13644,
+     "url": "https://hiking.biji.co/index.php?q=review&act=info&review_id=4385",
+     "checkedAt": "2026-12-13",
+     "note": "純虎山溪環狀步道心得"
+    }
+   ],
+   "reviewsNote": "查無虎山專屬官方寶石任務（鄰近臺北大縱走第6段官方路線未列虎山、不可僅走虎山取得寶石），依使用者指示改列健行筆記網友分享心得，最高點閱優先",
+   "reviewsUrl": "https://hiking.biji.co/index.php?q=review&act=trails&id=75&name=%E8%99%8E%E5%B1%B1%E8%A6%AA%E5%B1%B1%E6%AD%A5%E9%81%93"
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-13",
+   "area": "虎山／永春虎林街周邊",
+   "embedQuery": "永春市場 虎林街 美食 台北市信義區",
+   "places": [
+    {
+     "name": "東加炸雞",
+     "desc": "虎林街108巷黃昏市場人氣攤，下午開賣常很快賣光，外酥內嫩。",
+     "rating": 3.9,
+     "reviews": 604,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E5%8A%A0%E7%82%B8%E9%9B%9E%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%99%8E%E6%9E%97%E8%A1%97108%E5%B7%B71%E8%99%9F"
+    },
+    {
+     "name": "施家麻油腰花",
+     "desc": "松山路540巷，麻油香濃、腰花處理乾淨，爬完山喝碗熱湯暖身。",
+     "rating": 4.2,
+     "reviews": 5841,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%96%BD%E5%AE%B6%E9%BA%BB%E6%B2%B9%E8%85%B0%E8%8A%B1%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%B1%B1%E8%B7%AF540%E5%B7%B7538-2%E8%99%9F"
+    },
+    {
+     "name": "專一豆花",
+     "desc": "虎林街74巷口古早味豆花，價格親民，適合當下山甜點。",
+     "rating": 4.2,
+     "reviews": 202,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B0%88%E4%B8%80%E8%B1%86%E8%8A%B1%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%99%8E%E6%9E%97%E8%A1%9774%E5%B7%B7"
+    },
+    {
+     "name": "山西蕃茄刀削麵",
+     "desc": "松山路317號，刀削麵有嚼勁，蕃茄湯頭酸甜開胃。",
+     "rating": 4.3,
+     "reviews": 309,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E8%A5%BF%E8%95%83%E8%8C%84%E5%88%80%E5%89%8A%E9%BA%B5%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%B1%B1%E8%B7%AF317%E8%99%9F"
+    },
+    {
+     "name": "燕山湯圓 永春店",
+     "desc": "虎林街108巷，鹹湯圓與甜湯圓都有，永春在地小吃。",
+     "rating": 4.0,
+     "reviews": 183,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%87%95%E5%B1%B1%E6%B9%AF%E5%9C%93%20%E6%B0%B8%E6%98%A5%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%99%8E%E6%9E%97%E8%A1%97108%E5%B7%B711%E8%99%9F"
+    }
+   ]
+  },
+  "number": 3,
+  "spotifyUrl": "https://open.spotify.com/episode/4a951TX2MdyQmrtZlJGlFr"
+ },
+ "episode-6fabf6bd-2026-12-13-759258e1": {
+  "county": "新竹縣",
+  "district": "芎林鄉",
+  "transcript": "~/workspace/goals/podcast/hidden_files/ep06-feifengshan-v3/script-clean.txt",
+  "photos": [
+   {
+    "caption": "飛鳳山山形樣貌",
+    "sourceName": "教育部體育署 i運動資訊平台",
+    "sourceUrl": "https://isports.sa.gov.tw/apps/TIS/TIS05/TIS0550M_02V1.aspx?PKNO=27",
+    "url": "https://fileshare.sa.gov.tw/TIS/55/50/1071017/43224e55-22db-4c3c-b98e-1940f144c6a6.jpg"
+   },
+   {
+    "caption": "飛鳳山登山口附近的綠色隧道",
+    "sourceName": "教育部體育署 i運動資訊平台",
+    "sourceUrl": "https://isports.sa.gov.tw/apps/TIS/TIS05/TIS0550M_02V1.aspx?PKNO=27",
+    "url": "https://fileshare.sa.gov.tw/TIS/55/50/1071017/3065ff4b-1a19-4483-aa4d-5726846f0d70.jpg"
+   },
+   {
+    "caption": "雲谷寺是百年古剎",
+    "sourceName": "教育部體育署 i運動資訊平台",
+    "sourceUrl": "https://isports.sa.gov.tw/apps/TIS/TIS05/TIS0550M_02V1.aspx?PKNO=27",
+    "url": "https://fileshare.sa.gov.tw/TIS/55/50/1071017/a3ae4d74-fe21-4b3a-a96c-2e4bf63d154b.jpg"
+   },
+   {
+    "caption": "假日限定的風情萬景咖啡廳（步道途中）",
+    "sourceName": "BuBuChen的旅遊記事本",
+    "sourceUrl": "https://www.bubuchen.com/2014/02/moumtain-feifeng.html",
+    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_UPObpSpQdLEvnHJ6b3j9vT_CShduczskXbBn733ryUpt0BjEtzjSJIXWifMvAGhcoeT-h10KpV7k5-fg_rp8v7yI7pBfGh4z1HHtz3pi8wwwRd466CX6R5WocPiv7CRCSpJ22NVAeu4/s1600/IMG_3725.JPG"
+   },
+   {
+    "caption": "第一涼亭向北展望",
+    "sourceName": "Taiwan Outdoors",
+    "sourceUrl": "https://taiwanoutdoors.com/hiking/small-mountains/feifengshan/",
+    "url": "https://i0.wp.com/taiwanoutdoors.com/wp-content/uploads/2022/05/image-103.png?resize=656%2C492&ssl=1"
+   }
+  ],
+  "youtube": [
+   {
+    "videoId": "M7k2B3y3o18",
+    "title": "2026全新整修！新竹必訪「飛鳳山步道」竟然能遠眺台北101？",
+    "channel": "可樂果登山小隊",
+    "publishedAt": "2026-08-20",
+    "views": 28570,
+    "lang": "zh",
+    "tier": "strict",
+    "url": "https://www.youtube.com/watch?v=M7k2B3y3o18",
+    "checkedAt": "2026-12-13"
+   },
+   {
+    "videoId": "KXTiW8eyCJg",
+    "title": "【新竹飛鳳山】石壁潭山・中坑山・大板根樹・飛鳳山小百岳",
+    "channel": "九味",
+    "publishedAt": "2026-09-19",
+    "views": 27386,
+    "lang": "zh",
+    "tier": "strict",
+    "url": "https://www.youtube.com/watch?v=KXTiW8eyCJg",
+    "checkedAt": "2026-12-13"
+   },
+   {
+    "videoId": "_5W_NS6_7dg",
+    "title": "解鎖”新竹都市傳說”資深在地才知道！一年只能看到幾次的奇景？！親子&新手也可以的登山步道💚🤩｜新竹旅遊",
+    "channel": "Zoebitalk肉比頭",
+    "publishedAt": null,
+    "views": null,
+    "lang": "zh",
+    "tier": "below",
+    "url": "https://www.youtube.com/watch?v=_5W_NS6_7dg",
+    "checkedAt": "2026-12-13",
+    "note": "觀看數與發布日期未查證"
+   }
+  ],
+  "hikingbiji": {
+   "tasks": [
+    {
+     "name": "小百岳 #027 飛鳳山／台灣百大必訪步道",
+     "note": "飛鳳山為小百岳第027號、亦屬台灣百大必訪步道（新竹入選）；健行筆記 APP 內當期任務名稱、獎勵與期限以 APP 活動頁當下顯示為準，任務專區直達連結（2026-12-13 查證，非首頁）",
+     "url": "https://hiking.biji.co/index.php?id=186&q=minisite"
+    }
+   ],
+   "routeUrl": "https://hiking.biji.co/index.php?act=detail&id=593&q=trail",
+   "gpxTitle": "飛鳳山步道（粉圓妹）",
+   "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=123",
+   "gpxDownloads": 302,
+   "gpxNote": "粉圓妹上傳，5,391 次點閱、302 次下載（使用者提供 5,385 瀏覽／302 下載，2026-12-13 查證當下 5,391／302），里程 5.64 公里、總爬升約 310 公尺，為已知下載最高者；APP 路線頁查詢 GPX 下載，免費需登入",
+   "checkedAt": "2026-12-13",
+   "reviews": [
+    {
+     "title": "【新竹芎林】台灣百大必訪步道。飛鳳山、觀日坪古道O繞",
+     "author": "Gina Szutu",
+     "views": 7847,
+     "url": "https://hiking.biji.co/index.php?q=review&act=info&review_id=32794",
+     "checkedAt": "2026-12-13",
+     "note": "飛鳳山心得最高點閱（使用者提供 7,844，查證當下 7,847）"
+    },
+    {
+     "title": "飛鳳山",
+     "author": "Marx Lai",
+     "views": 4890,
+     "url": "https://hiking.biji.co/index.php?q=review&act=info&review_id=6214",
+     "checkedAt": "2026-12-13",
+     "note": "使用者提供 4,881，查證當下 4,890"
+    }
+   ],
+   "reviewsNote": "網友分享心得（最高點閱優先，作者／點閱／查證日期標示）",
+   "reviewsUrl": "https://hiking.biji.co/index.php?q=review&act=trails&id=593&name=%E9%A3%9B%E9%B3%B3%E5%B1%B1%E3%80%81%E8%A7%80%E6%97%A5%E5%9D%AA%E5%8F%A4%E9%81%93&page=1"
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-13",
+   "area": "飛鳳山／芎林・竹東周邊",
+   "embedQuery": "芎林 美食 新竹縣芎林鄉文昌街",
+   "places": [
+    {
+     "name": "風情萬景咖啡",
+     "desc": "步道途中約2K處，戶外座位看山景、寵物友善；僅週六日07:00–17:00營業，平日公休。",
+     "rating": 4.3,
+     "reviews": 502,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A2%A8%E6%83%85%E8%90%AC%E6%99%AF%E5%92%96%E5%95%A1%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E7%8E%8B%E7%88%BA%E5%9D%9183-1%E8%99%9F"
+    },
+    {
+     "name": "榕樹下麵館",
+     "desc": "文昌街123號農會斜對面，餛飩湯米粉、豬頭肉配辣醬與炸臭豆腐。",
+     "rating": 4.0,
+     "reviews": 759,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A6%95%E6%A8%B9%E4%B8%8B%E9%BA%B5%E9%A4%A8%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E6%96%87%E6%98%8C%E8%A1%97123%E8%99%9F"
+    },
+    {
+     "name": "柴木屋珈琲",
+     "desc": "飛鳳山腳原木小木屋，紅酒燉牛肉與冰滴咖啡，下山放鬆喝一杯。",
+     "rating": 4.6,
+     "reviews": 326,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9F%B4%E6%9C%A8%E5%B1%8B%E7%8F%88%E7%90%B2%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89"
+    },
+    {
+     "name": "一哥炊粉",
+     "desc": "石潭村福昌街621號，純米蒸炊米粉與滷小菜；只賣早上9點到下午1點，週日休息。",
+     "rating": 4.0,
+     "reviews": 913,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E5%93%A5%E7%82%8A%E7%B2%89%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E7%9F%B3%E6%BD%AD%E6%9D%91%E7%A6%8F%E6%98%8C%E8%A1%97621%E8%99%9F"
+    },
+    {
+     "name": "新美珍布丁蛋糕專賣店",
+     "desc": "文昌街40號，1956年老店，原味與黑糖布丁蛋糕適合當伴手禮。",
+     "rating": 4.4,
+     "reviews": 383,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%BE%8E%E7%8F%8D%E5%B8%83%E4%B8%81%E8%9B%8B%E7%B3%95%E5%B0%88%E8%B3%A3%E5%BA%97%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E6%96%87%E6%98%8C%E8%A1%9740%E8%99%9F"
+    },
+    {
+     "name": "莊記牛肉麵",
+     "desc": "竹東仁愛路248號中央市場旁，紅燒牛肉麵是順路竹東的代表選擇。",
+     "rating": 4.0,
+     "reviews": 5744,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8E%8A%E8%A8%98%E7%89%9B%E8%82%89%E9%BA%B5%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E6%9D%B1%E9%8E%AE%E4%BB%81%E6%84%9B%E8%B7%AF248%E8%99%9F"
+    }
+   ]
+  },
+  "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep06-v3.mp3",
+  "number": 6,
+  "spotifyUrl": "https://open.spotify.com/episode/0yKHbjJe4lP7UAtPckZs0d"
+ },
+ "episode-367ca3bd-2026-12-13": {
+  "county": "桃園市",
+  "district": "復興區",
+  "photos": [
+   {
+    "caption": "自導式步道穿過高聳柳杉林",
+    "sourceName": "台灣山林悠遊網",
+    "sourceUrl": "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200003",
+    "url": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0200003/01_%E6%9D%B1%E7%9C%BC%E5%B1%B1_%E6%9D%B1%E7%9C%BC%E5%B1%B1%E6%9F%B3%E6%9D%89%E6%9E%97(%E8%87%AA%E5%B0%8E%E5%BC%8F%E6%AD%A5%E9%81%932).jpg"
+   },
+   {
+    "caption": "柳杉林間的石階與步道岔路",
+    "sourceName": "台灣山林悠遊網",
+    "sourceUrl": "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200003",
+    "url": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0200003/08_IMG_9865.JPG"
+   },
+   {
+    "caption": "森林知性步道的木棧道",
+    "sourceName": "CP值",
+    "sourceUrl": "https://cpok.tw/8268",
+    "url": "https://cpok.tw/wp-content/uploads/2021/03/2-3.jpg"
+   },
+   {
+    "caption": "雲霧繚繞的柳杉林，像走進仙境",
+    "sourceName": "Mobile01",
+    "sourceUrl": "https://www.mobile01.com/topicdetail.php?f=628&t=6430482",
+    "url": "https://attach.mobile01.com/attach/202108/mobile01-b824aad9cf6105ca8a94a32a3565e41f.jpg"
+   },
+   {
+    "url": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/view/0200003/FAC_09.jpg",
+    "caption": "東眼山三角點瞭望台向外望，群山與台北盆地盡收眼底",
+    "sourceName": "台灣山林悠遊網",
+    "sourceUrl": "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200003"
+   }
+  ],
+  "transcript": "~/workspace/goals/podcast/hidden_files/ep04-dongyanshan-v2/script-clean.txt",
+  "youtube": [
+   {
+    "videoId": "K4JKeZ1L-no",
+    "title": "「東眼山森林遊樂區」北橫入口的柳杉森林步道",
+    "channel": "維娜攝影健行",
+    "publishedAt": "2026-04-03",
+    "views": 14109,
+    "lang": "zh",
+    "tier": "strict",
+    "url": "https://www.youtube.com/watch?v=K4JKeZ1L-no",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "AzB9Zm8LIvM",
+    "title": "「東眼山拉卡山大O形」,天德巷進東滿步道回,順走地質走廊、卡外山-FP291",
+    "channel": "Huch igogo",
+    "publishedAt": "2026-09-06",
+    "views": 10919,
+    "lang": "zh",
+    "tier": "strict",
+    "url": "https://www.youtube.com/watch?v=AzB9Zm8LIvM",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "sKgegfDPy3o",
+    "title": "天氣太熱了，回到熟悉的森林走走｜東眼山・東滿步道・拉卡山健行",
+    "channel": "Ju's 輕旅行",
+    "publishedAt": "2026-07-18",
+    "views": 5716,
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=sKgegfDPy3o",
+    "checkedAt": "2026-12-12"
+   }
+  ],
+  "hikingbiji": {
+   "tasks": [
+    {
+     "name": "小百岳集起來",
+     "note": "東眼山為小百岳 #022，沿途抓寶石集徽章；官方 2026-11-06 公告尋寶任務延長至 2027 年，已下載離線任務者須重新下載；任務專區直達連結（2026-12-13 查證，非首頁）",
+     "url": "https://hiking.biji.co/index.php?id=186&q=minisite"
+    },
+    {
+     "name": "台灣百大必訪步道",
+     "note": "東眼山自導式步道為桃園 Top 1（8,609 票、全台百大前 20），同屬小百岳＆百大步道尋寶任務，延長至 2027 年",
+     "url": "https://hiking.biji.co/index.php?act=info&id=15830&q=news"
+    }
+   ],
+   "routeUrl": "https://hiking.biji.co/index.php?act=detail&id=228&q=trail",
+   "gpxTitle": "東眼山",
+   "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=11932",
+   "gpxDownloads": 128,
+   "gpxNote": "東眼山登頂環線 GPX 中挑下載次數最高者（查證 2026-12-13，掃描東眼山／東眼山自導式步道等關鍵字清單 11 頁約 220 條；東滿步道軌跡下載更高但非自導式主線，未選）；APP 路線頁查詢 GPX 下載，免費需登入",
+   "checkedAt": "2026-12-13"
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-13",
+   "area": "東眼山／角板山・大溪・三峽順路美食",
+   "embedQuery": "角板山 美食 桃園市復興區",
+   "places": [
+    {
+     "name": "角板山老店家小吃",
+     "desc": "復興區中正路7號，山產、山菜、土雞與客家菜，適合一家人坐下來吃正餐。",
+     "rating": 4.1,
+     "reviews": 539,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%A7%92%E6%9D%BF%E5%B1%B1%E8%80%81%E5%BA%97%E5%AE%B6%E5%B0%8F%E5%90%83%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%BE%A9%E8%88%88%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF7%E8%99%9F"
+    },
+    {
+     "name": "和風創意豆腐酪",
+     "desc": "大溪和平路54號，豆香奶香的豆腐酪口感綿密Q彈，順路大溪老街的清爽甜點。",
+     "rating": 4.2,
+     "reviews": 375,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E9%A2%A8%E5%89%B5%E6%84%8F%E8%B1%86%E8%85%90%E9%85%AA%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80%E5%92%8C%E5%B9%B3%E8%B7%AF54%E8%99%9F"
+    },
+    {
+     "name": "老阿伯現滷豆干",
+     "desc": "大溪老街中正路37號，現滷豆干與滷味假日常排隊，順路回家可繞。",
+     "rating": 4.0,
+     "reviews": 10565,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%80%81%E9%98%BF%E4%BC%AF%E7%8F%BE%E6%BB%B7%E8%B1%86%E5%B9%B2%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF37%E8%99%9F"
+    },
+    {
+     "name": "黃日香本店",
+     "desc": "大溪和平路56號，1924年老字號豆干，適合買伴手禮。",
+     "rating": 3.9,
+     "reviews": 449,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%BB%83%E6%97%A5%E9%A6%99%E6%9C%AC%E5%BA%97%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80%E5%92%8C%E5%B9%B3%E8%B7%AF56%E8%99%9F"
+    },
+    {
+     "name": "賴媽媽豆花 和平老街店",
+     "desc": "大溪和平路44號，鹹食吃完換甜豆花，行程收尾剛剛好。",
+     "rating": 4.4,
+     "reviews": 1416,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%B3%B4%E5%AA%BD%E5%AA%BD%E8%B1%86%E8%8A%B1%20%E5%92%8C%E5%B9%B3%E8%80%81%E8%A1%97%E5%BA%97%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80%E5%92%8C%E5%B9%B3%E8%B7%AF44%E8%99%9F"
+    },
+    {
+     "name": "金三峽牛角 老街店",
+     "desc": "三峽民權街43號，牛角麵包外酥內軟，買回家當隔天早餐。",
+     "rating": 4.1,
+     "reviews": 208,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E4%B8%89%E5%B3%BD%E7%89%9B%E8%A7%92%20%E8%80%81%E8%A1%97%E5%BA%97%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E5%B3%BD%E5%8D%80%E6%B0%91%E6%AC%8A%E8%A1%9743%E8%99%9F"
+    }
+   ]
+  },
+  "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep04-v2.mp3",
+  "number": 4,
+  "durationSeconds": 769,
+  "spotifyUrl": "https://open.spotify.com/episode/2csMHsTT8zmZ5MeQhMeyPB"
+ },
+ "episode-b9a74128-2026-12-13": {
+  "county": "台中市",
+  "district": "北屯區",
+  "photos": [
+   {
+    "caption": "九號步道登山口的木階與「九號步道」招牌",
+    "sourceName": "飛天璇的口袋",
+    "sourceUrl": "https://flyblog.cc/darken-trail9/",
+    "url": "https://flyblog.cc/wp-content/uploads/2024/09/IMG_9221.jpg"
+   },
+   {
+    "caption": "林蔭間的木棧道，山友沿著繩索扶手緩步上行",
+    "sourceName": "Yuki's Life",
+    "sourceUrl": "https://yuki.tw/read-80524.html",
+    "url": "https://yuki.tw/wp-content/uploads/2023/04/20230401180658_85.jpg"
+   },
+   {
+    "caption": "觀景平台遠眺台中市景與層層山林",
+    "sourceName": "Yuki's Life",
+    "sourceUrl": "https://yuki.tw/read-80524.html",
+    "url": "https://yuki.tw/wp-content/uploads/2023/04/20230401180653_98.jpg"
+   },
+   {
+    "caption": "步道終點觀音亭景觀休憩平台",
+    "sourceName": "飛天璇的口袋",
+    "sourceUrl": "https://flyblog.cc/darken-trail9/",
+    "url": "https://flyblog.cc/wp-content/uploads/2025/01/no9-trail-13.jpg"
+   },
+   {
+    "caption": "登山口假日農夫市集，攤位沿途熱鬧開張",
+    "sourceName": "Yuki's Life",
+    "sourceUrl": "https://yuki.tw/read-80524.html",
+    "url": "https://yuki.tw/wp-content/uploads/2024/11/20250703201432_0_c46969.jpg"
+   }
+  ],
+  "youtube": [
+   {
+    "videoId": "OxmS8AvuffI",
+    "title": "台中最親子登山步道-大坑9號步道！根本是山上的菜市場！",
+    "channel": "一輪的運動日常eLun_fitnessTW",
+    "publishedAt": "2026-07-01",
+    "views": 71545,
+    "lang": "zh",
+    "tier": "strict",
+    "url": "https://www.youtube.com/watch?v=OxmS8AvuffI",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "KRKxWttwCmc",
+    "title": "【親子車泊】停車場睡一晚，睡醒下車直接吃吃喝喝逛步道...",
+    "channel": "走走ZOU ZOU",
+    "publishedAt": "2026-10-15",
+    "views": 24042,
+    "lang": "zh",
+    "tier": "strict",
+    "url": "https://www.youtube.com/watch?v=KRKxWttwCmc",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "4cLxtrhOb9w",
+    "title": "台中北屯大坑九號步道，是爬山還是逛老街，經典美食真的不要錯過，根本是長在山上的美食街，實測「五星級」散步路線！",
+    "channel": "Share享雜事",
+    "publishedAt": "2025-11-20",
+    "views": 164386,
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=4cLxtrhOb9w",
+    "checkedAt": "2026-12-12"
+   },
+   {
+    "videoId": "IIp6KgKb8aE",
+    "title": "TAICHUNG/Dakeng Scenic Area  (台中大坑風景區)",
+    "channel": "Taiwan Everything",
+    "publishedAt": "2023-04-06",
+    "views": 1667,
+    "lang": "en",
+    "tier": "en1000",
+    "url": "https://www.youtube.com/watch?v=IIp6KgKb8aE",
+    "checkedAt": "2026-12-12"
+   }
+  ],
+  "transcript": "~/workspace/goals/podcast/hidden_files/ep05-dakeng9-v2/script-clean.txt",
+  "hikingbiji": {
+   "tasks": [
+    {
+     "name": "臺灣百大必訪步道尋寶任務",
+     "note": "大坑 9、10 號步道為台中入選 Top 7，APP 蒐集台中寶石；官方公告延長至 2027 年底，已下載者須重新下載離線任務。未查得大坑九號專屬任務（11 號南觀音山小百岳 #042 與九號無關）",
+     "url": "https://hiking.biji.co/index.php?id=186&q=minisite"
+    }
+   ],
+   "routeUrl": "https://hiking.biji.co/index.php?act=detail&id=258&q=trail",
+   "gpxTitle": "大坑9-10",
+   "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=1398018",
+   "gpxDownloads": 43,
+   "gpxNote": "同一步道 GPX 中挑下載次數最高者（查證 2026-12-13，掃描大坑九號／大坑9號／大坑9/10 等關鍵字清單約 160 條，次高僅 10 次；後續分頁遇限流未窮盡，此為掃描範圍內最高）；APP 路線頁查詢 GPX 下載，免費需登入",
+   "checkedAt": "2026-12-13"
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-13",
+   "area": "大坑九號步道／東山路周邊",
+   "embedQuery": "大坑 美食 台中市北屯區東山路",
+   "places": [
+    {
+     "name": "老芋仔芋圓",
+     "desc": "真人來賓小蓮推薦：不太餓先吃老芋仔芋圓，綜合芋圓冰與芋頭西米露，假日排隊。",
+     "rating": 4.3,
+     "reviews": 10983,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%80%81%E8%8A%8B%E4%BB%94%E8%8A%8B%E5%9C%93%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5408-2%E8%99%9F"
+    },
+    {
+     "name": "大坑口 店口虱目魚丸伯",
+     "desc": "真人來賓小蓮推薦：不太餓配老芋仔芋圓一起吃，平價虱目魚丸湯聞名。",
+     "rating": 4.6,
+     "reviews": 272,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%9D%91%E5%8F%A3%20%E5%BA%97%E5%8F%A3%E8%99%B1%E7%9B%AE%E9%AD%9A%E4%B8%B8%E4%BC%AF%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5"
+    },
+    {
+     "name": "豬頭三 大坑炸粿蚵嗲",
+     "desc": "真人來賓小蓮推薦：比較餓或直接吃午餐選這家，現點現炸炸粿、蚵嗲是招牌。東山路二段96-8號。",
+     "rating": 3.9,
+     "reviews": 3720,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%B1%AC%E9%A0%AD%E4%B8%89%20%E5%A4%A7%E5%9D%91%E7%82%B8%E7%B2%BF%E8%9A%B5%E5%97%B2%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B596-8%E8%99%9F"
+    },
+    {
+     "name": "東東芋圓創始店",
+     "desc": "1995年開業，芋圓綜合冰與熱芋圓紅豆湯，大坑下山必吃。",
+     "rating": 4.2,
+     "reviews": 9212,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%9D%B1%E8%8A%8B%E5%9C%93%E5%89%B5%E5%A7%8B%E5%BA%97%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B548-3%E8%99%9F"
+    },
+    {
+     "name": "新凍嫩仙草",
+     "desc": "大坑圓環旁，柴燒嫩仙草配芋圓，清爽不膩。",
+     "rating": 4.5,
+     "reviews": 1850,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%87%8D%E5%AB%A9%E4%BB%99%E8%8D%89%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B534%E8%99%9F"
+    },
+    {
+     "name": "竹之鄉風味餐廳",
+     "desc": "1983年老店，竹筒飯、焢筍與竹筍湯是大坑竹筍料理代表，週一二公休。",
+     "rating": 4.4,
+     "reviews": 1745,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E4%B9%8B%E9%84%89%E9%A2%A8%E5%91%B3%E9%A4%90%E5%BB%B3%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B51%E8%99%9F"
+    }
+   ]
+  },
+  "number": 5,
+  "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep05-v2.mp3",
+  "spotifyUrl": "https://open.spotify.com/episode/3AiCHwGpydX7fD7VSbanKm"
+ },
+ "101-538400ff-2026-12-13": {
+  "number": 7,
+  "county": "台北市",
+  "district": "文山區",
+  "durationSeconds": 595,
+  "photos": [
+   {
+    "caption": "石刻「破曉登山好處多」",
+    "sourceName": "C爸 2026-12-13 實地拍攝",
+    "sourceUrl": "https://ccie11440.github.io/taipei-trails-podcast/",
+    "url": "https://ccie11440.github.io/taipei-trails-podcast/images/ep07/ep07-01.jpg"
+   },
+   {
+    "caption": "仙巖廟石階",
+    "sourceName": "C爸 2026-12-13 實地拍攝",
+    "sourceUrl": "https://ccie11440.github.io/taipei-trails-podcast/",
+    "url": "https://ccie11440.github.io/taipei-trails-podcast/images/ep07/ep07-02.jpg"
+   },
+   {
+    "caption": "景美、新店到台北盆地全景，右側遠處101",
+    "sourceName": "C爸 2026-12-13 實地拍攝",
+    "sourceUrl": "https://ccie11440.github.io/taipei-trails-podcast/",
+    "url": "https://ccie11440.github.io/taipei-trails-podcast/images/ep07/ep07-03.jpg"
+   },
+   {
+    "caption": "綠蔭步道石板路與蕨類",
+    "sourceName": "C爸 2026-12-13 實地拍攝",
+    "sourceUrl": "https://ccie11440.github.io/taipei-trails-podcast/",
+    "url": "https://ccie11440.github.io/taipei-trails-podcast/images/ep07/ep07-04.jpg"
+   },
+   {
+    "caption": "芒草前景、市區與101（宣傳首選）",
+    "sourceName": "C爸 2026-12-13 實地拍攝",
+    "sourceUrl": "https://ccie11440.github.io/taipei-trails-podcast/",
+    "url": "https://ccie11440.github.io/taipei-trails-podcast/images/ep07/ep07-05.jpg"
+   }
+  ],
+  "youtube": [
+   {
+    "videoId": "Zx6pAoll-cI",
+    "title": "景美站下車6分鐘｜仙跡岩步道親民好走｜鵝媽媽鵝肉切仔麵",
+    "channel": "雄哥騎旅 Rafael Lee",
+    "publishedAt": "2026-11-14",
+    "views": 6070,
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=Zx6pAoll-cI",
+    "checkedAt": "2026-12-14"
+   },
+   {
+    "videoId": "KZgA80ZazJU",
+    "title": "《賈文青比你愛台灣》臺北市文山區（上）：仙跡岩傳說篇篇，指南宮仙氣飄飄，還可以收集十二生肖！",
+    "channel": "賈文青比你愛臺灣",
+    "publishedAt": "2025-03-07",
+    "views": 28911,
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=KZgA80ZazJU",
+    "checkedAt": "2026-12-14"
+   },
+   {
+    "videoId": "5J1LEzHeHpI",
+    "title": "搭捷運登山趣 景美 仙跡岩登山步道ep181『景美捷運站出發!仙跡岩步道20分鐘輕鬆登頂,溪子口山(景美山),蟾蜍山,很棒的觀景平台及涼亭,展望極佳!仙跡巖,集應廟拜拜』",
+    "channel": "CHIEN YU 我在路上",
+    "publishedAt": "2025-01-07",
+    "views": 5836,
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=5J1LEzHeHpI",
+    "checkedAt": "2026-12-14"
+   }
+  ],
+  "transcript": "~/workspace/goals/podcast/hidden_files/ep07-xianjiyan/script-clean.txt",
+  "foodMap": {
+   "checkedAt": "2026-12-13",
+   "area": "景美／萬隆周邊",
+   "embedQuery": "景美美食 台北市文山區景後街",
+   "places": [
+    {
+     "name": "景後街無名早餐店",
+     "desc": "真人來賓阿華推薦：蛋餅表皮酥脆鐵板煎、豆漿、蘿蔔糕；店名對應待確認，口播不硬套地址。",
+     "rating": 3.9,
+     "reviews": 111,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%99%AF%E5%BE%8C%E8%A1%97%E6%97%A9%E9%BB%9E%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80"
+    },
+    {
+     "name": "阿枝米粉湯",
+     "desc": "真人來賓阿華推薦：景美市場裡的中式麵館，米粉湯配小菜。",
+     "rating": 4.1,
+     "reviews": 415,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%9E%9D%E7%B1%B3%E7%B2%89%E6%B9%AF%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E7%BE%8E%E8%A1%97113%E8%99%9F"
+    },
+    {
+     "name": "鵝媽媽鵝肉切仔麵",
+     "desc": "真人來賓阿華推薦：午晚餐鵝肉切仔麵，景美在地老味道。",
+     "rating": 4.2,
+     "reviews": 1099,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%B5%9D%E5%AA%BD%E5%AA%BD%E9%B5%9D%E8%82%89%E5%88%87%E4%BB%94%E9%BA%B5%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E5%BE%8C%E8%A1%97129%E8%99%9F"
+    },
+    {
+     "name": "MINT PASTA 綠薄荷麵食坊",
+     "desc": "真人來賓阿華推薦：想換口味吃義大利麵時的選擇。",
+     "rating": 4.4,
+     "reviews": 5143,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%B6%A0%E8%96%84%E8%8D%B7%E9%BA%B5%E9%A3%9F%E5%9D%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E8%88%88%E8%B7%AF274%E4%B9%8B2%E8%99%9F"
+    },
+    {
+     "name": "ConfitRémi 黑米",
+     "desc": "真人來賓阿華推薦：萬隆附近慢慢吃一頓。",
+     "rating": 4.5,
+     "reviews": 2578,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%BB%91%E7%B1%B3%20ConfitR%C3%A9mi%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E7%BE%85%E6%96%AF%E7%A6%8F%E8%B7%AF%E4%BA%94%E6%AE%B5269%E5%B7%B716%E8%99%9F"
+    },
+    {
+     "name": "東京廚房",
+     "desc": "真人來賓阿華推薦：萬隆附近午晚餐選擇。",
+     "rating": 4.8,
+     "reviews": 771,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E5%BB%9A%E6%88%BF%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E8%8F%AF%E8%A1%9724%E8%99%9F"
+    }
+   ]
+  },
+  "hikingbiji": {
+   "tasks": [],
+   "reviewsNote": "查無仙跡岩專屬官方任務（2026-12-14 查證），改列健行筆記網友分享最高點閱 2 篇；GPX 下載次數公開頁未顯示，無法挑最高者，不推測，請進路線頁查看相關 GPX（免費需登入）。",
+   "reviews": [
+    {
+     "title": "【台北-景美】【仙跡岩親山步道】 山不在高，有仙人傳說則靈",
+     "author": "Aiven Li",
+     "views": 20121,
+     "url": "https://hiking.biji.co/index.php?q=review&act=info&review_id=12756",
+     "checkedAt": "2026-12-14"
+    },
+    {
+     "title": "在都市叢林裡尋幽訪勝─景美仙跡岩",
+     "author": "歐陽良俊",
+     "views": 13315,
+     "url": "https://hiking.biji.co/index.php?q=review&act=info&review_id=10858",
+     "checkedAt": "2026-12-14"
+    }
+   ],
+   "reviewsUrl": "https://hiking.biji.co/index.php?q=review&act=trails&id=49&name=%E4%BB%99%E8%B7%A1%E5%B2%A9%E6%AD%A5%E9%81%93",
+   "routeUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=49",
+   "checkedAt": "2026-12-14"
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/32yNclnK5nYmmiwLQjT1Lh",
+  "blogPosts": [
+   {
+    "title": "仙跡傳說－仙跡岩步道",
+    "sourceName": "鳥毛遊記部落格（udn部落格）",
+    "url": "https://blog.udn.com/yuhyng/111697038"
+   },
+   {
+    "title": "仙跡岩步道",
+    "sourceName": "海拉的足跡（udn部落格）",
+    "url": "https://classic-blog.udn.com/herach03/155709683"
+   },
+   {
+    "title": "2022-12-28 景美仙跡岩步道健行",
+    "sourceName": "山林龜影（udn部落格）",
+    "url": "https://blog.udn.com/jl311006/178967228"
+   }
+  ]
+ },
+ "episode-e68cca12-2026-12-14": {
+  "number": 8,
+  "county": "宜蘭縣",
+  "district": "礁溪鄉",
+  "durationSeconds": 699,
+  "transcript": "~/workspace/goals/podcast/hidden_files/ep08-matcha/script-clean.txt",
+  "photos": [
+   {
+    "caption": "抹茶山翠綠山稜與觀景平台",
+    "sourceName": "輕旅行（travel.yam.com）",
+    "sourceUrl": "https://travel.yam.com/article/129326",
+    "url": "https://pic.pimg.tw/ajs0414/1664345650-2002703704-g_l.jpg"
+   },
+   {
+    "caption": "聖母登山步道陡上階梯",
+    "sourceName": "輕旅行（travel.yam.com）",
+    "sourceUrl": "https://travel.yam.com/article/129326",
+    "url": "https://pic.pimg.tw/ajs0414/1664345585-3273195393-g_l.jpg"
+   },
+   {
+    "caption": "稜線箭竹林與風衝矮林",
+    "sourceName": "輕旅行（travel.yam.com）",
+    "sourceUrl": "https://travel.yam.com/article/129326",
+    "url": "https://pic.pimg.tw/ajs0414/1664345600-1052158688-g_l.jpg"
+   },
+   {
+    "caption": "觀景平台與聖母山莊",
+    "sourceName": "輕旅行（travel.yam.com）",
+    "sourceUrl": "https://travel.yam.com/article/129326",
+    "url": "https://pic.pimg.tw/ajs0414/1664345639-2703731510-g_l.jpg"
+   },
+   {
+    "caption": "抹茶山攻略封面",
+    "sourceName": "Luna Life 旅食慢活筆記",
+    "sourceUrl": "https://lunalife.day/matcha-mountain-guide/",
+    "url": "https://lunalife.day/wp-content/uploads/2026/11/matcha-mountain-cover-v2.png"
+   }
+  ],
+  "blogPosts": [
+   {
+    "title": "抹茶山攻略｜聖母登山步道路線、時間、停車、裝備一次看（新手必讀）",
+    "sourceName": "Luna Life 旅食慢活筆記",
+    "url": "https://lunalife.day/matcha-mountain-guide/",
+    "image": "https://lunalife.day/wp-content/uploads/2026/11/matcha-mountain-cover-v2.png"
+   },
+   {
+    "title": "宜蘭｜抹茶山：健行聖母登山步道，欣賞如抹茶般的翠綠山頭",
+    "sourceName": "輕旅行",
+    "url": "https://travel.yam.com/article/129326",
+    "image": "https://pic.pimg.tw/ajs0414/1664345650-2002703704-g_l.jpg"
+   },
+   {
+    "title": "抹茶山+聖母山莊登山步道攻略 上山時間+難度+IG拍攝角度",
+    "sourceName": "阿一一之食意旅遊",
+    "url": "https://paulyear.com/matcha-mountain/"
+   }
+  ],
+  "youtube": [
+   {
+    "videoId": "MJW6gMev97g",
+    "title": "重新開放抹茶山聖母登山步道，全新開放五峰旗溫泉泡腳池",
+    "channel": "YouTube",
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=MJW6gMev97g",
+    "checkedAt": "2026-12-14"
+   },
+   {
+    "videoId": "ydjxyLKPxLs",
+    "title": "搭1572首都客運 宜蘭 礁溪 抹茶山 ep279 朝聖之路 聖母登山步道",
+    "channel": "YouTube",
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=ydjxyLKPxLs",
+    "checkedAt": "2026-12-14"
+   },
+   {
+    "videoId": "PGrrp7GBJbc",
+    "title": "宜蘭礁溪爬抹茶山泡溫泉小旅行",
+    "channel": "阿一一之食意旅遊",
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=PGrrp7GBJbc",
+    "checkedAt": "2026-12-14"
+   },
+   {
+    "videoId": "N0CMSxAqTEs",
+    "title": "Matcha Mountain Hike in Yilan",
+    "channel": "Unlocking Taiwan",
+    "lang": "en",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=N0CMSxAqTEs",
+    "checkedAt": "2026-12-14"
+   }
+  ],
+  "hikingbiji": {
+   "checkedAt": "2026-12-14",
+   "tasks": [],
+   "reviewsNote": "聖母登山步道鄰近三角崙山為小百岳第83號（2026-12-14查證）；健行筆記路線頁 id=382，心得與GPX下載次數公開頁本次未能讀取（404），不推測數字，請進路線頁查看離線地圖與相關GPX（免費需登入）。",
+   "routeUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=382",
+   "reviewsUrl": "https://hiking.biji.co/index.php?q=review&act=trails&id=382",
+   "reviews": []
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-14",
+   "area": "礁溪市區",
+   "embedQuery": "礁溪美食 宜蘭縣礁溪鄉",
+   "places": [
+    {
+     "name": "柯氏蔥油餅",
+     "desc": "半煎半炸外酥內Q，加蛋刷醬撒三星蔥，趁熱吃；週三休息。",
+     "rating": 4.2,
+     "reviews": 19294,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9F%AF%E6%B0%8F%E8%94%A5%E6%B2%B9%E9%A4%85%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E7%A4%81%E6%BA%AA%E8%B7%AF%E5%9B%9B%E6%AE%B5128%E8%99%9F"
+    },
+    {
+     "name": "白水豆花（宜蘭礁溪創始店）",
+     "desc": "鹽滷豆花，麥芽糖花生粉圓豆花灑花生粉與香菜；週三週四休息。",
+     "rating": 3.8,
+     "reviews": 4046,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E6%B0%B4%E8%B1%86%E8%8A%B1%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E5%BE%B7%E9%99%BD%E8%B7%AF68%E8%99%9F"
+    },
+    {
+     "name": "拾松辦桌小吃－礁溪",
+     "desc": "宜蘭辦桌菜小份量，西魯肉加麵、糕渣、五味小章魚。",
+     "rating": 4.4,
+     "reviews": 1691,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%8B%BE%E6%9D%BE%E8%BE%A6%E6%A1%8C%E5%B0%8F%E5%90%83%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E5%A5%87%E5%B3%B0%E8%A1%9736%E8%99%9F"
+    },
+    {
+     "name": "礁溪庄櫻桃谷",
+     "desc": "桌邊片鴨，櫻桃愛大米、片皮鴨，適合多人分食。",
+     "rating": 4.3,
+     "reviews": 10621,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%81%E6%BA%AA%E5%BA%84%E6%AB%BB%E6%A1%83%E8%B0%B7%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E7%A4%81%E6%BA%AA%E8%B7%AF%E4%B8%83%E6%AE%B572%E8%99%9F"
+    },
+    {
+     "name": "奕順軒 礁溪店",
+     "desc": "奶凍捲、切達乳酪狀元餅、桂圓蛋糕、現烤三星蔥麵包；評分4.3（TripAdvisor 434則評論，2026-12-14查證）。",
+     "rating": 4.3,
+     "reviews": 434,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A5%95%E9%A0%86%E8%BB%92%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E7%A4%81%E6%BA%AA%E8%B7%AF%E4%BA%94%E6%AE%B596%E8%99%9F"
+    }
+   ]
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/0vjMX9yWfkfdgoYQGVNKSt"
+ },
+ "episode-9121a2a7-2026-12-14": {
+  "number": 9,
+  "county": "臺北市",
+  "district": "文山區",
+  "durationSeconds": 690,
+  "transcript": "~/workspace/goals/podcast/hidden_files/ep09-zhinangong/script-clean.txt",
+  "photos": [
+   {
+    "caption": "指南宮千階步道入口",
+    "sourceName": "撰風旅行誌",
+    "sourceUrl": "https://jfsblog.com/taiwan/taipei/wenshan/taipei-grand-trail-7th",
+    "url": "https://img.jfsblog.com/2022/11/20221122134705_30.jpg"
+   },
+   {
+    "caption": "指南宮千階步道石階林蔭",
+    "sourceName": "撰風旅行誌",
+    "sourceUrl": "https://jfsblog.com/taiwan/taipei/wenshan/taipei-grand-trail-7th",
+    "url": "https://img.jfsblog.com/2022/11/20221122134707_44.jpg"
+   },
+   {
+    "caption": "指南宮千階步道終南亭",
+    "sourceName": "撰風旅行誌",
+    "sourceUrl": "https://jfsblog.com/taiwan/taipei/wenshan/taipei-grand-trail-7th",
+    "url": "https://img.jfsblog.com/2022/11/20221122134708_24.jpg"
+   },
+   {
+    "caption": "指南宮千階步道石燈籠",
+    "sourceName": "撰風旅行誌",
+    "sourceUrl": "https://jfsblog.com/taiwan/taipei/wenshan/taipei-grand-trail-7th",
+    "url": "https://img.jfsblog.com/2022/11/20221122134711_36.jpg"
+   },
+   {
+    "caption": "指南宮",
+    "sourceName": "撰風旅行誌",
+    "sourceUrl": "https://jfsblog.com/taiwan/taipei/wenshan/taipei-grand-trail-7th",
+    "url": "https://img.jfsblog.com/2023/03/20230323214312_63-1200x800.jpg"
+   }
+  ],
+  "blogPosts": [
+   {
+    "title": "「台北大縱走第七段」指南宮千階步道至政大10公里人文茶香步道",
+    "sourceName": "撰風旅行誌",
+    "url": "https://jfsblog.com/taiwan/taipei/wenshan/taipei-grand-trail-7th",
+    "image": "https://img.jfsblog.com/2022/11/20221122134705_30.jpg"
+   },
+   {
+    "title": "悠活漫步，政大後山與貓空：台北大縱走第七段",
+    "sourceName": "旅行筆記—呂華維",
+    "url": "https://luhuawei.blog/2022/03/2022-03-taipeigrandtrail7.html",
+    "image": "https://blogger.googleusercontent.com/img/a/AVvXsEiR2VJ2hONIQrBlPeW5b31hv0236UqGvXk9ohh07oOQJfn1SQRmYXlZ4DN6YDwIWfLNWGLDEGAkaXoZI3RVHaccrko8JCHPj86MrxUG3n78oyDV4GzsoqKmhRzgQH7zs3oiqaRS7Py2UexrDRDXx7-Aqr4_GNWWSmU8waX8al431MP38ALl-PrSNwR_=s1600"
+   },
+   {
+    "title": "〖台北大縱走〗八段全攻略 x 寶石手舉牌位置 x 路線地形難度分享",
+    "sourceName": "快門女子食旅誌",
+    "url": "https://threethree.tw/taipeigrandtrail/",
+    "image": "https://threethree.tw/wp-content/uploads/2026/05/76%E8%87%BA%E5%8C%97%E5%A4%A7%E7%B8%B1%E8%B5%B0%E7%AC%AC%E4%B8%83%E6%AE%B5%E9%9B%A3%E5%BA%A6%E8%B7%AF%E7%B7%9A%E4%B8%96%E7%95%8C%E5%B1%B1%E8%8E%8A%E6%8C%87%E5%8D%97%E5%AE%AE%E5%8D%83%E9%9A%8E%E6%AD%A5%E9%81%93.jpg"
+   }
+  ],
+  "youtube": [
+   {
+    "videoId": "-oaJL4t7Nm0",
+    "title": "【台北大縱走｜第七段】逆走超簡單、又能吃美食！樟山寺至指南宮",
+    "channel": "YouTube",
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=-oaJL4t7Nm0",
+    "checkedAt": "2026-12-15"
+   },
+   {
+    "videoId": "4MSPkqyJb8I",
+    "title": "1206台北大縱走第七段",
+    "channel": "YouTube",
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=4MSPkqyJb8I",
+    "checkedAt": "2026-12-15"
+   },
+   {
+    "videoId": "lM8JSSH2NiQ",
+    "title": "台北為什麼被山圍住？沿著台北大縱走 92 公里，看懂台北盆地",
+    "channel": "YouTube",
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=lM8JSSH2NiQ",
+    "checkedAt": "2026-12-15"
+   },
+   {
+    "videoId": "xGeMoJr0wAY",
+    "title": "first time in taiwan exploring taipei tourist spots & trying taiwanese foods (DIY travel guide)",
+    "channel": "YouTube",
+    "lang": "en",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=xGeMoJr0wAY",
+    "checkedAt": "2026-12-15"
+   }
+  ],
+  "hikingbiji": {
+   "checkedAt": "2026-12-15",
+   "tasks": [],
+   "reviewsNote": "千階步道無單獨專屬任務；指南宮貓空親山步道路線頁 id=47（4.1公里、約2小時5分），臺北大縱走第七段路線頁 id=1471（13公里、333,591次點閱，2026-12-15查證）；GPX下載次數頁面未顯示，不推測，請進路線頁查看離線地圖與相關GPX（免費需登入）。",
+   "routeUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=47",
+   "reviewsUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=1471"
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-15",
+   "area": "政大・木柵",
+   "embedQuery": "政大美食 台北市文山區",
+   "places": [
+    {
+     "name": "四川飯館",
+     "desc": "政大側門對面平價大份量川菜合菜，麻婆豆腐、五更腸旺是政大人聚餐固定班底，人多最划算。",
+     "rating": 4.2,
+     "reviews": 351,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%9B%9B%E5%B7%9D%E9%A3%AF%E9%A4%A8%20%E6%8C%87%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B565%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80"
+    },
+    {
+     "name": "Purrson 呼嚕小酒館",
+     "desc": "歐式鄉村風餐酒館，摩洛哥燉番茄雞肉鍋、墨西哥鮮蝦義大利麵配調酒，寵物友善。",
+     "rating": 4.7,
+     "reviews": 1928,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Purrson%20%E5%91%BC%E5%9A%95%E5%B0%8F%E9%85%92%E9%A4%A8%20%E6%8C%87%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5106%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80"
+    },
+    {
+     "name": "老薑咖啡",
+     "desc": "指南宮山下復古甜點咖啡廳，蛋糕、鹹食配懷舊小物，下山喝咖啡歇腳剛好。",
+     "rating": 4.3,
+     "reviews": 2150,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%80%81%E8%96%91%E5%92%96%E5%95%A1%20%E6%8C%87%E5%8D%97%E8%B7%AF%E4%B8%89%E6%AE%B56%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80"
+    },
+    {
+     "name": "麵疙瘩‧烤肉飯",
+     "desc": "牛肉麵疙瘩牛肉給得多，烤牛肉定食附大蛋包；週日公休。",
+     "rating": 4.1,
+     "reviews": 606,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%BA%B5%E7%96%99%E7%98%A9%20%E7%83%A4%E8%82%89%E9%A3%AF%20%E6%9C%A8%E6%9F%B5%E8%B7%AF%E4%B8%89%E6%AE%B5102%E5%B7%B73%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80"
+    },
+    {
+     "name": "寶杏堂手切滷肉飯、溫補羊肉湯",
+     "desc": "黑金手切滷肉飯配溫補羊肉湯，台北最強肉飯之一；16:00才開、週一休。",
+     "rating": 4.5,
+     "reviews": 1035,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%AF%B6%E6%9D%8F%E5%A0%82%20%E6%9C%A8%E6%96%B0%E8%B7%AF%E4%B8%89%E6%AE%B5179%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80"
+    },
+    {
+     "name": "Ruins Coffee Roasters 廢墟 湖村店",
+     "desc": "政大達賢圖書館湖畔老木料咖啡廳，手沖與手作甜點，看湖景放空。",
+     "rating": 4.3,
+     "reviews": 250,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ruins%20Coffee%20Roasters%20%E5%BB%A2%E5%A2%9F%20%E6%B9%96%E6%9D%91%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80"
+    }
+   ]
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/0Z632tLEOVEC8FLSZMaEGe"
+ },
+ "episode-f72951c9-2026-12-15": {
+  "number": 10,
+  "county": "新北市",
+  "district": "三峽區",
+  "durationSeconds": 848,
+  "transcript": "~/workspace/goals/podcast/hidden_files/ep10-dabangan/script-clean.txt",
+  "photos": [
+   {
+    "caption": "大板根原始森林步道",
+    "sourceName": "小蚊子愛飛飛",
+    "sourceUrl": "https://litwenblog.com/sanxia-thegreatroots/",
+    "url": "https://litwenblog.com/wp-content/uploads/2026/12/20261027052.jpg"
+   },
+   {
+    "caption": "大板根幹花榕板根",
+    "sourceName": "小蚊子愛飛飛",
+    "sourceUrl": "https://litwenblog.com/sanxia-thegreatroots/",
+    "url": "https://litwenblog.com/wp-content/uploads/2026/12/20261027064.jpg"
+   },
+   {
+    "caption": "大板根彩虹吊橋",
+    "sourceName": "小蚊子愛飛飛",
+    "sourceUrl": "https://litwenblog.com/sanxia-thegreatroots/",
+    "url": "https://litwenblog.com/wp-content/uploads/2026/12/20261027067.jpg"
+   },
+   {
+    "caption": "大板根森林步道石階",
+    "sourceName": "阿一一之食意旅遊",
+    "sourceUrl": "https://paulyear.com/thegreatrootsresort/",
+    "url": "https://paulyear.com/wp-content/uploads/20240121220342_0.jpg"
+   },
+   {
+    "caption": "大板根九丁榕板根",
+    "sourceName": "阿一一之食意旅遊",
+    "sourceUrl": "https://paulyear.com/thegreatrootsresort/",
+    "url": "https://paulyear.com/wp-content/uploads/20240121220350_0.jpg"
+   }
+  ],
+  "blogPosts": [
+   {
+    "title": "三峽景點「大板根森林溫泉酒店」熱帶雨林步道、美人湯SPA、恐龍展探險",
+    "sourceName": "小蚊子愛飛飛",
+    "url": "https://litwenblog.com/sanxia-thegreatroots/",
+    "image": "https://litwenblog.com/wp-content/uploads/2026/12/20261027024.jpg"
+   },
+   {
+    "title": "大板根森林溫泉酒店｜台北親子飯店～森林步道、美人湯、可愛大恐龍一次滿足",
+    "sourceName": "阿一一之食意旅遊",
+    "url": "https://paulyear.com/thegreatrootsresort/",
+    "image": "https://paulyear.com/wp-content/uploads/20240121220505_0.jpg"
+   },
+   {
+    "title": "〖大板根森林溫泉渡假村〗門票、泡湯價格、住宿與接駁車（2026最新）",
+    "sourceName": "藝文玩台灣",
+    "url": "https://evenwang.tw/dabangen-forest-hot-spring/",
+    "image": "https://litwenblog.com/wp-content/uploads/2026/12/20261027002.jpg"
+   }
+  ],
+  "youtube": [
+   {
+    "videoId": "Stnncj_GVp0",
+    "title": "大板根一泊二食小旅行精華影片",
+    "channel": "阿一一之食意旅遊",
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=Stnncj_GVp0",
+    "checkedAt": "2026-12-16"
+   },
+   {
+    "videoId": "M-HtnxumATk",
+    "title": "大板根森林溫泉酒店住宿與恐龍森林",
+    "channel": "緹雅瑪 美食旅遊趣",
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=M-HtnxumATk",
+    "checkedAt": "2026-12-16"
+   },
+   {
+    "videoId": "4jAYRCnDU5E",
+    "title": "大板根森林溫泉酒店園區介紹",
+    "channel": "緹雅瑪 美食旅遊趣",
+    "lang": "zh",
+    "tier": "relaxed",
+    "url": "https://www.youtube.com/watch?v=4jAYRCnDU5E",
+    "checkedAt": "2026-12-16"
+   }
+  ],
+  "hikingbiji": {
+   "checkedAt": "2026-12-16",
+   "tasks": [],
+   "reviewsNote": "大板根為付費園區步道，查無健行筆記專屬任務與公開GPX路線頁，不推測數字；請用本集官方高畫質導覽圖選環，並查網友心得參考最新路況，門票與班次以官網為準。"
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-16",
+   "area": "三峽老街",
+   "embedQuery": "三峽老街美食 新北市三峽區",
+   "places": [
+    {
+     "name": "山泉水手工豆花店",
+     "desc": "民生街手工豆花，山泉水製作滑嫩綿密，招牌豆花選兩種配料，紅豆、花生、湯圓都受歡迎。",
+     "rating": 4.3,
+     "reviews": 3815,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E6%B3%89%E6%B0%B4%E6%89%8B%E5%B7%A5%E8%B1%86%E8%8A%B1%E5%BA%97%20%E6%B0%91%E7%94%9F%E8%A1%97149%E8%99%9F%20%E4%B8%89%E5%B3%BD%E5%8D%80"
+    },
+    {
+     "name": "河南砂鍋手工扯麵",
+     "desc": "光明路寬扯麵像皮帶，番茄蛋麵酸香開胃，清燉牛肉麵湯頭清甜，小碗份量就很威。",
+     "rating": 4.1,
+     "reviews": 2846,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%B3%E5%8D%97%E7%A0%82%E9%8D%8B%E6%89%8B%E5%B7%A5%E6%89%AF%E9%BA%B5%20%E5%85%89%E6%98%8E%E8%B7%AF26%E8%99%9F%20%E4%B8%89%E5%B3%BD%E5%8D%80"
+    },
+    {
+     "name": "東道飲食亭",
+     "desc": "仁愛街古早味排骨飯、炸雞腿飯加碎冰冬瓜茶，平價大份量，在地人從小吃到大。",
+     "rating": 3.9,
+     "reviews": 3466,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E9%81%93%E9%A3%B2%E9%A3%9F%E4%BA%AD%20%E4%BB%81%E6%84%9B%E8%A1%977%E8%99%9F%20%E4%B8%89%E5%B3%BD%E5%8D%80"
+    },
+    {
+     "name": "古伯手工米苔目",
+     "desc": "民權街手工米苔目滑溜Q彈，乾淋醬、濕配切仔麵湯頭，再切油豆腐和大腸。",
+     "rating": 4.0,
+     "reviews": 1354,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%A4%E4%BC%AF%E6%89%8B%E5%B7%A5%E7%B1%B3%E8%8B%94%E7%9B%AE%20%E6%B0%91%E6%AC%8A%E8%A1%979%E8%99%9F%20%E4%B8%89%E5%B3%BD%E5%8D%80"
+    },
+    {
+     "name": "勇伯豆花",
+     "desc": "民權街老街口人氣豆花，配芋圓和綠豆，料好實在，避開尖峰不用久等。",
+     "rating": 4.4,
+     "reviews": 1250,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8B%87%E4%BC%AF%E8%B1%86%E8%8A%B1%20%E6%B0%91%E6%AC%8A%E8%A1%97139%E8%99%9F%20%E4%B8%89%E5%B3%BD%E5%8D%80"
+    },
+    {
+     "name": "甘樂食堂",
+     "desc": "清水街百年古厝大地料理，在地食材天然釀酵，想吃慢一點選這家。",
+     "rating": 4.3,
+     "reviews": 949,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%94%98%E6%A8%82%E9%A3%9F%E5%A0%82%20%E6%B8%85%E6%B0%B4%E8%A1%97317%E8%99%9F%20%E4%B8%89%E5%B3%BD%E5%8D%80"
+    }
+   ]
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/7kn47AkNSJEU29K1snPOWY"
+ },
+ "episode-f6b6b004-2026-12-16": {
+  "number": 11,
+  "county": "新北市",
+  "district": "平溪區",
+  "durationSeconds": 673,
+  "transcript": "~/workspace/goals/podcast/hidden_files/ep11-xiaozishan/script-transcript.txt",
+  "photos": [
+   {
+    "caption": "孝子山鋼梯沿瘦削岩峰向上",
+    "sourceName": "Hikingbook 孝子山三峰攻略",
+    "sourceUrl": "https://zh-tw.hikingbook.net/posts/%E5%AD%9D%E5%AD%90%E5%B1%B1-%E6%85%88%E6%AF%8D%E5%B3%B0-%E6%99%AE%E9%99%80%E5%B1%B1-%E7%99%BB%E5%B1%B1%E6%94%BB%E7%95%A5-gpx",
+    "url": "https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c49-4872-7b44-be56-55061c512133.jfif"
+   },
+   {
+    "caption": "林間苔蘚石階",
+    "sourceName": "Hikingbook 孝子山三峰攻略",
+    "sourceUrl": "https://zh-tw.hikingbook.net/posts/%E5%AD%9D%E5%AD%90%E5%B1%B1-%E6%85%88%E6%AF%8D%E5%B3%B0-%E6%99%AE%E9%99%80%E5%B1%B1-%E7%99%BB%E5%B1%B1%E6%94%BB%E7%95%A5-gpx",
+    "url": "https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c48-bac4-7de6-9648-836ee12d1057.jfif"
+   },
+   {
+    "caption": "慈母峰岩面階梯與扶繩",
+    "sourceName": "Hikingbook 孝子山三峰攻略",
+    "sourceUrl": "https://zh-tw.hikingbook.net/posts/%E5%AD%9D%E5%AD%90%E5%B1%B1-%E6%85%88%E6%AF%8D%E5%B3%B0-%E6%99%AE%E9%99%80%E5%B1%B1-%E7%99%BB%E5%B1%B1%E6%94%BB%E7%95%A5-gpx",
+    "url": "https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c4a-c8f9-78f8-98f8-4a7212b8df5f.jfif"
+   },
+   {
+    "caption": "平溪群峰遠景",
+    "sourceName": "Hikingbook 孝子山三峰攻略",
+    "sourceUrl": "https://zh-tw.hikingbook.net/posts/%E5%AD%9D%E5%AD%90%E5%B1%B1-%E6%85%88%E6%AF%8D%E5%B3%B0-%E6%99%AE%E9%99%80%E5%B1%B1-%E7%99%BB%E5%B1%B1%E6%94%BB%E7%95%A5-gpx",
+    "url": "https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c4e-d518-7655-86db-e7817f455939.jfif"
+   },
+   {
+    "caption": "觀音洞岩壁與觀音像",
+    "sourceName": "Hikingbook 孝子山三峰攻略",
+    "sourceUrl": "https://zh-tw.hikingbook.net/posts/%E5%AD%9D%E5%AD%90%E5%B1%B1-%E6%85%88%E6%AF%8D%E5%B3%B0-%E6%99%AE%E9%99%80%E5%B1%B1-%E7%99%BB%E5%B1%B1%E6%94%BB%E7%95%A5-gpx",
+    "url": "https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c51-062c-70fe-b378-176992ac89a3.jfif"
+   }
+  ],
+  "blogPosts": [
+   {
+    "title": "孝子山、慈母峰、普陀山登山攻略：附路線 GPX、交通與難度",
+    "sourceName": "Hikingbook",
+    "url": "https://zh-tw.hikingbook.net/posts/%E5%AD%9D%E5%AD%90%E5%B1%B1-%E6%85%88%E6%AF%8D%E5%B3%B0-%E6%99%AE%E9%99%80%E5%B1%B1-%E7%99%BB%E5%B1%B1%E6%94%BB%E7%95%A5-gpx",
+    "image": "https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c49-4872-7b44-be56-55061c512133.jfif"
+   }
+  ],
+  "youtube": [
+   {
+    "videoId": "lj_iFekC5ks",
+    "title": "挑戰平溪三峰!孝子山，慈母峰，普陀山｜驚險又美麗的登山｜最後吃在地美食小吃",
+    "channel": "",
+    "lang": "zh",
+    "tier": "unverified-views",
+    "views": null,
+    "url": "https://www.youtube.com/watch?v=lj_iFekC5ks",
+    "checkedAt": "2026-12-17"
+   },
+   {
+    "videoId": "oYUVa1IurRo",
+    "title": "〖4K 60fps〗平溪神級奇景：五月雪桐花、孝子山雲海全紀錄｜山海一瞬間",
+    "channel": "山海一瞬間",
+    "lang": "zh",
+    "tier": "unverified-views",
+    "views": null,
+    "url": "https://www.youtube.com/watch?v=oYUVa1IurRo",
+    "checkedAt": "2026-12-17"
+   },
+   {
+    "videoId": "rGTzeUtvslA",
+    "title": "Pingxi Crags: Xiaozishan Aerial Tour",
+    "channel": "Foreigners in Taiwan",
+    "lang": "en",
+    "tier": "unverified-views",
+    "views": null,
+    "url": "https://www.youtube.com/watch?v=rGTzeUtvslA",
+    "checkedAt": "2026-12-17"
+   }
+  ],
+  "hikingbiji": {
+   "checkedAt": "2026-12-17",
+   "tasks": [],
+   "reviewsNote": "孝子山查無健行筆記專屬任務，站上亦未查得直接路線頁；改列網友心得2篇（經健行筆記同步至LINE TODAY，點閱數公開頁未顯示，不推測）。GPX與離線地圖可參考Hikingbook三峰攻略（下載次數未公開顯示）。",
+   "reviews": [
+    {
+     "title": "孝子山.慈母峰.普陀山〖母慈子孝 風雨再大都不怕〗",
+     "author": "李斯特",
+     "views": null,
+     "url": "https://today.line.me/tw/v3/article/QYv9lz",
+     "checkedAt": "2026-12-17",
+     "note": "健行筆記網友心得（LINE TODAY同步），2020-09-05發布，點閱數未顯示"
+    },
+    {
+     "title": "新北。平溪孝子山｜慈母峰｜普陀山一次挑戰三個刺激攀岩展望佳的小山峰",
+     "author": "珠珠",
+     "views": null,
+     "url": "https://today.line.me/tw/v3/article/wxD3mG",
+     "checkedAt": "2026-12-17",
+     "note": "健行筆記網友心得（LINE TODAY同步），2021-02-16行程，點閱數未顯示"
+    }
+   ]
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-17",
+   "area": "平溪老街、菁桐、十分",
+   "embedQuery": "平溪老街美食 新北市平溪區",
+   "places": [
+    {
+     "name": "鐵道熱腸-平溪香腸雞排",
+     "desc": "平溪街18號，炭烤高粱黑豬肉香腸、大腸包小腸與五味大雞排，老街排隊攤。",
+     "rating": 4.3,
+     "reviews": 473,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%90%B5%E9%81%93%E7%86%B1%E8%85%B8%20%E5%B9%B3%E6%BA%AA%E9%A6%99%E8%85%B8%E9%9B%9E%E6%8E%92"
+    },
+    {
+     "name": "平溪小希臘（蒙愛的城）",
+     "desc": "靜安路二段449號，藍白地中海風海鮮餐廳，在往孝子山路上，下山好好吃一餐。",
+     "rating": 4.9,
+     "reviews": 2177,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E6%BA%AA%E5%B0%8F%E5%B8%8C%E8%87%98%20%E8%92%99%E6%84%9B%E7%9A%84%E5%9F%8E"
+    },
+    {
+     "name": "平溪祖傳切仔麵",
+     "desc": "靜安路二段393號，古早味切仔麵、炒珠蔥、滷肉飯與小菜，在地老店。",
+     "rating": 4.4,
+     "reviews": 133,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E6%BA%AA%E7%A5%96%E5%82%B3%E5%88%87%E4%BB%94%E9%BA%B5"
+    },
+    {
+     "name": "楊家雞捲",
+     "desc": "菁桐街127號，菁桐車站斜對面三代老店，雞捲為豆皮包豬肉、芋頭絲、洋蔥現炸，週四公休。",
+     "rating": 3.8,
+     "reviews": 184,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A5%8A%E5%AE%B6%E9%9B%9E%E6%8D%B2%20%E8%8F%81%E6%A1%90"
+    },
+    {
+     "name": "十分柑ma店",
+     "desc": "十分老街旁咖啡下午茶，橘白貓店長，逛完十分瀑布來坐一下。",
+     "rating": 4.9,
+     "reviews": 159,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%81%E5%88%86%E6%9F%91ma%E5%BA%97"
+    }
+   ]
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/3cG2u4WYAX0QrnZhsSbVWL"
+ },
+ "episode-b808de93-2026-12-17": {
+  "number": 12,
+  "county": "苗栗縣",
+  "district": "三義鄉",
+  "durationSeconds": 716,
+  "transcript": "~/workspace/goals/podcast/hidden_files/ep12-huoyanshan/script-transcript.txt",
+  "photos": [
+   {
+    "caption": "火炎山登山口出發段",
+    "sourceName": "健行筆記網友心得（broderick_hiking）",
+    "sourceUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+    "url": "https://cdntwrunning.biji.co/800_c6684392a63a1917b79f59e5f412ef81.jpg"
+   },
+   {
+    "caption": "小峽谷前原始土路與稜線初段",
+    "sourceName": "健行筆記網友心得（broderick_hiking）",
+    "sourceUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+    "url": "https://cdntwrunning.biji.co/800_5521f9f9f1e1a25d7b4d852920c31ba2.jpg"
+   },
+   {
+    "caption": "小峽谷觀景（勿近崖邊）",
+    "sourceName": "健行筆記網友心得（broderick_hiking）",
+    "sourceUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+    "url": "https://cdntwrunning.biji.co/800_54d43feb41667912c9479f530a8e23cd.jpg"
+   },
+   {
+    "caption": "大峽谷赤壁全景（台版大峽谷）",
+    "sourceName": "健行筆記網友心得（broderick_hiking）",
+    "sourceUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+    "url": "https://cdntwrunning.biji.co/800_faae0705c7548fbfe69cffee534fa627.jpg"
+   },
+   {
+    "caption": "火炎山三角點（602m、三等三角點159號）",
+    "sourceName": "健行筆記網友心得（broderick_hiking）",
+    "sourceUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+    "url": "https://cdntwrunning.biji.co/800_0df3437004d237708d63907b7fb5b4b9.jpg"
+   }
+  ],
+  "blogPosts": [
+   {
+    "title": "火炎山連走北鞍古道O型（健行筆記網友心得）",
+    "sourceName": "健行筆記",
+    "url": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+    "image": "https://cdntwrunning.biji.co/800_faae0705c7548fbfe69cffee534fa627.jpg"
+   },
+   {
+    "title": "三義木雕博物館、慈濟山茶園、火炎山北南稜縱走（健行筆記網友心得）",
+    "sourceName": "健行筆記",
+    "url": "https://hiking.biji.co/index.php?act=info&q=review&review_id=16290",
+    "image": "https://cdntwrunning.biji.co/800_5521f9f9f1e1a25d7b4d852920c31ba2.jpg"
+   }
+  ],
+  "youtube": [
+   {
+    "videoId": "TapbnjGIhPY",
+    "title": "〖苗栗三義〗現在去火炎山要小心了！林保署急設警示牌「年退縮2.6公尺」紅土惡地驚人現況！",
+    "channel": "亞洲旅遊台",
+    "lang": "zh",
+    "tier": "unverified-views",
+    "views": null,
+    "url": "https://www.youtube.com/watch?v=TapbnjGIhPY",
+    "checkedAt": "2026-12-18"
+   },
+   {
+    "videoId": "yILBFTMA3FU",
+    "title": "百大登山步道 火炎山部分崖壁每年退縮2.6公尺",
+    "channel": "TTV News 台視新聞",
+    "lang": "zh",
+    "tier": "unverified-views",
+    "views": null,
+    "url": "https://www.youtube.com/watch?v=yILBFTMA3FU",
+    "checkedAt": "2026-12-18"
+   },
+   {
+    "videoId": "YiNXpGiAQcc",
+    "title": "火炎山崖壁年退縮達2.6公尺 林保署監測地質、設警示牌｜20261206 公視午間新聞",
+    "channel": "公視新聞網",
+    "lang": "zh",
+    "tier": "below",
+    "views": 2282,
+    "url": "https://www.youtube.com/watch?v=YiNXpGiAQcc",
+    "checkedAt": "2026-12-18"
+   },
+   {
+    "videoId": "CHyc7nkrtvU",
+    "title": "Learn to Hike in Taiwan 1: Fire Mountain (火炎山)",
+    "channel": "The Map Room Explorers",
+    "lang": "en",
+    "tier": "unverified-views",
+    "views": null,
+    "url": "https://www.youtube.com/watch?v=CHyc7nkrtvU",
+    "checkedAt": "2026-12-18"
+   }
+  ],
+  "hikingbiji": {
+   "checkedAt": "2026-12-18",
+   "tasks": [],
+   "routeUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=387",
+   "gpxTitle": "火炎山、南鞍古道O走（APP路線頁查詢GPX）",
+   "gpxUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=387",
+   "gpxDownloads": null,
+   "gpxNote": "健行筆記公開頁未顯示各GPX下載次數，未查得、不推測；請於APP路線頁「查詢GPX」下載，免費需登入",
+   "reviewsNote": "火炎山查無健行筆記當期專屬任務（小百岳#035、2019百大必訪步道票選第一名為頭銜、非當期任務），改列網友心得2篇；心得點閱數公開頁未顯示，不推測。",
+   "reviewsUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=387",
+   "reviews": [
+    {
+     "title": "火炎山連走北鞍古道O型，苗栗虎頭山，通霄神社，通霄漁港，龍貓公車站，龍騰斷橋，四十二份坪步道，獅潭新店老街，觀魚步道，新鳳吊橋，神秘小徑，清安豆腐街，鷂婆山休閒步道",
+     "author": "broderick_hiking",
+     "views": null,
+     "url": "https://hiking.biji.co/index.php?act=info&q=review&review_id=21225",
+     "checkedAt": "2026-12-18",
+     "note": "健行筆記網友心得，839公車伯公坑下車、O型6.4-6.5K，點閱數未顯示"
+    },
+    {
+     "title": "三義木雕博物館、慈濟山茶園、火炎山北南稜縱走",
+     "author": "陳生",
+     "views": null,
+     "url": "https://hiking.biji.co/index.php?act=info&q=review&review_id=16290",
+     "checkedAt": "2026-12-18",
+     "note": "健行筆記網友心得，2021-01-29，點閱數未顯示"
+    }
+   ]
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-18",
+   "area": "三義市區、勝興車站周邊",
+   "embedQuery": "三義美食 苗栗縣三義鄉",
+   "places": [
+    {
+     "name": "三義鄉村小吃店",
+     "desc": "西湖村伯公坑155號近登山口，客家乾麵、牛肉麵配滷味小菜，下山最順路（評分沿用2026-12-16查證）。",
+     "rating": 4.1,
+     "reviews": 1966,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E7%BE%A9%E9%84%89%E6%9D%91%E5%B0%8F%E5%90%83%E5%BA%97%20%E4%B8%89%E7%BE%A9"
+    },
+    {
+     "name": "金榜麵館",
+     "desc": "中正路170-7號，客家粄條、豬頭肉麵，平價大碗，山友下山愛店。",
+     "rating": 4.0,
+     "reviews": 13967,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%A6%9C%E9%BA%B5%E9%A4%A8%20%E4%B8%89%E7%BE%A9"
+    },
+    {
+     "name": "叁代堂",
+     "desc": "水美街283-1號，傳承三代客家菜，招牌叁代湯、客家小封、白斬土雞。",
+     "rating": 4.4,
+     "reviews": 2692,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%81%E4%BB%A3%E5%A0%82%20%E4%B8%89%E7%BE%A9"
+    },
+    {
+     "name": "吉祥樓餐廳",
+     "desc": "木雕街一帶客家合菜老店，招牌白玉三寶、椒鹽豬腳。",
+     "rating": 4.4,
+     "reviews": 2529,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%90%89%E7%A5%A5%E6%A8%93%20%E4%B8%89%E7%BE%A9"
+    },
+    {
+     "name": "穎川美食館",
+     "desc": "廣盛村94號三合院老宅，招牌椒鹽豬腳先滷後炸、客家小炒。",
+     "rating": 4.3,
+     "reviews": 1428,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A9%8E%E5%B7%9D%E7%BE%8E%E9%A3%9F%E9%A4%A8%20%E4%B8%89%E7%BE%A9"
+    },
+    {
+     "name": "勝興客棧",
+     "desc": "勝興車站旁，客家小炒、薑絲大腸，下山順遊勝興老街。",
+     "rating": 4.2,
+     "reviews": 1148,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8B%9D%E8%88%88%E5%AE%A2%E6%A3%A7%20%E4%B8%89%E7%BE%A9"
+    }
+   ]
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/6MqqrqJnqB2h0lkj3NjSoO"
+ },
+ "ep13-2e1e5a72-2026-12-18": {
+  "number": 13,
+  "county": "臺北市",
+  "district": "內湖區",
+  "durationSeconds": 681,
+  "transcript": "~/workspace/goals/podcast/hidden_files/ep13-jinmianshan/script-transcript.txt",
+  "photos": [
+   {
+    "caption": "金面山林間木板與土石階梯（熱身段）",
+    "sourceName": "Taipei Tourism 金面山攻略",
+    "sourceUrl": "https://www.taipeitourism.org/jinmianshan-hike/",
+    "url": "https://www.taipeitourism.org/wp-content/uploads/2026/11/jinmianshan-trail-forest-steps.jpg"
+   },
+   {
+    "caption": "剪刀石山頂巨石區",
+    "sourceName": "Taipei Tourism 金面山攻略",
+    "sourceUrl": "https://www.taipeitourism.org/jinmianshan-hike/",
+    "url": "https://www.taipeitourism.org/wp-content/uploads/2026/11/jinmianshan-summit-boulders.jpg"
+   },
+   {
+    "caption": "剪刀石展望：松山機場跑道與台北101",
+    "sourceName": "Taipei Tourism 金面山攻略",
+    "sourceUrl": "https://www.taipeitourism.org/jinmianshan-hike/",
+    "url": "https://www.taipeitourism.org/wp-content/uploads/2026/09/jinmian-mountain-view-songshan-airport-taipei-101.jpg"
+   },
+   {
+    "caption": "金面山眺望內湖市區",
+    "sourceName": "Taipei Tourism 金面山攻略",
+    "sourceUrl": "https://www.taipeitourism.org/jinmianshan-hike/",
+    "url": "https://www.taipeitourism.org/wp-content/uploads/2026/09/neihu-view-from-jinmian-mountain.jpg"
+   }
+  ],
+  "blogPosts": [
+   {
+    "title": "Jinmianshan Hike Guide: Route, Scissors Rock & Xihu MRT",
+    "sourceName": "Taipei Tourism",
+    "url": "https://www.taipeitourism.org/jinmianshan-hike/",
+    "image": "https://www.taipeitourism.org/wp-content/uploads/2026/09/jinmian-mountain-view-songshan-airport-taipei-101.jpg"
+   },
+   {
+    "title": "Mount Jinmian Hiking Trail（金面山親山步道完整攻略，附GPX）",
+    "sourceName": "Taiwan Trails and Tales",
+    "url": "https://taiwantrailsandtales.com/2026/10/24/mount-jinmian-hiking-trail/",
+    "image": "https://www.taipeitourism.org/wp-content/uploads/2026/11/jinmianshan-summit-boulders.jpg"
+   },
+   {
+    "title": "金面山親山步道｜二上二下另類走法（2026-12-06）",
+    "sourceName": "方格子・羊駝旅遊中",
+    "url": "https://vocus.cc/article/6b1535e1fd89780001977a05",
+    "image": "https://www.taipeitourism.org/wp-content/uploads/2026/11/jinmianshan-trail-forest-steps.jpg"
+   }
+  ],
+  "youtube": [
+   {
+    "videoId": "FZJmbj0WV10",
+    "title": "202611-甫甫登山記 金面山步道-下次不來了...",
+    "channel": "甫甫登山記",
+    "lang": "zh",
+    "tier": "unverified-views",
+    "views": null,
+    "url": "https://www.youtube.com/watch?v=FZJmbj0WV10",
+    "checkedAt": "2026-12-19"
+   },
+   {
+    "videoId": "0hR7FT9DBKA",
+    "title": "爬金面山走錯路差點走進墓仔埔？！全員秘密任務大亂鬥",
+    "channel": "二二花",
+    "lang": "zh",
+    "tier": "unverified-views",
+    "views": null,
+    "url": "https://www.youtube.com/watch?v=0hR7FT9DBKA",
+    "checkedAt": "2026-12-19"
+   }
+  ],
+  "hikingbiji": {
+   "checkedAt": "2026-12-19",
+   "tasks": [],
+   "routeUrl": "https://taiwantrailsandtales.com/2026/10/24/mount-jinmian-hiking-trail/",
+   "gpxTitle": "Mount Jinmian Hiking Trail GPX（Taiwan Trails and Tales 攻略附檔）",
+   "gpxUrl": "https://taiwantrailsandtales.com/2026/10/24/mount-jinmian-hiking-trail/",
+   "gpxDownloads": null,
+   "gpxNote": "健行筆記金面山路線頁編號與各GPX下載次數公開資訊未查得，未查證、不推測；改列 Taiwan Trails and Tales 攻略之 GPX 替代",
+   "reviewsNote": "金面山查無健行筆記當期專屬任務，改列熱門部落格攻略3篇；點閱數未查得、不推測。",
+   "reviewsUrl": "https://www.taipeitourism.org/jinmianshan-hike/",
+   "reviews": []
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-19",
+   "area": "西湖站、內湖737巷、瑞光路內科周邊",
+   "embedQuery": "西湖站美食 臺北市內湖區",
+   "places": [
+    {
+     "name": "張家傳統肉羹",
+     "desc": "內湖路一段737巷64號，傳承三代魷魚嘴羹、肉羹與油飯，06:00–14:30、週日休息（TaiwanFoodie彙整Google數據）。",
+     "rating": 4.1,
+     "reviews": 1002,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%BC%B5%E5%AE%B6%E5%82%B3%E7%B5%B1%E8%82%89%E7%BE%B9%20%E5%85%A7%E6%B9%96"
+    },
+    {
+     "name": "豚勝日式豬排專賣（西湖63）",
+     "desc": "西湖市場2樓63攤位，里肌豬排外酥內嫩，出西湖站即達。",
+     "rating": 4.5,
+     "reviews": 283,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%B1%9A%E5%8B%9D%E6%97%A5%E5%BC%8F%E8%B1%AC%E6%8E%92%20%E8%A5%BF%E6%B9%96%E5%B8%82%E5%A0%B4"
+    },
+    {
+     "name": "好好食房 Soup Up（西湖店）",
+     "desc": "瑞光路583巷22號，不加味精養生雞湯與口水雞套餐。",
+     "rating": 4.0,
+     "reviews": 1141,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E5%A5%BD%E9%A3%9F%E6%88%BF%20Soup%20Up%20%E8%A5%BF%E6%B9%96%E5%BA%97"
+    },
+    {
+     "name": "瓦城泰國料理（西湖店）",
+     "desc": "內湖路一段246-1號，綠咖哩椰汁雞、金錢蝦餅，適合多人聚餐。",
+     "rating": 4.3,
+     "reviews": 922,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%93%A6%E5%9F%8E%E6%B3%B0%E5%9C%8B%E6%96%99%E7%90%86%20%E8%A5%BF%E6%B9%96%E5%BA%97"
+    },
+    {
+     "name": "LEAVES Cafe 午葉（內湖旗艦店）",
+     "desc": "瑞光路168號1樓，森林系早午餐、酪梨培根蛋奶麵，不限時有插座。",
+     "rating": 4.2,
+     "reviews": 706,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%88%E8%91%89%20%E5%85%A7%E6%B9%96%E6%97%97%E8%88%B0%E5%BA%97"
+    },
+    {
+     "name": "小學日燒肉丼食堂",
+     "desc": "內湖路一段411巷9弄28號，小學教室主題燒肉丼，平價免服務費。",
+     "rating": 4.2,
+     "reviews": 831,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%AD%B8%E6%97%A5%E7%87%92%E8%82%89%E4%B8%BC%E9%A3%9F%E5%A0%82%20%E5%85%A7%E6%B9%96"
+    }
+   ]
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/2AoE5SIFduk26dXrznwQV3",
+  "titleOverride": "台北內湖金面山：拉繩攀岩登剪刀石，360度展望台北盆地"
+ }
+}
