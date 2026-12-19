@@ -1978,5 +1978,136 @@
   },
   "spotifyUrl": "https://open.spotify.com/episode/2AoE5SIFduk26dXrznwQV3",
   "titleOverride": "台北內湖金面山：拉繩攀岩登剪刀石，360度展望台北盆地"
+ },
+ "ep14-fdc391fb-2026-12-19": {
+  "number": 14,
+  "county": "新北市",
+  "district": "新店區",
+  "durationSeconds": 716,
+  "transcript": "~/workspace/goals/podcast/hidden_files/ep14-hemeishan/script-transcript.txt",
+  "photos": [
+   {
+    "caption": "和美山眺望碧潭三橋：碧潭大橋、北二高碧潭大橋與碧潭吊橋",
+    "sourceName": "撰風旅行誌 和美山攻略",
+    "sourceUrl": "https://jfsblog.com/taiwan/new-taipei-city/xindian/hemei-trail",
+    "url": "https://img.jfsblog.com/2019/02/20220425043406_95.jpg"
+   },
+   {
+    "caption": "藍線親水步道雙心坪",
+    "sourceName": "撰風旅行誌 和美山攻略",
+    "sourceUrl": "https://jfsblog.com/taiwan/new-taipei-city/xindian/hemei-trail",
+    "url": "https://img.jfsblog.com/2019/02/20220425043353_33.jpg"
+   },
+   {
+    "caption": "和美山山頂",
+    "sourceName": "撰風旅行誌 和美山攻略",
+    "sourceUrl": "https://jfsblog.com/taiwan/new-taipei-city/xindian/hemei-trail",
+    "url": "https://img.jfsblog.com/2019/02/20220425043430_84.jpg"
+   },
+   {
+    "caption": "藍線親水步道水岸段",
+    "sourceName": "撰風旅行誌 和美山攻略",
+    "sourceUrl": "https://jfsblog.com/taiwan/new-taipei-city/xindian/hemei-trail",
+    "url": "https://img.jfsblog.com/2019/02/20220425043334_91.jpg"
+   }
+  ],
+  "blogPosts": [
+   {
+    "title": "新北新店「和美山登山步道」碧潭小赤壁親子步道，4月螢火蟲、5月賞桐花",
+    "sourceName": "撰風旅行誌",
+    "url": "https://jfsblog.com/taiwan/new-taipei-city/xindian/hemei-trail",
+    "image": "https://img.jfsblog.com/2019/02/20220425043406_95.jpg"
+   },
+   {
+    "title": "MOUNT HEMEI TRAIL (和美山步道)",
+    "sourceName": "Taiwan Trails and Tales",
+    "url": "https://taiwantrailsandtales.com/2019/09/28/mount-hemei-trail/",
+    "image": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2019/09/img_0735.jpg?fit=676%2C361&ssl=1"
+   },
+   {
+    "title": "和美山步道、渡船頭、新店碧潭 O遶",
+    "sourceName": "健行筆記網友心得",
+    "url": "https://hiking.biji.co/index.php?act=info&q=review&review_id=49706",
+    "image": "https://img.jfsblog.com/2019/02/20220425043353_33.jpg"
+   }
+  ],
+  "youtube": [
+   {
+    "videoId": "3ZZ1GN4pbBE",
+    "title": "捷運就到！新店和美山步道輕鬆走｜下山大啖4.7星在地老店「初鵝」",
+    "channel": "YouTube 創作者（頻道名未於搜尋結果查得）",
+    "lang": "zh",
+    "tier": "unverified-views",
+    "views": null,
+    "url": "https://www.youtube.com/watch?v=3ZZ1GN4pbBE",
+    "checkedAt": "2026-12-20"
+   },
+   {
+    "videoId": "SWceuJx2sXY",
+    "title": "半日微笑山線解鎖｜新店渡人力擺渡 × 銀河洞瀑布 × 貓空樟樹步道（含和美山段，Shorts）",
+    "channel": "YouTube 創作者（頻道名未於搜尋結果查得）",
+    "lang": "zh",
+    "tier": "unverified-views",
+    "views": null,
+    "url": "https://www.youtube.com/shorts/SWceuJx2sXY",
+    "checkedAt": "2026-12-20"
+   }
+  ],
+  "hikingbiji": {
+   "checkedAt": "2026-12-20",
+   "tasks": [],
+   "routeUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=49706",
+   "gpxTitle": "Mount Hemei Trail GPX（Taiwan Trails and Tales 攻略附檔，OutdoorActive）",
+   "gpxUrl": "https://taiwantrailsandtales.com/2019/09/28/mount-hemei-trail/",
+   "gpxDownloads": null,
+   "gpxNote": "健行筆記和美山各GPX下載次數公開資訊未查得，未查證、不推測；改列 Taiwan Trails and Tales 攻略之 GPX 替代",
+   "reviewsNote": "健行筆記查無和美山當期專屬任務，改列 2026-11-26 網友心得 O遶一篇（分段距離完整）；點閱數未查得、不推測。",
+   "reviewsUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=49706",
+   "reviews": []
+  },
+  "foodMap": {
+   "checkedAt": "2026-12-20",
+   "area": "碧潭、新店老街、光明街與北新路一帶",
+   "embedQuery": "碧潭美食 新北市新店區",
+   "places": [
+    {
+     "name": "初鵝",
+     "desc": "光明街126號，煙燻鵝肉去骨切盤、鵝油飯與鵝腸韭菜，尖峰要拿號碼牌、週四公休（評分彙整自 Google 數據）。",
+     "rating": 4.7,
+     "reviews": 320,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%88%9D%E9%B5%9D%20%E6%96%B0%E5%BA%97%E5%85%89%E6%98%8E%E8%A1%97"
+    },
+    {
+     "name": "一碗小羊肉",
+     "desc": "北宜路一段194之1號，清燉羊肉湯甘甜不燥、羊肉軟嫩無羶味，冬天暖身首選。",
+     "rating": 4.2,
+     "reviews": 1723,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E7%A2%97%E5%B0%8F%E7%BE%8A%E8%82%89%20%E5%8C%97%E5%AE%9C%E8%B7%AF"
+    },
+    {
+     "name": "碧潭橋頭鵝肉專賣店",
+     "desc": "北新路一段127號，米其林必比登推介，煙燻鵝肉與韭菜鵝血；僅平日11:00–15:00營業、週六日公休。",
+     "rating": 4.3,
+     "reviews": 359,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A2%A7%E6%BD%AD%E6%A9%8B%E9%A0%AD%E9%B5%9D%E8%82%89%E5%B0%88%E8%B3%A3%E5%BA%97"
+    },
+    {
+     "name": "薇甜 Livia's Kitchen",
+     "desc": "碧潭路25號，法式千層蛋糕招牌，另有輕食與咖啡，下山看碧潭整理照片剛好。",
+     "rating": 4.6,
+     "reviews": 229,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%96%87%E7%94%9C%20Livia%27s%20Kitchen%20%E7%A2%A7%E6%BD%AD"
+    },
+    {
+     "name": "水灣餐廳（碧潭店）",
+     "desc": "碧潭東岸商店街B09號，峇里島風水岸景觀餐廳，正對碧潭吊橋，適合多人聚餐（評分來源 TripAdvisor）。",
+     "rating": 4.1,
+     "reviews": 179,
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E7%81%A3%E9%A4%90%E5%BB%B3%20%E7%A2%A7%E6%BD%AD%E5%BA%97"
+    }
+   ]
+  },
+  "spotifyUrl": "",
+  "titleOverride": "新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾"
  }
 }
