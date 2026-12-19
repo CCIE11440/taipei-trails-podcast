@@ -427,7 +427,7 @@ document.querySelectorAll(".tab[data-filter]").forEach(function(b){b.onclick=fun
   document.querySelectorAll(".tab[data-filter]").forEach(function(x){x.classList.remove("active")});
   b.classList.add("active");filter=b.dataset.filter;apply();
 }});
-document.querySelectorAll(".ep-jump").forEach(function(sel){sel.onchange=function(){if(this.value){var t=document.getElementById(this.value);if(t){t.scrollIntoView({behavior:"smooth"});}}};});
+document.querySelectorAll(".ep-jump").forEach(function(sel){sel.onchange=function(){if(this.value){if(this.value.indexOf(".html")>-1){location.href=this.value;}else{var t=document.getElementById(this.value);if(t){t.scrollIntoView({behavior:"smooth"});}}}};});
 document.getElementById("search").oninput=function(){q=this.value.trim().replace(/臺/g,"台");apply();};
 document.querySelectorAll(".index a").forEach(function(a){a.onclick=function(){
   var id=a.getAttribute("href").slice(1),card=document.getElementById(id);
