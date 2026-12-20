@@ -162,12 +162,12 @@ document.querySelectorAll(".lang-toggle .tab").forEach(function(b){b.onclick=fun
   document.getElementById("en-section").hidden=!en;
   document.documentElement.lang=en?"en":"zh-Hant-TW";
   var logo=document.getElementById("hero-logo-img");
-  logo.src=en?"cover-en.png":"cover.png";
+  logo.src=en?"cover-en-v4.png":"cover.png";
   logo.alt=en?"Taiwan Trails with Papa C logo":"跟著C爸走步道 logo";
   document.getElementById("hero-title").textContent=en?"Taiwan Trails with Papa C":"跟著C爸走步道";
   document.getElementById("hero-subtitle").textContent=en?"A new episode every morning at 6:30 · Hosted by Papa C × Sunny":"每天早上 6:30 一集 · 主持 C爸 × 小晴";
   document.title=en?"Taiwan Trails with Papa C":"跟著C爸走步道 官網";
-  document.getElementById("favicon").href=en?"cover-en.png":"cover.png";
+  document.getElementById("favicon").href=en?"cover-en-v4.png":"cover.png";
   document.getElementById("footer-zh").hidden=en;
   document.getElementById("footer-en").hidden=!en;
   // Spotify 隨語言切換：中文版連中文 show、英文版連英文 show（所有節目頁連結同步）
