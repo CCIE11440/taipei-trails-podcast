@@ -4,6 +4,180 @@
   "spotify": "https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh",
   "episodes": [
     {
+      "number": 15,
+      "slug": "ep15-265a5ad6-2026-12-20",
+      "title": "[EP15] 基隆仁愛紅淡山：台鐵三坑站直達的小百岳，雨後階梯濕滑先顧安全",
+      "description": "",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": 765,
+      "durationLabel": "12 分 45 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep15.mp3",
+      "county": "基隆市",
+      "district": "仁愛區",
+      "photos": [
+        {
+          "caption": "紅淡山步道林蔭階梯",
+          "sourceName": "Taiwan Trails and Tales 紅淡山攻略",
+          "sourceUrl": "https://taiwantrailsandtales.com/2025/06/07/mount-hongdan/",
+          "url": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2024/01/img_7221.jpg?resize=676%2C507&ssl=1"
+        },
+        {
+          "caption": "扶輪塔（觀景台）螺旋階梯與基隆展望",
+          "sourceName": "Taiwan Trails and Tales 紅淡山攻略",
+          "sourceUrl": "https://taiwantrailsandtales.com/2025/06/07/mount-hongdan/",
+          "url": "https://i.imgur.com/w8TlULP.jpg"
+        },
+        {
+          "caption": "紅淡山山頂三角點與展望",
+          "sourceName": "Taiwan Trails and Tales 紅淡山攻略",
+          "sourceUrl": "https://taiwantrailsandtales.com/2025/06/07/mount-hongdan/",
+          "url": "https://i.imgur.com/GdUoo2j.jpg"
+        },
+        {
+          "caption": "從紅淡山眺望基隆市區與基隆港",
+          "sourceName": "Taiwan Trails and Tales 紅淡山攻略",
+          "sourceUrl": "https://taiwantrailsandtales.com/2025/06/07/mount-hongdan/",
+          "url": "https://i.imgur.com/bWoMxBX.jpg"
+        },
+        {
+          "caption": "紅淡山步道沿途展望台看基隆港",
+          "sourceName": "Taiwan Trails and Tales 紅淡山攻略",
+          "sourceUrl": "https://taiwantrailsandtales.com/2025/06/07/mount-hongdan/",
+          "url": "https://i.imgur.com/kgDS3og.jpg"
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "MOUNT HONGDAN (紅淡山)",
+          "sourceName": "Taiwan Trails and Tales",
+          "url": "https://taiwantrailsandtales.com/2025/06/07/mount-hongdan/",
+          "image": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2024/01/img_7221.jpg?resize=676%2C507&ssl=1"
+        },
+        {
+          "title": "Hiking Hongdanshan | 紅淡山 | Taiwan's Top Small Mountain Hikes",
+          "sourceName": "Taiwan Outdoors",
+          "url": "https://taiwanoutdoors.com/hiking/small-mountains/hongdanshan/",
+          "image": "https://i.imgur.com/GdUoo2j.jpg"
+        }
+      ],
+      "spotifyUrl": "",
+      "youtube": [
+        {
+          "videoId": "Xrw3Q0S3cT0",
+          "title": "火車慢旅 基隆 紅淡山 ep273『從八堵車站出發!縱走紅淡山步道到三坑車站,有奇特的佛光洞,360度展望的扶輪塔,眺望101及基隆嶼,廟口夜市吃美食,海洋廣場欣賞大郵輪』",
+          "channel": "CHIEN YU 我在路上",
+          "publishedAt": "約1年前（2026-12-20查證）",
+          "views": 14401,
+          "lang": "zh",
+          "tier": "strict",
+          "url": "https://www.youtube.com/watch?v=Xrw3Q0S3cT0",
+          "checkedAt": "2026-12-20"
+        },
+        {
+          "videoId": "ZzgJKxaITkE",
+          "title": "基隆簡單的小百岳紅淡山輕鬆攻頂，擁有360度絕佳景觀的扶輪塔視野盡收眼底還可以遠眺台北101",
+          "channel": "Aiky一點GO瘋旅行",
+          "publishedAt": "約3年前（2026-12-20查證）",
+          "views": 103479,
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=ZzgJKxaITkE",
+          "checkedAt": "2026-12-20"
+        },
+        {
+          "videoId": "mAln5WuM818",
+          "title": "基隆紅淡山⛰️ 基隆人後花園有多美？扶輪塔360度景觀，三角點看五基！寶明寺A3路線！小百岳No.7",
+          "channel": "Summer's Way",
+          "publishedAt": "約3年前（2026-12-20查證）",
+          "views": 11047,
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://www.youtube.com/watch?v=mAln5WuM818",
+          "checkedAt": "2026-12-20"
+        },
+        {
+          "videoId": "zkKCjOVOH04",
+          "title": "Mt. Hongdang, Keelung Suehiro Inari Shrine, Guanyin Stone Buddha, Qing and French War Remains",
+          "channel": "Tony Huang",
+          "publishedAt": "約3年前（2026-12-20查證）",
+          "views": 79582,
+          "lang": "en",
+          "tier": "en1000",
+          "url": "https://www.youtube.com/watch?v=zkKCjOVOH04",
+          "checkedAt": "2026-12-20"
+        }
+      ],
+      "hikingbiji": {
+        "checkedAt": "2026-12-20",
+        "tasks": [
+          {
+            "name": "小百岳集起來（紅淡山＝小百岳#007）",
+            "note": "紅淡山列小百岳編號007，出發前於健行筆記App下載離線任務，山頂附近可抓數位寶石（Taiwan Trails and Tales 實走記錄）；任務期限與獎勵以App當下顯示為準",
+            "url": "https://hiking.biji.co/"
+          }
+        ],
+        "routeUrl": "https://taiwantrailsandtales.com/2025/06/07/mount-hongdan/",
+        "gpxTitle": "Mount Hongdan GPX（Taiwan Trails and Tales 攻略附檔，OutdoorActive）",
+        "gpxUrl": "https://taiwantrailsandtales.com/2025/06/07/mount-hongdan/",
+        "gpxDownloads": null,
+        "gpxNote": "GPX下載次數公開頁面未查得，未查證、不推測；改列 Taiwan Trails and Tales 攻略之 GPX 替代",
+        "reviewsNote": "健行筆記紅淡山心得與路線頁編號本次未查得可直達連結，改列 Taiwan Trails and Tales 與 Taiwan Outdoors 完整攻略；不硬湊心得篇數",
+        "reviewsUrl": "https://taiwantrailsandtales.com/2025/06/07/mount-hongdan/",
+        "reviews": []
+      },
+      "foodMap": {
+        "checkedAt": "2026-12-20",
+        "area": "基隆廟口夜市（仁三路、愛四路）",
+        "embedQuery": "基隆廟口夜市美食",
+        "places": [
+          {
+            "name": "天一香肉羹順",
+            "desc": "仁三路31號攤，百年老店，膠質滷肉飯與肉羹湯、滷鴨蛋油豆腐（評分彙整自 Google 數據 via Wanderlog）。",
+            "rating": 4.3,
+            "reviews": 2833,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=天一香肉羹順 基隆廟口"
+          },
+          {
+            "name": "全家福元宵",
+            "desc": "愛四路52號前，60年手工搖製芝麻元宵，酒釀／桂花釀；16:00後營業、週一休息。",
+            "rating": 4.5,
+            "reviews": 1300,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=全家福元宵 基隆"
+          },
+          {
+            "name": "吳記螃蟹羹油飯",
+            "desc": "仁三路5號攤，1993年創立，蟹肉出餐前才入羹、配油飯，營業至00:30。",
+            "rating": 3.5,
+            "reviews": 1487,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=吳記螃蟹羹 基隆廟口"
+          },
+          {
+            "name": "王記天婦羅",
+            "desc": "仁三路16號攤，75年老店，現捏現炸魚漿天婦羅配甜辣醬與小黃瓜，11:00–20:50。",
+            "rating": 3.5,
+            "reviews": 743,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=王記天婦羅 基隆廟口"
+          },
+          {
+            "name": "沈家泡泡冰",
+            "desc": "仁三路37號攤，現場攪打泡泡冰，花生花豆招牌。",
+            "rating": 3.5,
+            "reviews": 200,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=沈家泡泡冰 基隆廟口"
+          }
+        ]
+      },
+      "trailMap": {
+        "title": "紅淡山路線圖（Taiwan Trails and Tales 攻略路線圖）",
+        "imageUrl": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2024/01/mount-hongdan.jpg?fit=676%2C390&ssl=1",
+        "downloadUrl": "https://taiwantrailsandtales.com/2025/06/07/mount-hongdan/",
+        "sourceName": "Taiwan Trails and Tales 紅淡山攻略",
+        "sourceUrl": "https://taiwantrailsandtales.com/2025/06/07/mount-hongdan/",
+        "checkedAt": "2026-12-20",
+        "note": "查無官方高解析導覽圖下載檔（2026-12-20查證，缺口如實註明）；本圖為攻略路線圖縮圖展示，完整路線請搭配離線地圖與攻略 GPX。"
+      }
+    },
+    {
       "number": 14,
       "slug": "ep14-fdc391fb-2026-12-19",
       "title": "[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾",
