@@ -26,6 +26,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>[EP16] 台北內湖鯉魚山＋圓覺寺步道：捷運可達的內湖雙步道連走</title>
+      <description>跟著C爸走步道第十六集：台北內湖鯉魚山與圓覺寺步道環狀連走，大湖公園站出發、大溝溪、圓覺瀑布、五百多級石階與小人國泥塑。笑聲由 ElevenLabs 生成 / Laughter generated with ElevenLabs</description>
+      <pubDate>Mon, 21 Dec 2026 21:06:55 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep16.mp3" length="10419812" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-cb046e13-54a5-454d-a6bd-e5dd3ecf6935</guid>
+      <itunes:duration>00:10:50</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>[EP15] 基隆仁愛紅淡山：台鐵三坑站直達的小百岳，雨後階梯濕滑先顧安全</title>
       <description></description>
       <pubDate>Sun, 20 Dec 2026 21:03:21 +0000</pubDate>
@@ -36,12 +46,12 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾</title>
+      <title>[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，綠線往返賞碧潭</title>
       <description></description>
       <pubDate>Sat, 19 Dec 2026 22:06:24 +0000</pubDate>
-      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep14.mp3" length="9898339" type="audio/mpeg"/>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep14-v2.mp3" length="12481459" type="audio/mpeg"/>
       <guid isPermaLink="false">ep-fe1ba614-f86d-4c6b-9932-fc39fedba683</guid>
-      <itunes:duration>00:11:56</itunes:duration>
+      <itunes:duration>00:13:00</itunes:duration>
       <itunes:episode>14</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>

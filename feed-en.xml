@@ -26,6 +26,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>[EP16] Liyu Mountain and Yuanjue Temple Trails, Neihu, Taipei: A Two-Trail Loop Right by the MRT</title>
+      <description>Papa C and Sunny loop Liyu Mountain (223 m) and Yuanjue Temple trails in Neihu, Taipei: MRT Dahu Park Station Exit 1, Dagou Creek flood-control park, Yuanjue Waterfall, 500+ stone steps to Yuanjue Temple, and the miniature clay landmark world built by Mr Liu over 15 years. Four food stops near Dahu Park and Bishanyan with ratings checked 2026-12-21, a creek-safety tip and an Osprey brand chat. Safety: no closure notice found on 2026-12-21; Dagou Creek is a flood detention space — stay out of the creek after heavy rain, and re-check official notices before going. Note: this episode uses the original TTS audio without added laughter mixing. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!</description>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0800</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep16-en.mp3" length="11353700" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-en-16</guid>
+      <itunes:duration>00:11:48</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>[EP15] Hongdan Mountain, Ren'ai, Keelung: A Xiao Bai Yue Right Above Sankeng Station — Mind the Slippery Steps After Rain</title>
       <description>Papa C and Sunny climb Mount Hongdan (208 m, Xiao Bai Yue No. 007, Triangulation Point No. 1024) above Keelung: three trailheads (Baoming Temple and Nantian Temple, minutes from TRA Sankeng Station; Liu Mingchuan Road beside Mingchuan Junior High School, buses 201/202 from Keelung Station), Foguang Cave temple, Baoming Temple (est. 1933), the Rotary Tower, the Five Bases view (Keelung City, Port, River, Mount Keelung and Keelung Islet), the Sino-French War Bamboo Fort site and the white Inari foxes Mixi and Mijia. Five Miaokou Night Market food stops with ratings checked 2026-12-20, an offline maps and GPX tip, and a Gregory brand chat. Safety: heavy rain on 2026-12-20 left the concrete steps slippery — grippy shoes, handrails, warm layer and rain gear; no closure notice found at recording time, re-check official notices before going. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!</description>
       <pubDate>Mon, 21 Dec 2026 06:30:00 +0800</pubDate>
@@ -36,12 +46,12 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>[EP14] Hemei Mountain, Xindian: Little Red Cliff over Bitan and the Last Hand-Pulled Ferry</title>
-      <description>Papa C and Sunny hike Hemei Mountain in Xindian, New Taipei: a two-line trail network (green mountain line and blue waterside line, 3.2-4.8 km) from the trailhead beside Bitan Suspension Bridge, five to ten minutes from MRT Xindian Station (G01, Green Line, EasyCard, Google Maps keyword Hemei Mountain Trailhead), up to the 153 m summit and Triangulation Point No. 1005, the Little Red Cliff above Bitan, the remains of Happiness Bitan Paradise amusement park, and a finish on the Xindian Ferry, Taiwan's last hand-pulled ferry (since 1881, NT$30 cash, 06:00-19:00). Five post-hike restaurants around Bitan and Xindian Old Street with ratings checked 2026-12-20, a rain-gear and waterproof-packing tip, and a LOWA brand chat. No closure notice found on 2026-12-20; wet steps and boardwalks are slippery, so reschedule in heavy rain. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!</description>
+      <title>[EP14] Hemei Mountain, Xindian: Cross Bitan Suspension Bridge to the Little Red Cliff, Green Line Round Trip</title>
+      <description>Papa C and Sunny hike Hemei Mountain in Xindian, New Taipei: a two-line trail network (green mountain line and blue waterside line, 3.2-4.8 km) from the trailhead beside Bitan Suspension Bridge, five to ten minutes from MRT Xindian Station (G01, Green Line, EasyCard, Google Maps keyword Hemei Mountain Trailhead), up to the 153 m summit and Triangulation Point No. 1005, the Little Red Cliff above Bitan, the remains of Happiness Bitan Paradise amusement park, and the story of the Xindian Ferry, Taiwan's last hand-pulled ferry (since 1881, still running, NT$30 cash, 06:00-19:00; its pier is reached by road on the Wantan side). Five post-hike restaurants around Bitan and Xindian Old Street with ratings checked 2026-12-20, a rain-gear and waterproof-packing tip, and a LOWA brand chat. Safety update (2026-12-20): the blue line section from the Welcome Platform to Poetry Plaza is closed (New Taipei City Tourism Department closure list; boardwalk damage announced 2025-07-18, no reopening date), so the recommended route is the green line to the summit and back the same way. Wet steps and boardwalks are slippery, so reschedule in heavy rain. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!</description>
       <pubDate>Sun, 20 Dec 2026 06:30:00 +0800</pubDate>
-      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep14-en.mp3" length="10704859" type="audio/mpeg"/>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep14-en-v2.mp3" length="13438003" type="audio/mpeg"/>
       <guid isPermaLink="false">ep-en-14</guid>
-      <itunes:duration>00:12:44</itunes:duration>
+      <itunes:duration>00:14:00</itunes:duration>
       <itunes:episode>14</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>

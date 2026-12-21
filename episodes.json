@@ -4,6 +4,140 @@
   "spotify": "https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh",
   "episodes": [
     {
+      "number": 16,
+      "slug": "episode-22feba75-2026-12-21",
+      "title": "[EP16] 台北內湖鯉魚山＋圓覺寺步道：捷運可達的內湖雙步道連走",
+      "description": "跟著C爸走步道第十六集：台北內湖鯉魚山與圓覺寺步道環狀連走，大湖公園站出發、大溝溪、圓覺瀑布、五百多級石階與小人國泥塑。笑聲由 ElevenLabs 生成 / Laughter generated with ElevenLabs",
+      "publishedAt": "2026-12-22",
+      "durationSeconds": 650,
+      "durationLabel": "10 分 50 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep16.mp3",
+      "county": "台北市",
+      "district": "內湖區",
+      "photos": [
+        {
+          "caption": "大溝溪生態治水園區入口階梯",
+          "sourceName": "Taiwan Trails and Tales 鯉魚山攻略",
+          "sourceUrl": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
+          "url": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2019/04/img_4529.jpg?w=676&ssl=1"
+        },
+        {
+          "caption": "圓覺瀑布旁有頂木橋與溪畔步道",
+          "sourceName": "Taiwan Trails and Tales 鯉魚山攻略",
+          "sourceUrl": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
+          "url": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2019/04/img_4532.jpg?w=676&ssl=1"
+        },
+        {
+          "caption": "鯉魚山步道旁小人國泥塑作品",
+          "sourceName": "Taiwan Trails and Tales 鯉魚山攻略",
+          "sourceUrl": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
+          "url": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2019/10/img_1216.jpg?fit=676%2C506&ssl=1"
+        },
+        {
+          "caption": "鯉魚山步道林蔭石階",
+          "sourceName": "Taiwan Trails and Tales 鯉魚山攻略",
+          "sourceUrl": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
+          "url": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2019/12/img_5661.jpg?w=676&ssl=1"
+        },
+        {
+          "caption": "圓覺瀑布周邊林蔭步道",
+          "sourceName": "Taiwan Trails and Tales 鯉魚山攻略",
+          "sourceUrl": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
+          "url": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2019/10/img_1219-1.jpg?fit=676%2C474&ssl=1"
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "CARP HILL (鯉魚山)",
+          "sourceName": "Taiwan Trails and Tales",
+          "url": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
+          "image": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2019/04/img_4529.jpg?w=676&ssl=1"
+        },
+        {
+          "title": "山野中的小人國歷險～台北鯉魚山親山步道",
+          "sourceName": "kidsplay 親子就醬玩",
+          "url": "https://www.kidsplay.com.tw/tour/8641",
+          "image": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2019/04/img_4532.jpg?w=676&ssl=1"
+        },
+        {
+          "title": "A Waterfall, Birdsong and Mountain Greenery – Yuanjue Temple and Liyushan Trails Loop",
+          "sourceName": "Taipei Travel (Taipei Quarterly)",
+          "url": "https://www.travel.taipei/en/pictorial/article/18244",
+          "image": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2019/12/img_5661.jpg?w=676&ssl=1"
+        }
+      ],
+      "spotifyUrl": "",
+      "youtube": [
+        {
+          "videoId": "aWNjSkelbmY",
+          "title": "#內湖 鯉魚山輕健行－碧山巖、白石湖吊橋",
+          "channel": "inforc7167",
+          "publishedAt": "2026-12-22查證",
+          "views": null,
+          "lang": "zh",
+          "tier": "relaxed",
+          "url": "https://youtu.be/aWNjSkelbmY",
+          "checkedAt": "2026-12-22"
+        }
+      ],
+      "hikingbiji": {
+        "checkedAt": "2026-12-21",
+        "tasks": [],
+        "routeUrl": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
+        "gpxTitle": "Carp Hill GPX（Taiwan Trails and Tales 攻略附檔，OutdoorActive）",
+        "gpxUrl": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
+        "gpxDownloads": null,
+        "gpxNote": "健行筆記鯉魚山路線 id=6、圓覺寺 id=436；兩頁 GPX 入口與頁面資訊矛盾、未驗證，不推測下載次數；改列 Taiwan Trails and Tales 攻略之 GPX 替代",
+        "reviewsNote": "未查得專屬任務、不硬湊；路線頁與離線地圖請進健行筆記 App 再確認",
+        "reviewsUrl": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
+        "reviews": []
+      },
+      "foodMap": {
+        "checkedAt": "2026-12-21",
+        "area": "大湖公園站與碧山巖周邊",
+        "embedQuery": "大湖公園站 美食 內湖",
+        "places": [
+          {
+            "name": "樂湖",
+            "desc": "大湖山莊街221號1樓，大溝溪親水公園旁，週一至五11:00-19:00、週六日到20:30，建議先訂位。",
+            "rating": 4.6,
+            "reviews": 599,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=樂湖 大湖山莊街"
+          },
+          {
+            "name": "品味湯包",
+            "desc": "成功路四段345號，靠大湖公園站，每天11:00-14:00、17:00-21:00。",
+            "rating": 4.8,
+            "reviews": 367,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=品味湯包 成功路四段"
+          },
+          {
+            "name": "大湖麵館",
+            "desc": "大湖山莊街219巷5號，只收現金，週三至日營業，週一二休息（12/22週二勿撲空）。",
+            "rating": 4.4,
+            "reviews": 680,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=大湖麵館 大湖山莊街"
+          },
+          {
+            "name": "碧山巖藝文休閒中心",
+            "desc": "碧山路24號，碧山巖旁，每天10:00-17:00。",
+            "rating": 4.5,
+            "reviews": 153,
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=碧山巖藝文休閒中心"
+          }
+        ]
+      },
+      "trailMap": {
+        "title": "鯉魚山路線圖（Taiwan Trails and Tales 攻略路線圖）",
+        "imageUrl": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2019/10/screen-shot-2019-10-05-at-12.35.00-pm.png?fit=676%2C384&ssl=1",
+        "downloadUrl": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
+        "sourceName": "Taiwan Trails and Tales 鯉魚山攻略",
+        "sourceUrl": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
+        "checkedAt": "2026-12-22",
+        "note": "查無官方高解析導覽圖下載檔（2026-12-22查證，缺口如實註明）；本圖為攻略路線圖縮圖展示，完整路線請搭配離線地圖與攻略 GPX。"
+      }
+    },
+    {
       "number": 15,
       "slug": "ep15-265a5ad6-2026-12-20",
       "title": "[EP15] 基隆仁愛紅淡山：台鐵三坑站直達的小百岳，雨後階梯濕滑先顧安全",
@@ -180,12 +314,12 @@
     {
       "number": 14,
       "slug": "ep14-fdc391fb-2026-12-19",
-      "title": "[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾",
+      "title": "[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，綠線往返賞碧潭",
       "description": "",
       "publishedAt": "2026-12-20",
-      "durationSeconds": 716,
-      "durationLabel": "11 分 56 秒",
-      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep14.mp3",
+      "durationSeconds": 780,
+      "durationLabel": "13 分 00 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep14-v2.mp3",
       "county": "新北市",
       "district": "新店區",
       "photos": [
@@ -265,7 +399,7 @@
         "gpxUrl": "https://taiwantrailsandtales.com/2019/09/28/mount-hemei-trail/",
         "gpxDownloads": null,
         "gpxNote": "健行筆記和美山各GPX下載次數公開資訊未查得，未查證、不推測；改列 Taiwan Trails and Tales 攻略之 GPX 替代",
-        "reviewsNote": "健行筆記查無和美山當期專屬任務，改列 2026-11-26 網友心得 O遶一篇（分段距離完整）；點閱數未查得、不推測。",
+        "reviewsNote": "健行筆記查無和美山當期專屬任務，改列 2026-11-26 網友心得 O遶一篇（分段距離完整）；點閱數未查得、不推測。2026-12-20 更正：文中藍線段（迎賓平台至詩歌廣場）目前封閉，實際出發請改走綠線登頂、原路往返。",
         "reviewsUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=49706",
         "reviews": []
       },
