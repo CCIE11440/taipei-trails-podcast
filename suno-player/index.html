@@ -191,21 +191,36 @@ $("loopBtn").onclick=()=>{loopMode=loopMode==="off"?"all":loopMode==="all"?"one"
 $("shuffleBtn").onclick=()=>{shuffle=!shuffle;$("shuffleBtn").className="ctl"+(shuffle?" on":"");msg(shuffle?"隨機播放開":"隨機播放關",true)};
 $("restoreBtn").onclick=()=>{let added=0;ALBUM.forEach(t=>{if(!tracks.some(x=>x.id===t.id)){tracks.push(JSON.parse(JSON.stringify(t)));added++}});save();render();msg(added?"已還原 "+added+" 首":"專輯曲目已在清單中",true)};
 
+const PROXIES=[
+  u=>"https://corsproxy.link/?url="+encodeURIComponent(u),
+  u=>"https://corsproxy.site/?url="+encodeURIComponent(u),
+  u=>"https://api.allorigins.win/raw?url="+encodeURIComponent(u),
+  u=>"https://api.allorigins.win/get?url="+encodeURIComponent(u)
+];
+async function proxyFetchText(url,validate){
+  for(const p of PROXIES){
+    const pu=p(url);
+    try{
+      const r=await fetch(pu);if(!r.ok)continue;
+      let txt=await r.text();
+      if(pu.includes("allorigins.win/get")){try{txt=JSON.parse(txt).contents||""}catch(e){continue}}
+      if(txt&&(!validate||validate(txt)))return txt;
+    }catch(e){}
+  }
+  throw new Error("proxy");
+}
 async function apiJson(path){
   const url="https://studio-api-prod.suno.com/"+path;
   try{const r=await fetch(url);if(r.ok)return await r.json()}catch(e){}
-  const r=await fetch("https://api.allorigins.win/get?url="+encodeURIComponent(url));
-  if(!r.ok)throw new Error("proxy");
-  const d=await r.json();return JSON.parse(d.contents);
+  const txt=await proxyFetchText(url,t=>{try{JSON.parse(t);return true}catch(e){return false}});
+  return JSON.parse(txt);
 }
 function clipToTrack(c){return{id:c.id,title:c.title||"未命名",artist:"@"+(c.handle||c.display_name||"suno"),dur:(c.metadata&&c.metadata.duration)||240,cover:c.image_url||c.image_large_url||"",audio:(c.media_urls&&c.media_urls[0]&&c.media_urls[0].url)||undefined}}
 async function resolveShare(url){
-  for(const u of["https://api.allorigins.win/get?url="+encodeURIComponent(url),"https://api.allorigins.win/raw?url="+encodeURIComponent(url)]){
-    try{const r=await fetch(u);if(!r.ok)continue;const txt=await r.text();
-      const m=txt.match(/(song|album|hook)\/([0-9a-f]{8}-[0-9a-f-]{27,})/i)||txt.match(/@([A-Za-z0-9_.-]+)/);
-      if(m)return m[0].startsWith("@")?"https://suno.com/"+m[0]:"https://suno.com/"+m[1]+"/"+m[2];
-    }catch(e){}
-  }
+  const find=txt=>txt.match(/(song|album|hook)\/([0-9a-f]{8}-[0-9a-f-]{27,})/i)||txt.match(/@([A-Za-z0-9_.-]+)/);
+  const txt=await proxyFetchText(url,t=>!!find(t)).catch(()=>{throw new Error("share")});
+  const m=find(txt);
+  if(m)return m[0].startsWith("@")?"https://suno.com/"+m[0]:"https://suno.com/"+m[1]+"/"+m[2];
   throw new Error("share");
 }
 async function addLink(raw){
