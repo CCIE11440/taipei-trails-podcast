@@ -135,7 +135,13 @@
         "sourceUrl": "https://taipeigrandtrail.gov.taipei/News_Content.aspx?n=C94E32183886B2B7&sms=0D4775CC3E9CCAF5&s=742601CDAA5541C3",
         "checkedAt": "2026-12-22",
         "note": "官方路線圖（1300×798）：本集後半的圓覺寺步道、圓覺瀑布、大溝溪治水園區與大湖公園站都在圖上；鯉魚山步道段不在大縱走第四段範圍內、圖上未標，鯉魚山段請搭配離線地圖與 GPX。先前暫用的旅人誌路線圖（C爸評不夠精緻）已撤下，僅在官方圖真的找不到時才作備援。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "北捷",
+          "station": "大湖公園站"
+        }
+      ]
     },
     {
       "number": 15,
@@ -309,7 +315,13 @@
         "sourceUrl": "https://taiwantrailsandtales.com/2025/06/07/mount-hongdan/",
         "checkedAt": "2026-12-20",
         "note": "查無官方高解析導覽圖下載檔（2026-12-20查證，缺口如實註明）；本圖為攻略路線圖縮圖展示，完整路線請搭配離線地圖與攻略 GPX。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "台鐵",
+          "station": "三坑站"
+        }
+      ]
     },
     {
       "number": 14,
@@ -453,7 +465,13 @@
         "sourceUrl": "https://jfsblog.com/taiwan/new-taipei-city/xindian/hemei-trail",
         "checkedAt": "2026-12-20",
         "note": "查無官方高解析導覽圖下載檔（2026-12-20查證，缺口如實註明）；本圖為步道口現場解說牌照片縮圖展示，版權屬原單位。完整路線請搭配離線地圖與 Taiwan Trails and Tales 攻略 GPX。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "北捷",
+          "station": "新店站"
+        }
+      ]
     },
     {
       "number": 13,
@@ -604,7 +622,13 @@
         "sourceUrl": "https://www.taipeitourism.org/jinmianshan-hike/",
         "checkedAt": "2026-12-19",
         "note": "查無官方高解析導覽圖下載檔（2026-12-19查證，缺口如實註明）；本圖為步道現場大地工程處環狀線路導覽圖告示牌照片（2014年製圖）縮圖展示，版權屬原單位。完整路線請搭配離線地圖與 Taiwan Trails and Tales 攻略 GPX。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "北捷",
+          "station": "西湖站"
+        }
+      ]
     },
     {
       "number": 12,
@@ -792,7 +816,13 @@
         "sourceUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=387",
         "checkedAt": "2026-12-18",
         "note": "查無林保署／苗栗縣政府／三義鄉公所官方高解析導覽圖下載檔（2026-12-18查證，缺口如實註明）；本圖為健行筆記路線圖（600px）縮圖展示，版權屬健行筆記。現場登山口設有官方環狀線路導覽圖，出發前請搭配健行筆記APP離線地圖。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "台鐵",
+          "station": "三義站"
+        }
+      ]
     },
     {
       "number": 11,
@@ -951,7 +981,13 @@
         "sourceUrl": "https://newtaipei.travel/zh-tw/news/detail/1480",
         "checkedAt": "2026-12-17",
         "note": "孝子山全線官方高解析導覽圖未公開線上版（缺口如實註明）；本圖為新北市政府官方改道標示圖，顯示觀音巖步道、封閉路段、平溪老街與平溪車站位置，版權屬新北市政府。完整三峰路線請搭配 Hikingbook GPX 攻略。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "台鐵",
+          "station": "瑞芳站"
+        }
+      ]
     },
     {
       "number": 10,
@@ -1108,7 +1144,8 @@
         "sourceUrl": "https://www.thegreatroots.com/dinosaur2/",
         "checkedAt": "2026-12-15",
         "note": "官方2026年新版高畫質導覽圖；版權屬大板根森林溫泉酒店。"
-      }
+      },
+      "transitTags": []
     },
     {
       "number": 9,
@@ -1275,7 +1312,13 @@
         "sourceUrl": "https://www.chih-nan-temple.org/?act=menuinfo&ml_id=20221018027",
         "checkedAt": "2026-12-15",
         "note": "官方全覽導覽圖，千階步道在左側；版權屬來源。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "北捷",
+          "station": "動物園站"
+        }
+      ]
     },
     {
       "number": 8,
@@ -1435,7 +1478,13 @@
         "sourceUrl": "https://recreation.forest.gov.tw/Trail/RT?tr_id=009",
         "checkedAt": "2026-12-15",
         "note": "官方等高線路線圖含里程與海拔剖面；版權屬來源。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "台鐵",
+          "station": "礁溪站"
+        }
+      ]
     },
     {
       "number": 7,
@@ -1613,7 +1662,13 @@
         "sourceUrl": "https://hiking.biji.co/index.php?q=trail&act=detail&id=49",
         "checkedAt": "2026-12-15",
         "note": "使用者指定改用此圖；版權屬健行筆記／原來源。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "北捷",
+          "station": "景美站"
+        }
+      ]
     },
     {
       "number": 6,
@@ -1807,7 +1862,8 @@
         "sourceUrl": "https://www.travelerluxe.com/article/desc/230008994",
         "checkedAt": "2026-12-15",
         "note": "使用者指定改用此圖；版權屬 TRAVELER Luxe 旅人誌／原來源。"
-      }
+      },
+      "transitTags": []
     },
     {
       "number": 5,
@@ -1984,7 +2040,17 @@
         "sourceUrl": "https://travel.taichung.gov.tw/en/attractions/intro/1474",
         "checkedAt": "2026-12-15",
         "note": "官方總導覽圖，9號步道標示1.6公里；版權屬來源。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "台鐵",
+          "station": "松竹站"
+        },
+        {
+          "line": "中捷",
+          "station": "松竹站"
+        }
+      ]
     },
     {
       "number": 4,
@@ -2161,7 +2227,8 @@
         "sourceUrl": "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200003",
         "checkedAt": "2026-12-15",
         "note": "官方最新版導覽圖；版權屬來源。"
-      }
+      },
+      "transitTags": []
     },
     {
       "number": 3,
@@ -2351,7 +2418,13 @@
         "sourceUrl": "https://taipeigrandtrail.gov.taipei/News_Content.aspx?n=C94E32183886B2B7&sms=0D4775CC3E9CCAF5&s=F3CDC95BDEB533D2",
         "checkedAt": "2026-12-15",
         "note": "官方高解析路線圖；版權屬來源，點圖至官方原圖下載。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "北捷",
+          "station": "後山埤站"
+        }
+      ]
     },
     {
       "number": 2,
@@ -2535,7 +2608,13 @@
         "sourceUrl": "https://www.travelerluxe.com/article/desc/230008922",
         "checkedAt": "2026-12-15",
         "note": "使用者指定改用此圖；版權屬 TRAVELER Luxe 旅人誌／原來源。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "北捷",
+          "station": "唭哩岸站"
+        }
+      ]
     },
     {
       "number": 1,
@@ -2723,7 +2802,13 @@
         "sourceUrl": "https://taipeigrandtrail.gov.taipei/News_Content.aspx?n=C94E32183886B2B7&sms=0D4775CC3E9CCAF5&s=BBF500B26F7707BA",
         "checkedAt": "2026-12-15",
         "note": "官方高解析路線圖，範圍含整段大縱走第五段；版權屬來源，點圖至官方原圖下載。"
-      }
+      },
+      "transitTags": [
+        {
+          "line": "北捷",
+          "station": "劍潭站"
+        }
+      ]
     }
   ]
 }

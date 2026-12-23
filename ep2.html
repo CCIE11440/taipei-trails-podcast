@@ -18,6 +18,8 @@ nav.site-nav a.active{background:#1e3d2f;color:#fff}
 main{max-width:860px;margin:0 auto;padding:20px 16px 48px}
 .intro,.subscribe{background:#fff;border-radius:16px;padding:18px 20px;margin:18px 0;box-shadow:0 2px 10px rgba(30,61,47,.08)}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 10px}
+.ttabs{margin:0 0 10px;align-items:center}.ttabs-label{font-weight:700;color:#1e3d2f}
+.transit{color:#1e6b3a;font-weight:700;font-size:15px;margin:2px 0 8px}
 .tab{border:2px solid #1e3d2f;background:#fff;color:#1e3d2f;border-radius:999px;padding:6px 16px;font-size:15px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:40px}
 .tab.active{background:#1e3d2f;color:#fff}
 .search{width:100%;padding:12px 16px;border:2px solid #cdbfa5;border-radius:12px;font-size:16px;background:#fff}
@@ -72,9 +74,10 @@ footer{text-align:center;color:#7a6a4f;padding:24px 16px 40px;font-size:14px}
 <body>
 <main>
 <p><a href="./">← 回集數列表</a> · <a href="ep2-en.html">English version</a></p>
-<article class="card" id="ep2" data-county="台北市" data-search="2 [EP2] 軍艦岩親山步道：北投山頂的白色艦艇 台北市 北投區">
+<article class="card" id="ep2" data-county="台北市" data-transit="mrt" data-search="2 [EP2] 軍艦岩親山步道：北投山頂的白色艦艇 台北市 北投區 北捷沿線 唭哩岸站">
   <div class="meta">🎙️ 2026-12-11 · ⏱️ 10 分 11 秒 📍台北市北投區</div>
   <h3>[EP2] 軍艦岩親山步道：北投山頂的白色艦艇</h3>
+  <p class="transit">🚇 北捷・唭哩岸站</p>
   <p class="desc">C爸與小晴帶你走北投軍艦岩親山步道：多個登山口怎麼選、甲進乙出走法、山頂三百六十度景觀、烏尖連峰歷史，下山再吃石牌商城夜市鍋貼與燒麻糬，還有登山笑話和選購背包小常識。</p>
   <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep02-intro.mp3" data-ep="2"></audio>
   <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/5yjItygPHzTWziN90mQ59I" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
@@ -150,17 +153,29 @@ footer{text-align:center;color:#7a6a4f;padding:24px 16px 40px;font-size:14px}
 <p><a href="./">← 回集數列表</a></p>
 </main>
 <script>
-var filter="",q="";
+var filter="",q="",transitSel={};
 function apply(){
   document.querySelectorAll(".card,.index li").forEach(function(el){
     var okCounty=!filter||el.dataset.county===filter;
-    var okQ=!q||el.dataset.search.indexOf(q)>=0;
-    el.style.display=(okCounty&&okQ)?"":"none";
+    var okQ=!q||(el.dataset.search||"").indexOf(q)>=0;
+    var okT=true;
+    var keys=Object.keys(transitSel);
+    if(keys.length){
+      var mine=(el.dataset.transit||"").split(",");
+      okT=keys.some(function(k){return mine.indexOf(k)>=0;});
+    }
+    el.style.display=(okCounty&&okQ&&okT)?"":"none";
   });
 }
 document.querySelectorAll(".tab[data-filter]").forEach(function(b){b.onclick=function(){
   document.querySelectorAll(".tab[data-filter]").forEach(function(x){x.classList.remove("active")});
   b.classList.add("active");filter=b.dataset.filter;apply();
+}});
+document.querySelectorAll(".tab[data-transit]").forEach(function(b){b.onclick=function(){
+  var k=b.dataset.transit;
+  if(transitSel[k]){delete transitSel[k];b.classList.remove("active");}
+  else{transitSel[k]=1;b.classList.add("active");}
+  apply();
 }});
 document.querySelectorAll(".ep-jump").forEach(function(sel){sel.onchange=function(){if(this.value){if(this.value.indexOf(".html")>-1){location.href=this.value;}else{var t=document.getElementById(this.value);if(t){t.scrollIntoView({behavior:"smooth"});}}}};});
 document.getElementById("search").oninput=function(){q=this.value.trim().replace(/臺/g,"台");apply();};

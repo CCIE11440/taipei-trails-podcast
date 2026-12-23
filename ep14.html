@@ -18,6 +18,8 @@ nav.site-nav a.active{background:#1e3d2f;color:#fff}
 main{max-width:860px;margin:0 auto;padding:20px 16px 48px}
 .intro,.subscribe{background:#fff;border-radius:16px;padding:18px 20px;margin:18px 0;box-shadow:0 2px 10px rgba(30,61,47,.08)}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 10px}
+.ttabs{margin:0 0 10px;align-items:center}.ttabs-label{font-weight:700;color:#1e3d2f}
+.transit{color:#1e6b3a;font-weight:700;font-size:15px;margin:2px 0 8px}
 .tab{border:2px solid #1e3d2f;background:#fff;color:#1e3d2f;border-radius:999px;padding:6px 16px;font-size:15px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:40px}
 .tab.active{background:#1e3d2f;color:#fff}
 .search{width:100%;padding:12px 16px;border:2px solid #cdbfa5;border-radius:12px;font-size:16px;background:#fff}
@@ -72,9 +74,10 @@ footer{text-align:center;color:#7a6a4f;padding:24px 16px 40px;font-size:14px}
 <body>
 <main>
 <p><a href="./">← 回集數列表</a> · <a href="ep14-en.html">English version</a></p>
-<article class="card" id="ep14" data-county="新北市" data-search="14 [EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾 新北市 新店區">
-  <div class="meta">🎙️ 2026-12-20 · ⏱️ 11 分 56 秒 📍新北市新店區</div>
+<article class="card" id="ep14" data-county="新北市" data-transit="mrt" data-search="14 [EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾 新北市 新店區 北捷沿線 新店站">
+  <div class="meta">🎙️ 2026-12-20 · ⏱️ 12 分 12 秒 📍新北市新店區</div>
   <h3>[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾</h3>
+  <p class="transit">🚇 北捷・新店站</p>
   <p class="desc"></p>
   <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep14-intro.mp3" data-ep="14"></audio>
   <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh" target="_blank" rel="noopener">🎵 在 Spotify 收聽（節目頁）</a> <span class="spotify-note">逐集連結待 Spotify 抓取後補上，先連節目頁。</span></p>
@@ -131,17 +134,29 @@ footer{text-align:center;color:#7a6a4f;padding:24px 16px 40px;font-size:14px}
 <p><a href="./">← 回集數列表</a></p>
 </main>
 <script>
-var filter="",q="";
+var filter="",q="",transitSel={};
 function apply(){
   document.querySelectorAll(".card,.index li").forEach(function(el){
     var okCounty=!filter||el.dataset.county===filter;
-    var okQ=!q||el.dataset.search.indexOf(q)>=0;
-    el.style.display=(okCounty&&okQ)?"":"none";
+    var okQ=!q||(el.dataset.search||"").indexOf(q)>=0;
+    var okT=true;
+    var keys=Object.keys(transitSel);
+    if(keys.length){
+      var mine=(el.dataset.transit||"").split(",");
+      okT=keys.some(function(k){return mine.indexOf(k)>=0;});
+    }
+    el.style.display=(okCounty&&okQ&&okT)?"":"none";
   });
 }
 document.querySelectorAll(".tab[data-filter]").forEach(function(b){b.onclick=function(){
   document.querySelectorAll(".tab[data-filter]").forEach(function(x){x.classList.remove("active")});
   b.classList.add("active");filter=b.dataset.filter;apply();
+}});
+document.querySelectorAll(".tab[data-transit]").forEach(function(b){b.onclick=function(){
+  var k=b.dataset.transit;
+  if(transitSel[k]){delete transitSel[k];b.classList.remove("active");}
+  else{transitSel[k]=1;b.classList.add("active");}
+  apply();
 }});
 document.querySelectorAll(".ep-jump").forEach(function(sel){sel.onchange=function(){if(this.value){if(this.value.indexOf(".html")>-1){location.href=this.value;}else{var t=document.getElementById(this.value);if(t){t.scrollIntoView({behavior:"smooth"});}}}};});
 document.getElementById("search").oninput=function(){q=this.value.trim().replace(/臺/g,"台");apply();};

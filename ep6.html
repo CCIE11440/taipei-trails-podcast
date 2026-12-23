@@ -18,6 +18,8 @@ nav.site-nav a.active{background:#1e3d2f;color:#fff}
 main{max-width:860px;margin:0 auto;padding:20px 16px 48px}
 .intro,.subscribe{background:#fff;border-radius:16px;padding:18px 20px;margin:18px 0;box-shadow:0 2px 10px rgba(30,61,47,.08)}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 10px}
+.ttabs{margin:0 0 10px;align-items:center}.ttabs-label{font-weight:700;color:#1e3d2f}
+.transit{color:#1e6b3a;font-weight:700;font-size:15px;margin:2px 0 8px}
 .tab{border:2px solid #1e3d2f;background:#fff;color:#1e3d2f;border-radius:999px;padding:6px 16px;font-size:15px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:40px}
 .tab.active{background:#1e3d2f;color:#fff}
 .search{width:100%;padding:12px 16px;border:2px solid #cdbfa5;border-radius:12px;font-size:16px;background:#fff}
@@ -72,9 +74,10 @@ footer{text-align:center;color:#7a6a4f;padding:24px 16px 40px;font-size:14px}
 <body>
 <main>
 <p><a href="./">← 回集數列表</a> · <a href="ep6-en.html">English version</a></p>
-<article class="card" id="ep6" data-county="新竹縣" data-search="6 [EP6] 飛鳳山步道：芎林小百岳與假日限定咖啡 新竹縣 芎林鄉">
+<article class="card" id="ep6" data-county="新竹縣" data-transit="" data-search="6 [EP6] 飛鳳山步道：芎林小百岳與假日限定咖啡 新竹縣 芎林鄉 ">
   <div class="meta">🎙️ 2026-12-13 · ⏱️ 9 分 28 秒 📍新竹縣芎林鄉</div>
   <h3>[EP6] 飛鳳山步道：芎林小百岳與假日限定咖啡</h3>
+  
   <p class="desc">C爸、小晴與真人特別來賓小雯走新竹芎林飛鳳山：每週爬的在地經驗、1800上2800下、觀日亭看台北101、900公尺新修繕觀景平台、假日限定咖啡與季節芒果青金棗、水塔旁隱藏版三角點、無公車直達交通、下山美食與官網美食地圖。跟著C爸走步道，每天早上6:30一集，歡迎分享！官網 https://ccie11440.github.io/taipei-trails-podcast/ 笑聲由ElevenLabs生成。</p>
   <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep06-intro.mp3" data-ep="6"></audio>
   <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/0yKHbjJe4lP7UAtPckZs0d" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
@@ -137,17 +140,29 @@ footer{text-align:center;color:#7a6a4f;padding:24px 16px 40px;font-size:14px}
 <p><a href="./">← 回集數列表</a></p>
 </main>
 <script>
-var filter="",q="";
+var filter="",q="",transitSel={};
 function apply(){
   document.querySelectorAll(".card,.index li").forEach(function(el){
     var okCounty=!filter||el.dataset.county===filter;
-    var okQ=!q||el.dataset.search.indexOf(q)>=0;
-    el.style.display=(okCounty&&okQ)?"":"none";
+    var okQ=!q||(el.dataset.search||"").indexOf(q)>=0;
+    var okT=true;
+    var keys=Object.keys(transitSel);
+    if(keys.length){
+      var mine=(el.dataset.transit||"").split(",");
+      okT=keys.some(function(k){return mine.indexOf(k)>=0;});
+    }
+    el.style.display=(okCounty&&okQ&&okT)?"":"none";
   });
 }
 document.querySelectorAll(".tab[data-filter]").forEach(function(b){b.onclick=function(){
   document.querySelectorAll(".tab[data-filter]").forEach(function(x){x.classList.remove("active")});
   b.classList.add("active");filter=b.dataset.filter;apply();
+}});
+document.querySelectorAll(".tab[data-transit]").forEach(function(b){b.onclick=function(){
+  var k=b.dataset.transit;
+  if(transitSel[k]){delete transitSel[k];b.classList.remove("active");}
+  else{transitSel[k]=1;b.classList.add("active");}
+  apply();
 }});
 document.querySelectorAll(".ep-jump").forEach(function(sel){sel.onchange=function(){if(this.value){if(this.value.indexOf(".html")>-1){location.href=this.value;}else{var t=document.getElementById(this.value);if(t){t.scrollIntoView({behavior:"smooth"});}}}};});
 document.getElementById("search").oninput=function(){q=this.value.trim().replace(/臺/g,"台");apply();};
