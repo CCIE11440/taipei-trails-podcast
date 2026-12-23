@@ -6,6 +6,7 @@
     <title>跟著C爸走步道</title>
     <link>https://ccie11440.github.io/taipei-trails-podcast/</link>
     <language>zh-TW</language>
+    <copyright>© 2026 跟著C爸走步道</copyright>
     <description>每天早上 6:30 一集，一次走一條台灣步道，涵蓋台灣各地步道：交通、登山口、周邊美食、風景名勝、歷史沿革、難易度與階梯、距離走法與高度變化。主持 C爸與小晴。官網（集數、逐字稿、實景照片、下山美食地圖5-6家評分評論數與Google Map連結）：https://ccie11440.github.io/taipei-trails-podcast/ 本節目主持聲音為 AI 生成。笑聲由ElevenLabs生成。</description>
     <atom:link href="https://ccie11440.github.io/taipei-trails-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>C爸與小晴</itunes:author>
@@ -23,6 +24,9 @@
     <itunes:category text="Leisure">
       <itunes:category text="Hobbies"/>
     </itunes:category>
+    <itunes:category text="Sports">
+      <itunes:category text="Wilderness"/>
+    </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
@@ -37,7 +41,7 @@
     </item>
     <item>
       <title>[EP15] 基隆仁愛紅淡山：台鐵三坑站直達的小百岳，雨後階梯濕滑先顧安全</title>
-      <description></description>
+      <description>台鐵三坑站下車，步行數分鐘就到登山口。基隆仁愛區的紅淡山海拔208公尺、小百岳編號007，是仁愛區最高峰，別稱「基隆的陽明山」。本集走寶明寺、南天宮、劉銘傳路三個登山口，經過寶明寺與岩洞佛寺佛光洞，看清法戰爭竹堡遺址與日治時期廣植紅淡比的故事，登頂與扶輪塔一次看基隆市、基隆港、基隆河、基隆山、基隆嶼的「五基」展望；下山吃廟口一帶的天一香肉羹順、全家福元宵等老店。雨後水泥階梯濕滑，穿防滑鞋、扶好扶手慢慢走。</description>
       <pubDate>Sun, 20 Dec 2026 21:03:21 +0000</pubDate>
       <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep15.mp3" length="10696483" type="audio/mpeg"/>
       <guid isPermaLink="false">ep-72a5ba15-a0e8-4b37-ab03-3333ff9a42ca</guid>
@@ -46,12 +50,12 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，綠線往返賞碧潭</title>
-      <description></description>
+      <title>[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾</title>
+      <description>捷運新店站出站，過碧潭吊橋就進和美山步道。這座海拔153公尺的小山別名碧潭山，山頂有三等三角點，展望碧潭與新店溪彎，山腰的赤壁人稱「小赤壁」，是日治時期八景十二勝之一。本集走讀綠線親山與藍線親水兩條步道、近200種蝴蝶與螢火蟲生態、幸福碧潭樂園舊址，還有1881年至今、全台僅存的新店渡人力擺渡；下山再吃碧潭周邊的鵝肉與千層蛋糕。出發前請先查步道現況與現場告示，雨後石階濕滑、防滑鞋慢慢走。</description>
       <pubDate>Sat, 19 Dec 2026 22:06:24 +0000</pubDate>
-      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep14-v2.mp3" length="12481459" type="audio/mpeg"/>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep14.mp3" length="9898339" type="audio/mpeg"/>
       <guid isPermaLink="false">ep-fe1ba614-f86d-4c6b-9932-fc39fedba683</guid>
-      <itunes:duration>00:13:00</itunes:duration>
+      <itunes:duration>00:11:56</itunes:duration>
       <itunes:episode>14</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>

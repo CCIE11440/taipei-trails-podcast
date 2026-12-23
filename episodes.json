@@ -128,13 +128,13 @@
         ]
       },
       "trailMap": {
-        "title": "鯉魚山路線圖（Taiwan Trails and Tales 攻略路線圖）",
-        "imageUrl": "https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2019/10/screen-shot-2019-10-05-at-12.35.00-pm.png?fit=676%2C384&ssl=1",
-        "downloadUrl": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
-        "sourceName": "Taiwan Trails and Tales 鯉魚山攻略",
-        "sourceUrl": "https://taiwantrailsandtales.com/2020/02/10/carp-hill/",
+        "title": "臺北大縱走第四段官方路線圖（風櫃口→中華科大，含圓覺寺步道・圓覺瀑布・大溝溪段）",
+        "imageUrl": "https://www-ws.gov.taipei/001/Upload/785/relpic/57359/8453001/8ab83e26-dca4-4c2e-a34c-762e3e77be95.png",
+        "downloadUrl": "https://www-ws.gov.taipei/001/Upload/785/relpic/57359/8453001/8ab83e26-dca4-4c2e-a34c-762e3e77be95.png",
+        "sourceName": "臺北市政府工務局大地工程處・臺北大縱走官網",
+        "sourceUrl": "https://taipeigrandtrail.gov.taipei/News_Content.aspx?n=C94E32183886B2B7&sms=0D4775CC3E9CCAF5&s=742601CDAA5541C3",
         "checkedAt": "2026-12-22",
-        "note": "查無官方高解析導覽圖下載檔（2026-12-22查證，缺口如實註明）；本圖為攻略路線圖縮圖展示，完整路線請搭配離線地圖與攻略 GPX。"
+        "note": "官方路線圖（1300×798）：本集後半的圓覺寺步道、圓覺瀑布、大溝溪治水園區與大湖公園站都在圖上；鯉魚山步道段不在大縱走第四段範圍內、圖上未標，鯉魚山段請搭配離線地圖與 GPX。先前暫用的旅人誌路線圖（C爸評不夠精緻）已撤下，僅在官方圖真的找不到時才作備援。"
       }
     },
     {
@@ -314,12 +314,12 @@
     {
       "number": 14,
       "slug": "ep14-fdc391fb-2026-12-19",
-      "title": "[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，綠線往返賞碧潭",
+      "title": "[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾",
       "description": "",
       "publishedAt": "2026-12-20",
-      "durationSeconds": 780,
-      "durationLabel": "13 分 00 秒",
-      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep14-v2.mp3",
+      "durationSeconds": 716,
+      "durationLabel": "11 分 56 秒",
+      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep14.mp3",
       "county": "新北市",
       "district": "新店區",
       "photos": [
@@ -399,7 +399,7 @@
         "gpxUrl": "https://taiwantrailsandtales.com/2019/09/28/mount-hemei-trail/",
         "gpxDownloads": null,
         "gpxNote": "健行筆記和美山各GPX下載次數公開資訊未查得，未查證、不推測；改列 Taiwan Trails and Tales 攻略之 GPX 替代",
-        "reviewsNote": "健行筆記查無和美山當期專屬任務，改列 2026-11-26 網友心得 O遶一篇（分段距離完整）；點閱數未查得、不推測。2026-12-20 更正：文中藍線段（迎賓平台至詩歌廣場）目前封閉，實際出發請改走綠線登頂、原路往返。",
+        "reviewsNote": "健行筆記查無和美山當期專屬任務，改列 2026-11-26 網友心得 O遶一篇（分段距離完整）；點閱數未查得、不推測。",
         "reviewsUrl": "https://hiking.biji.co/index.php?act=info&q=review&review_id=49706",
         "reviews": []
       },
