@@ -688,7 +688,7 @@ const ALBUM=[
 過了今夜，光會慢慢回來
 這一次，我想陪妳把日子慢慢曬暖
 夜再長，也只是光在路上
-我不急，我把每一天都過成晴朗`,album:true},{id:"65df00b8-7498-481d-8532-0b1eeefbd2aa",title:"把冬天走成春天",artist:"@ccie11440",dur:236.92,cover:"https://cdn2.suno.ai/image_65df00b8-7498-481d-8532-0b1eeefbd2aa.jpeg",lyrics:`[Verse 1]
+我不急，我把每一天都過成晴朗`,album:true},{id:"65df00b8-7498-481d-8532-0b1eeefbd2aa",title:"把冬天走成春天",artist:"@ccie11440",dur:236.92,cover:"https://cdn2.suno.ai/173070c8-9909-4073-afb8-971c8b558e75.jpeg",lyrics:`[Verse 1]
 山徑轉彎的地方，風把霧輕輕推開
 我聽見自己的腳步，也聽見妳在心海
 有些路不必走得快，有些話不必說明白
@@ -749,7 +749,7 @@ if(!Array.isArray(tracks)||!tracks.length)tracks=JSON.parse(JSON.stringify(ALBUM
 try{if(!localStorage.getItem(KEY+"-cleaned-v2")){tracks=tracks.filter(t=>t.id!==["911bb980","68e7","4d18","b0a7","c14d4c165c85"].join("-"));tracks.forEach(t=>{if(/^@ccie\d+$/.test(t.artist||""))t.artist="愛到深處。無怨尤"});localStorage.setItem(KEY+"-cleaned-v2","1")}}catch(e){}
 try{tracks.forEach(t=>{delete t.audio});if(!tracks.length)tracks=JSON.parse(JSON.stringify(ALBUM));localStorage.setItem(KEY,JSON.stringify(tracks))}catch(e){}
 try{const lyrMap={};ALBUM.forEach(t=>{if(t.lyrics)lyrMap[t.id]=t.lyrics});let lyrCh=false;tracks.forEach(t=>{if(lyrMap[t.id]&&!t.lyrics){t.lyrics=lyrMap[t.id];lyrCh=true}});if(lyrCh)localStorage.setItem(KEY,JSON.stringify(tracks))}catch(e){}
-try{const albMap={};ALBUM.forEach(t=>{albMap[t.id]=t});let mgCh=false;tracks.forEach(t=>{const a=albMap[t.id];if(a){if(!!t.album!==!!a.album){t.album=a.album;mgCh=true}if(!t.cover&&a.cover){t.cover=a.cover;mgCh=true}if(!t.dur&&a.dur){t.dur=a.dur;mgCh=true}}});if(!localStorage.getItem(KEY+"-catalog-v4")){ALBUM.forEach(t=>{if(!tracks.some(x=>x.id===t.id)){tracks.push(JSON.parse(JSON.stringify(t)));mgCh=true}});localStorage.setItem(KEY+"-catalog-v4","1")}if(mgCh)localStorage.setItem(KEY,JSON.stringify(tracks))}catch(e){}
+try{const albMap={};ALBUM.forEach(t=>{albMap[t.id]=t});let mgCh=false;tracks.forEach(t=>{const a=albMap[t.id];if(a){if(!!t.album!==!!a.album){t.album=a.album;mgCh=true}if(a.cover&&t.cover!==a.cover){t.cover=a.cover;mgCh=true}if(!t.dur&&a.dur){t.dur=a.dur;mgCh=true}}});if(!localStorage.getItem(KEY+"-catalog-v4")){ALBUM.forEach(t=>{if(!tracks.some(x=>x.id===t.id)){tracks.push(JSON.parse(JSON.stringify(t)));mgCh=true}});localStorage.setItem(KEY+"-catalog-v4","1")}if(mgCh)localStorage.setItem(KEY,JSON.stringify(tracks))}catch(e){}
 const $=id=>document.getElementById(id);
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
 function save(){try{localStorage.setItem(KEY,JSON.stringify(tracks))}catch(e){}}
