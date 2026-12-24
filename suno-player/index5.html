@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SUNO AI 情歌播放器｜愛到深處。無怨尤</title>
+<meta name="description" content="八首歌，寫給三十年後重逢的初戀。SUNO AI 情歌專輯《愛到深處。無怨尤》播放器，可加入任何 SUNO 公開歌曲、專輯與使用者連結。">
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:#0a0a0a;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif}
+a{color:#1db954}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 240px}
+.hero{background:linear-gradient(180deg,#5b1f2e,#121212);border-radius:16px;padding:24px;display:flex;gap:20px;align-items:flex-end;flex-wrap:wrap}
+.hero img{width:180px;height:180px;object-fit:cover;border-radius:8px;box-shadow:0 8px 32px rgba(0,0,0,.6)}
+.hero h1{font-size:40px;margin:6px 0;line-height:1.15}
+.hero .sub{color:#e8c9d1}.hero .meta{color:#b3b3b3;font-size:14px}
+.card{background:#181818;border-radius:12px;padding:16px;margin-top:16px}
+.card h2{margin:0 0 12px;font-size:18px}
+.addrow{display:flex;gap:10px}.addrow input{flex:1;min-width:0;background:#242424;border:1px solid #333;color:#fff;border-radius:999px;padding:12px 16px;font-size:15px}
+button{cursor:pointer;border:0;border-radius:999px;font-size:15px}
+.btn{background:#1db954;color:#000;font-weight:700;padding:12px 22px}
+.hint{color:#b3b3b3;font-size:13px;line-height:1.7;margin-top:10px}
+.msg{margin-top:10px;font-size:14px;line-height:1.6}.msg.ok{color:#1ed760}.msg.err{color:#ff6b6b}
+.track{display:flex;align-items:center;gap:14px;padding:10px 8px;border-radius:8px;cursor:pointer}
+.track:hover{background:#232323}.track.active{background:#232323}
+.track.active .t{color:#1ed760}
+.track img{width:52px;height:52px;border-radius:6px;object-fit:cover;background:#333}
+.track .n{width:22px;text-align:center;color:#b3b3b3}
+.track .info{flex:1;min-width:0}.track .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track .a{color:#b3b3b3;font-size:13px}
+.track .d{color:#b3b3b3;font-size:14px}
+.del{background:transparent;color:#b3b3b3;font-size:17px;padding:6px}
+.danger{background:transparent;border:1px solid #e91429;color:#ff8f9a;padding:9px 16px;margin:6px 6px 0 0}
+.ghost{background:#2a2a2a;color:#fff;padding:9px 16px;margin:6px 6px 0 0}
+.player{position:fixed;left:0;right:0;bottom:0;background:#000;border-top:1px solid #282828;padding:10px 12px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.player .inner{max-width:760px;margin:0 auto}
+.now{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.now img{width:48px;height:48px;border-radius:6px;object-fit:cover;background:#333}
+.now .info{flex:1;min-width:0}.now .t{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.now .a{color:#b3b3b3;font-size:13px}
+.ctl{background:transparent;color:#fff;font-size:22px;padding:8px}
+.ctl.on{color:#1ed760}
+.audiobar{display:flex;align-items:center;gap:12px;background:#181818;border-radius:12px;padding:12px}
+.playbtn{width:56px;height:56px;flex:0 0 56px;border-radius:50%;background:#fff;color:#000;font-size:22px;font-weight:700}
+.prog{flex:1;min-width:0}
+.prog input{width:100%;accent-color:#e91e63}
+.times{display:flex;justify-content:space-between;color:#b3b3b3;font-size:13px;margin-top:2px}
+.state{color:#1ed760;font-size:13px;margin-top:8px;min-height:18px}
+.foot{color:#777;font-size:12px;line-height:1.7;margin-top:18px}
+#lyricsBtn{font-size:15px;font-weight:700}
+.lyrics{display:none}
+.lyrics.open{display:block}
+.lyrics .who{color:#b3b3b3;font-size:14px;margin:-4px 0 12px}
+.lyrics .body{white-space:pre-wrap;font-size:17px;line-height:2.05;word-break:break-word;max-height:62vh;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.lyrics .none{color:#b3b3b3;font-size:16px;line-height:1.9}
+.lyrics .body .kline{color:#8a8a8a;cursor:pointer;padding:1px 8px;border-radius:6px;transition:color .3s,background .3s}
+.lyrics .body .kline.active{color:#fff;font-weight:700;background:rgba(255,255,255,.09)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img src="https://cdn2.suno.ai/1fb0ebe7-c3c2-45c7-9fda-fcca70746a00_57459728.jpeg" alt="專輯封面">
+    <div>
+      <div class="sub">專輯・SUNO AI 情歌</div>
+      <h1>愛到深處。無怨尤</h1>
+      <div class="sub">初戀重逢的八首情歌，從愛到深處，唱到人海裡的回眸。</div>
+      <div class="meta" id="heroMeta"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>＋ 加入 SUNO 歌曲、專輯或使用者</h2>
+    <div class="addrow">
+      <input id="linkInput" type="text" inputmode="url" placeholder="貼上 SUNO 連結…">
+      <button class="btn" id="addBtn">加入</button>
+    </div>
+    <div class="hint">可貼單曲（suno.com/song/…）或分享連結（suno.com/s/…，含 Hook 短影音，會加入對應完整歌曲）；專輯 / EP（suno.com/album/…）一次加入整張全部曲目；使用者 profile（suno.com/@username）加入該使用者公開發布的歌曲。保留原順序、自動略過已在清單中的歌，加入後保存在這台裝置的瀏覽器。</div>
+    <div class="msg" id="msg"></div>
+  </div>
+
+  <div class="card">
+    <h2>播放清單</h2>
+    <div id="batch"></div>
+    <div id="list"></div>
+    <button class="ghost" id="restoreBtn">還原專輯曲目</button>
+    <button class="ghost" id="lyricsBtn2">📝 看歌詞</button>
+  </div>
+
+  <div class="card lyrics" id="lyricsPanel">
+    <h2 id="lyricsTitle">歌詞</h2>
+    <div class="who" id="lyricsWho"></div>
+    <div class="body" id="lyricsBody"></div>
+  </div>
+
+  <div class="foot">播放器會依實際播放進度切歌：暫停時不會自動切換，播完才進下一首。鎖屏或切換 App 時請用系統播放控制繼續。</div>
+</div>
+
+<div class="player">
+  <div class="inner">
+    <div class="now">
+      <img id="nowCover" alt="">
+      <div class="info"><div class="t" id="nowTitle">點清單中的一首歌載入播放器</div><div class="a" id="nowMeta"></div></div>
+      <button class="ctl" id="shuffleBtn" title="隨機播放">⇄</button>
+      <button class="ctl" id="prevBtn" title="上一首">⏮</button>
+      <button class="ctl" id="nextBtn" title="下一首">⏭</button>
+      <button class="ctl" id="loopBtn" title="循環模式">🔁</button>
+      <button class="ctl" id="lyricsBtn" title="歌詞">歌詞</button>
+    </div>
+    <div class="audiobar">
+      <button class="playbtn" id="playBtn" title="播放／暫停">▶</button>
+      <div class="prog">
+        <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="播放進度">
+        <div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div>
+      </div>
+    </div>
+    <div class="state" id="state"></div>
+    <audio id="audio" playsinline preload="metadata"></audio>
+  </div>
+</div>
+
+<script>
+const ALBUM=[
+{id:"1fb0ebe7-c3c2-45c7-9fda-fcca70746a00",title:"愛到深處無怨尤（女聲版）",artist:"愛到深處。無怨尤",dur:258,cover:"https://cdn2.suno.ai/1fb0ebe7-c3c2-45c7-9fda-fcca70746a00_57459728.jpeg",lyrics:`[Verse 1]
+那年青春 妳走進我眼眸
+一抹微笑 讓我心動了好久
+情竇初開 不懂天長地久
+只想牽著妳的手 走到世界盡頭
+
+[Verse 2]
+後來歲月 讓我們各自遠走
+多少思念 藏在無人的深秋
+半生風雨 染白了年少的夢
+再次相逢 才知妳一直在我心中
+
+[Chorus]
+愛到深處無怨尤
+情到濃時不問緣由
+縱然歲月偷走了青春
+偷不走我對妳的溫柔
+愛到深處無怨尤
+此生只願牽妳的手
+若不能補回錯過的年頭
+就讓我用餘生 愛妳個夠
+
+[Bridge]
+第一次愛妳 是年少的心動
+第二次愛妳 是半生後的執著
+不再奢求命運給我什麼
+只願妳的笑容 有我守候
+
+[Final Chorus]
+愛到深處無怨尤
+情深一世 初心依舊
+妳是我青春裡的情竇初開
+也是我暮年時的情有獨鍾
+愛到深處無怨尤
+千帆過盡 唯妳停留
+若來世還能在人海中邂逅
+我依然選擇妳 再愛一回不休
+
+[Outro]
+一生兩次心動
+一次是妳 一次還是妳
+此情無悔 此愛無休
+愛妳 無怨尤`,album:true},
+{id:"d478ac54-ad9e-4a7d-a8ac-bceebe10193c",title:"愛到深處無怨尤（男聲版）",artist:"愛到深處。無怨尤",dur:242.84,cover:"https://cdn2.suno.ai/image_large_d478ac54-ad9e-4a7d-a8ac-bceebe10193c.jpeg",lyrics:`[Verse 1]
+那年青春 妳走進我眼眸
+一抹微笑 讓我心動了好久
+情竇初開 不懂天長地久
+只想牽著妳的手 走到世界盡頭
+
+[Verse 2]
+後來歲月 讓我們各自遠走
+多少思念 藏在無人的深秋
+半生風雨 染白了年少的夢
+再次相逢 才知妳一直在我心中
+
+[Chorus]
+愛到深處無怨尤
+情到濃時不問緣由
+縱然歲月偷走了青春
+偷不走我對妳的溫柔
+愛到深處無怨尤
+此生只願牽妳的手
+若不能補回錯過的年頭
+就讓我用餘生 愛妳個夠
+
+[Bridge]
+第一次愛妳 是年少的心動
+第二次愛妳 是半生後的執著
+不再奢求命運給我什麼
+只願妳的笑容 有我守候
+
+[Final Chorus]
+愛到深處無怨尤
+情深一世 初心依舊
+妳是我青春裡的情竇初開
+也是我暮年時的情有獨鍾
+愛到深處無怨尤
+千帆過盡 唯妳停留
+若來世還能在人海中邂逅
+我依然選擇妳 再愛一回不休
+
+[Outro]
+一生兩次心動
+一次是妳 一次還是妳
+此情無悔 此愛無休
+愛妳 無怨尤`,album:true},
+{id:"54a3191b-0f8e-4fb2-9155-c5e68af637d8",title:"第二次心動，還是妳（思念如風版）",artist:"愛到深處。無怨尤",dur:237.2,cover:"https://cdn2.suno.ai/68caf8ea-e1ba-41c2-ae84-9d083fe7f45e.jpeg",lyrics:`那年風吹過操場邊
+妳回頭笑得那麼淺
+我把喜歡藏進書頁
+不敢說出口的少年
+後來我們走散多年
+各自走過雨和晴天
+以為青春早已走遠
+心裡卻留著那張臉
+直到人海再次遇見
+妳眼裡的光沒有變
+歲月走過千山萬水
+原來思念從未走遠
+一生兩次心動
+一次年少一次重逢
+第一次是我不懂
+第二次是我最懂
+妳是我青春裡的情竇初開
+也是我暮年時的情有獨鍾
+若一生還能牽妳的手
+我願陪妳走到最後
+如今白髮添了幾根
+笑容多了歲月痕跡
+妳一句輕輕的問候
+就暖了半生的風雨
+不必再問命運安排
+不必遺憾錯過多年
+能在此刻與妳相伴
+也是我最好的答案
+如果時光能夠倒轉
+我還是會走向妳身邊
+如果來生還能遇見
+我依然選擇和妳一邊
+一生兩次心動
+一次是妳一次還是妳
+第一次是心跳的聲音
+第二次是餘生的決定
+妳是我青春裡的情竇初開
+也是我暮年時的情有獨鍾
+往後每個清晨黃昏
+都想與妳一起走過`,album:true},
+{id:"9cfbb635-4575-4eb5-a791-de7ae18f446d",title:"清晨的第一句早安",artist:"愛到深處。無怨尤",dur:237.6,cover:"https://cdn2.suno.ai/d253ce49-2225-4620-aa1f-c5efabcba17b.jpeg",lyrics:`[Verse 1]
+天還沒亮透 窗邊有微光
+我先醒來 把想念放涼
+手機螢幕亮起 妳的名字
+像晨光一樣 輕輕落在心上
+
+[Verse 2]
+從前錯過了 太多個清晨
+各自在人海 漂流了半生
+如今每天醒來 第一件事
+是把早安 送到妳的夢裡
+
+[Pre-Chorus]
+不用太多言語
+不用轟轟烈烈
+平凡日子裡 有妳就足夠
+
+[Chorus]
+清晨的第一句早安
+是我愛妳的方式
+走過三十年風雨
+終於能陪妳迎接晨光
+清晨的第一句早安
+藏著我一生的心願
+往後每個清晨黃昏
+都想先對妳說一聲早安
+
+[Verse 3]
+妳回我一個 微笑的貼圖
+我隔著螢幕 也忍不住笑出
+年少時不敢說的那句話
+如今每天 都能說給妳聽
+
+[Bridge]
+如果歲月還要 帶走些什麼
+請把清晨 留給我們兩個
+一杯熱茶 一句早安
+就是我想要的餘生
+
+[Final Chorus]
+清晨的第一句早安
+是我愛妳的方式
+第一次心動是年少
+第二次是陪妳到老
+清晨的第一句早安
+往後一天都不缺席
+妳是我青春裡的情竇初開
+也是我暮年時的情有獨鍾
+
+[Outro]
+早安 我的情人
+早安 我的一生`,album:true},
+{id:"43719d64-1ded-4ed7-902d-4bbc661de010",title:"妳笑起來的樣子",artist:"愛到深處。無怨尤",dur:266.6,cover:"https://cdn2.suno.ai/9e6877a5-9ee4-4727-9fec-89ee87fd1afc.jpeg",lyrics:`[Verse 1]
+那年走廊盡頭的陽光
+落在妳回頭的臉龐
+妳輕輕一笑 什麼都沒說
+我的心跳 就亂了方向
+
+[Verse 2]
+後來歲月把我們推遠
+各自走過冷暖人間
+多少次夢裡 又回到從前
+妳的笑容 還是那麼甜
+
+[Pre-Chorus]
+走過千山萬水
+看過人來人往
+原來我找了一生的人
+一直都在心上
+
+[Chorus]
+妳笑起來的樣子
+是我青春的模樣
+三十年風雨走過
+依然讓我心動如常
+妳笑起來的樣子
+像高原上的月光
+照亮我半生的漂泊
+陪我走到地久天長
+
+[Verse 3]
+如今妳眼角有了細紋
+笑起來卻更動人
+那是歲月寫給我們的詩
+每一行 都是重逢的證明
+
+[Bridge]
+如果青春能再來一次
+我還是會為妳停下腳步
+如果餘生只剩一個心願
+就是天天看妳笑著醒來
+
+[Final Chorus]
+妳笑起來的樣子
+是我一生的寶藏
+第一次心動是年少
+第二次是白髮蒼蒼
+妳是我青春裡的情竇初開
+也是我暮年時的情有獨鍾
+往後每一個春夏秋冬
+都想陪妳笑著走過
+
+[Outro]
+妳一笑 我的一生
+就有了光`,album:true},
+{id:"56a6ad4a-a4e8-41fb-b67a-a6c4279b7566",title:"心痛過的人（女聲版）",artist:"愛到深處。無怨尤",dur:242.4,cover:"https://cdn2.suno.ai/1afc8e12-c142-4e55-a253-aa17d5f57165.jpeg",lyrics:`[Verse 1]
+深夜的收音機 還唱著舊情歌
+我把眼淚 調成靜音模式
+那些年愛錯的人 教會我的事
+是別把真心 交給不懂的人
+
+[Verse 2]
+後來我學會了 一個人過日子
+把傷口縫成 掌心的紋路
+直到你出現 不問我的過去
+只說往後 換我陪你走
+
+[Pre-Chorus]
+心痛過的人 最怕再認真
+卻在你眼裡 看見了永恆
+
+[Chorus]
+心痛過的人 更懂愛
+痛過才知道 誰值得等待
+我把半生的眼淚 換你一個擁抱
+從今以後 不再漂泊流浪
+心痛過的人 更勇敢
+愛過才明白 心不會白費
+就算歲月把青春 都帶走
+你是我最後的答案
+
+[Verse 3]
+你說別怕 過去就讓它過去
+傷疤也是 我們相愛的證據
+我靠在你肩上 聽心跳的聲音
+原來幸福 是這麼安靜
+
+[Bridge]
+如果命運還要 考驗這份感情
+我願意再痛一次 也不放棄你
+
+[Final Chorus]
+心痛過的人 更懂愛
+痛過才知道 誰值得等待
+我把半生的眼淚 換你一個擁抱
+從今以後 不再漂泊流浪
+心痛過的人 更勇敢
+愛過才明白 心不會白費
+就算歲月 把青春都帶走
+你是我最後的答案
+
+[Outro]
+心痛過的人
+終於等到了你`,album:true},
+{id:"b8e7a940-777f-44b9-9683-c332d6666fe6",title:"心痛過的人（男聲版）",artist:"愛到深處。無怨尤",dur:242.4,cover:"https://cdn2.suno.ai/9fe1c2dd-9a13-498e-a587-4aab6b470b4e.jpeg",lyrics:`[Verse 1]
+深夜的收音機 還唱著舊情歌
+我把眼淚 調成靜音模式
+那些年愛錯的人 教會我的事
+是別把真心 交給不懂的人
+
+[Verse 2]
+後來我學會了 一個人過日子
+把傷口縫成 掌心的紋路
+直到你出現 不問我的過去
+只說往後 換我陪你走
+
+[Pre-Chorus]
+心痛過的人 最怕再認真
+卻在你眼裡 看見了永恆
+
+[Chorus]
+心痛過的人 更懂愛
+痛過才知道 誰值得等待
+我把半生的眼淚 換你一個擁抱
+從今以後 不再漂泊流浪
+心痛過的人 更勇敢
+愛過才明白 心不會白費
+就算歲月把青春 都帶走
+你是我最後的答案
+
+[Verse 3]
+你說別怕 過去就讓它過去
+傷疤也是 我們相愛的證據
+我靠在你肩上 聽心跳的聲音
+原來幸福 是這麼安靜
+
+[Bridge]
+如果命運還要 考驗這份感情
+我願意再痛一次 也不放棄你
+
+[Final Chorus]
+心痛過的人 更懂愛
+痛過才知道 誰值得等待
+我把半生的眼淚 換你一個擁抱
+從今以後 不再漂泊流浪
+心痛過的人 更勇敢
+愛過才明白 心不會白費
+就算全世界 都與我為敵
+你是我最後的答案
+
+[Outro]
+心痛過的人
+終於等到了你`,album:true},
+{id:"90a0de24-7f3c-46a5-976e-23b0b33f6f33",title:"人海裡的回眸（滄桑對唱版）",artist:"愛到深處。無怨尤",dur:203.2,cover:"https://cdn2.suno.ai/73972701-4019-4ad4-a2c4-03f4a1152fd2.jpeg",lyrics:`[Verse 1 - Male]
+雨剛停的街口 燈影還濕著
+我聽見有人 輕輕喊我名字
+轉身那一秒 傘尖滴著水
+妳站在騎樓下 圍巾繫得整齊
+
+[Verse 2 - Female]
+我本來只是 路過這條巷子
+卻在櫥窗玻璃 看見你的影子
+那些沒寄出的 明信片和心事
+忽然都有了 可以投遞的地址
+
+[Pre-Chorus - Duet]
+你往左 我往右
+繞過多少個路口
+原來地圖上最遠的距離
+是擦肩時 不敢停留
+
+[Chorus - Duet]
+人海裡的回眸
+像雪山融水 匯進同一條河
+我們把前半生 寫成兩封信
+後半生 慢慢讀給彼此聽
+不必把愛 說得驚天動地
+就陪我買菜 散步 看晚霞落地
+人海裡的回眸
+這一回 我們誰都不先走
+
+[Verse 3 - Male]
+妳說我鬢角 比從前白了些
+[Verse 3 - Female]
+你說我說話 還是愛皺著眉
+[Duet]
+我們相視而笑 像老朋友重聚
+又像初見時 那樣小心翼翼
+
+[Bridge - Duet]
+把錯過的冬天 一一補回來
+去看結冰的湖 去等山頂的雲海
+你累了就靠著 我的肩膀睡
+我老了就牽著 你的手慢慢走
+
+[Final Chorus - Duet]
+人海裡的回眸
+像長夜盡頭 亮起一盞燈火
+我們把遺憾 摺成紙船放走
+把餘下的日子 過成細水長流
+不必向誰 證明這份感情
+就讓歲月 見證我們相依
+人海裡的回眸
+這一回 我們一起走到最後
+
+[Outro - Duet]
+回頭是你
+往前也是你`,album:true},
+{id:"181f6de5-0c43-46f9-a3d3-dfeb2eac8ae7",title:"戀曲1991(初戀的樣子)",artist:"@ccie11440",dur:232.24,cover:"https://cdn2.suno.ai/58ffd17b-3278-4270-b4fc-3bf042402caa.jpeg",lyrics:`[Verse 1]
+斜陽入窗 塵光浮動
+妳自書叢深處 緩步而來
+衣袂輕揚 眉目如畫
+一室書香 都不及妳回眸
+[Verse 2]
+指尖掠過 一排排書脊
+心事卻停在 妳的名字
+欲言又止 喉間微澀
+少年情懷 最怕驚擾了春水
+[Pre-Chorus]
+風起青萍
+心湖已泛漣漪
+自此山長水遠
+皆是妳的影子
+[Chorus]
+暮色裡 與妳並肩而行
+長街的燈 一盞盞亮起
+妳的影子 挨著我的影子
+無言處 已是千言萬語
+暮色裡 與妳並肩而行
+晚風輕拂 妳的髮梢
+未敢牽起的手
+在袖口 微微發燙
+[Verse 3]
+此後歲月 書頁翻了一頁又一頁
+妳的笑聲 落在字裡行間
+我以青春為注
+只換妳 眉間一抹溫柔
+[Bridge]
+若初戀是詩
+妳便是起句的平仄
+若青春是酒
+妳便是未飲先醉的香
+[Final Chorus]
+暮色裡 與妳並肩而行
+月華如水 漫過屋簷
+妳回首揮手的那一瞬
+我把一生 寫進了這首詩
+那是初戀的模樣
+清澈如泉 溫潤如玉
+多年以後回望
+依然心動如初
+[Outro]
+書香依舊
+故人如詩`,album:true},
+{id:"8aa83aaf-e5ac-454e-a1fd-42dede3b53c3",title:"戀曲2024(有你就好)",artist:"@ccie11440",dur:178.8,cover:"https://cdn2.suno.ai/a87ead67-4c23-4d86-93d1-466f08b9a593.jpeg",lyrics:`[Verse 1]
+年少時不知愛為何物
+只有失去 才知遺憾
+我鼓起勇氣跨過半生風霜
+只是想再陪妳走一段路
+
+[Chorus]
+只要有妳就好 吃什麼都是美味
+只要有妳就好 去哪裡都是風景
+把握當下時 珍惜眼前人
+只要有妳就好 只要有妳就好
+
+[Verse 2]
+過往青澀歲月
+我從不後悔愛上妳
+因為遇見妳
+平凡才有光
+
+[Bridge]
+入目無他人
+四下皆是妳
+最好的時光
+就是有妳相伴的現在
+
+[Final Chorus]
+只要有妳就好 吃什麼都是美味
+只要有妳就好 去哪裡都是風景
+把握當下時 珍惜眼前人
+只要有妳就好 只要有妳就好
+
+[Outro]
+只要有妳 就好
+只要有妳 就好`,album:true},
+{id:"f555e222-ebec-4ac5-b24c-7dea5cf747b2",title:"月光的兩端",artist:"@ccie11440",dur:229.8,cover:"https://cdn2.suno.ai/f5237415-1ae5-477d-aa28-c08c67c1a98d.jpeg",lyrics:`[主歌一]
+夜色把距離拉長，思念卻學會安靜
+我不把想念說得太重，怕壓疼遠方的妳
+窗外的風繞過屋簷，像妳輕輕的回應
+原來放手不是遠離，是讓愛住得更清醒
+
+[預副歌]
+如果想念有形狀，大概是彎彎的月
+一端照著我的窗，一端陪妳入睡
+
+[副歌]
+同一片月光，落在我們兩端
+妳在那頭安好，我在這頭心安
+不催促歸期，不鎖住明天
+愛不是佔有，是想起時依然溫暖
+同一片月光，落在我們兩端
+隔著山海遙遠，心從來沒有走散
+等風把日子吹向重逢那一天
+我會笑著迎妳，像最初那般勇敢
+
+[主歌二]
+一個人的步道很長，影子陪我慢慢走
+每一步都留著餘地，等妳回來並肩的時候
+我把祝福藏進日常，把牽掛收進胸口
+不讓孤單喧嘩，只讓深情靜靜守候
+
+[橋段]
+若思念偶爾洶湧，就讓它化作星光
+落在妳回家的路上，一路明亮
+
+[副歌]
+同一片月光，落在我們兩端
+妳在那頭安好，我在這頭心安
+不催促歸期，不鎖住明天
+愛不是佔有，是想起時依然溫暖
+同一片月光，落在我們兩端
+隔著山海遙遠，心從來沒有走散
+等風把日子吹向重逢那一天
+我會笑著迎妳，像最初那般勇敢`,album:true},
+{id:"42b0af18-6703-4b10-b0f3-5833a365cd49",title:"月光的兩端（對唱版）",artist:"@ccie11440",dur:239.96,cover:"https://cdn2.suno.ai/14666d06-bee6-4b7b-b89c-bff120c9eb67.jpeg",lyrics:`[Male]
+夜色把距離拉長，思念卻學會安靜
+我不把想念說得太重，怕壓疼遠方的妳
+窗外的風繞過屋簷，像妳輕輕的回應
+原來放手不是遠離，是讓愛住得更清醒
+
+[Female]
+如果想念有形狀，大概是彎彎的月
+一端照著我的窗，一端陪妳入睡
+
+[Together]
+同一片月光，落在我們兩端
+妳在那頭安好，我在這頭心安
+不催促歸期，不鎖住明天
+愛不是佔有，是想起時依然溫暖
+同一片月光，落在我們兩端
+隔著山海遙遠，心從來沒有走散
+等風把日子吹向重逢那一天
+我會笑著迎妳，像最初那般勇敢
+
+[Female]
+一個人的步道很長，影子陪我慢慢走
+每一步都留著餘地，等妳回來並肩的時候
+我把祝福藏進日常，把牽掛收進胸口
+不讓孤單喧嘩，只讓深情靜靜守候
+
+[Male]
+若思念偶爾洶湧，就讓它化作星光
+落在妳回家的路上，一路明亮
+
+[Together]
+同一片月光，落在我們兩端
+妳在那頭安好，我在這頭心安
+不催促歸期，不鎖住明天
+愛不是佔有，是想起時依然溫暖
+同一片月光，落在我們兩端
+隔著山海遙遠，心從來沒有走散
+等風把日子吹向重逢那一天
+我會笑著迎妳，像最初那般勇敢`,album:true}
+,{id:"7baf8e71-31c9-408c-b6fc-a72891b4ee0c",title:"過了今夜",artist:"@ccie11440",dur:219.2,cover:"https://cdn2.suno.ai/8148fb51-0cae-41bf-b75f-dd20899855ea.jpeg",lyrics:`窗外的風把街燈吹得微微發抖
+一年裡最長的夜，靜靜停在門口
+我把白天過得很慢，慢到像一封信
+寄不出去的話，就先放在心裡收好
+
+妳那邊的太陽，正替我看著妳
+我們隔著一片海，卻看著同一片天
+想念不必說得太重，怕它驚動了夢
+就讓它像晚歸的鳥，輕輕落在屋簷
+
+過了今夜，光會慢慢回來
+一天長一點，像思念學會了等待
+過了今夜，光會慢慢回來
+回來到我們並肩看海的那個未來
+夜再長，也只是光在路上
+我不急，我把每一天都過成晴朗
+
+如果寒冷讓妳醒在異鄉的凌晨
+請記得有一個人，也在夜裡醒著
+我們不說再見有多遠
+只說，明天會比今天亮一點
+
+過了今夜，光會慢慢回來
+一天長一點，直到妳走進我的現在
+過了今夜，光會慢慢回來
+這一次，我想陪妳把日子慢慢曬暖
+夜再長，也只是光在路上
+我不急，我把每一天都過成晴朗`,album:true},{id:"65df00b8-7498-481d-8532-0b1eeefbd2aa",title:"把冬天走成春天",artist:"@ccie11440",dur:236.92,cover:"https://cdn2.suno.ai/173070c8-9909-4073-afb8-971c8b558e75.jpeg",lyrics:`[Verse 1]
+山徑轉彎的地方，風把霧輕輕推開
+我聽見自己的腳步，也聽見妳在心海
+有些路不必走得快，有些話不必說明白
+只要方向還有妳，寒意也會慢下來
+
+[Verse 2]
+年輪一圈又一圈，把故事藏進樹海
+我們都曾被雨淋濕，也都學會了等待
+妳像遠山的第一道光，不喧嘩卻一直都在
+照著我走過的沉默，也照著未來的空白
+
+[Pre-Chorus]
+我不再向歲月追問
+失去的能不能回來
+只想把還能握住的今天
+好好放在掌心疼愛
+
+[Chorus]
+把冬天走成春天
+是妳陪我走過的每一天
+不求轟轟烈烈，不怕路途遙遠
+心裡有妳，風雪也變得溫暖一點
+把冬天走成春天
+是我餘生最深的眷戀
+若愛是一條長長的山線
+我就陪妳，慢慢走到花開那邊
+
+[Verse 3]
+妳不必為我停下，我也不把妳綁在身邊
+真正的深情，是各自自由，仍選擇並肩
+像兩棵樹向著同一片天，根在土裡悄悄相連
+風來時一起搖晃，晴天時一起向陽生長
+
+[Bridge]
+如果有一天，我們走得更慢
+就把夕陽當作一封晚安
+妳靠著我，我看著山
+把平凡的日子，過成最美的答案
+
+[Final Chorus]
+把冬天走成春天
+是妳陪我走過的每一天
+不求轟轟烈烈，不怕路途遙遠
+心裡有妳，風雪也變得溫暖一點
+把冬天走成春天
+是我餘生最深的眷戀
+若愛是一條長長的山線
+我就陪妳，慢慢走到花開那邊
+
+[Outro]
+把冬天走成春天
+有妳，就是春天`,album:true}];
+const TIMING={"1fb0ebe7-c3c2-45c7-9fda-fcca70746a00": [[25.36, "那年青春 妳走進我眼眸"], [31.22, "一抹微笑 讓我心動了好久"], [37.66, "情竇初開 不懂天長地久"], [44.16, "只想牽著妳的手 走到世界盡頭"], [50.64, "後來歲月 讓我們各自遠走"], [57.18, "多少思念 藏在無人的深秋"], [62.86, "半生風雨 染白了年少的夢"], [69.96, "再次相逢 才知妳一直在我心中"], [77.5, "愛到深處無怨尤"], [83.62, "情到濃時不問緣由"], [88.2, "縱然歲月偷走了青春"], [95.62, "偷不走我對妳的溫柔"], [102.62, "愛到深處無怨尤"], [109.38, "此生只願牽妳的手"], [115.44, "若不能補回錯過的年頭"], [122.0, "就讓我用餘生 愛妳個夠"], [155.58, "第一次愛妳 是年少的心動"], [158.52, "第二次愛妳 是半生後的執著"], [161.98, "不再奢求命運給我什麼"], [164.84, "只願妳的笑容 有我守候"], [171.4, "愛到深處無怨尤"], [177.56, "情深一世 初心依舊"], [183.84, "妳是我青春裡的情竇初開"], [189.84, "也是我暮年時的情有獨鍾"], [196.56, "愛到深處無怨尤"], [202.6, "千帆過盡 唯妳停留"], [208.38, "若來世還能在人海中邂逅"], [216.0, "我依然選擇妳 再愛一回不休"], [223.34, "一生兩次心動"], [226.16, "一次是妳 一次還是妳"], [229.86, "此情無悔 此愛無休"], [236.3, "愛妳 無怨尤"]], "d478ac54-ad9e-4a7d-a8ac-bceebe10193c": [[24.68, "那年青春 妳走進我眼眸"], [31.1, "一抹微笑 讓我心動了好久"], [37.84, "情竇初開 不懂天長地久"], [44.28, "只想牽著妳的手 走到世界盡頭"], [50.88, "後來歲月 讓我們各自遠走"], [57.0, "多少思念 藏在無人的深秋"], [63.78, "半生風雨 染白了年少的夢"], [70.22, "再次相逢 才知妳一直在我心中"], [77.62, "愛到深處無怨尤"], [81.98, "情到濃時不問緣由"], [89.58, "縱然歲月偷走了青春"], [95.6, "偷不走我對妳的溫柔"], [103.04, "愛到深處無怨尤"], [108.16, "此生只願牽妳的手"], [114.98, "若不能補回錯過的年頭"], [121.74, "就讓我用餘生 愛妳個夠"], [141.58, "第一次愛妳 是年少的心動"], [144.94, "第二次愛妳 是半生後的執著"], [148.42, "不再奢求命運給我什麼"], [150.96, "只願妳的笑容 有我守候"], [158.3, "愛到深處無怨尤"], [162.98, "情深一世 初心依舊"], [169.4, "妳是我青春裡的情竇初開"], [175.96, "也是我暮年時的情有獨鍾"], [183.74, "愛到深處無怨尤"], [187.98, "千帆過盡 唯妳停留"], [195.38, "若來世還能在人海中邂逅"], [202.04, "我依然選擇妳 再愛一回不休"], [209.06, "一生兩次心動"], [212.22, "一次是妳 一次還是妳"], [215.11, "此情無悔 此愛無休"], [221.39, "愛妳 無怨尤"]], "54a3191b-0f8e-4fb2-9155-c5e68af637d8": [[16.2, "那年風吹過操場邊"], [20.4, "妳回頭笑得那麼淺"], [24.12, "我把喜歡藏進書頁"], [27.16, "不敢說出口的少年"], [31.16, "後來我們走散多年"], [34.46, "各自走過雨和晴天"], [38.16, "以為青春早已走遠"], [41.44, "心裡卻留著那張臉"], [47.04, "直到人海再次遇見"], [50.7, "妳眼裡的光沒有變"], [53.92, "歲月走過千山萬水"], [57.7, "原來思念從未走遠"], [65.24, "一生兩次心動"], [68.78, "一次年少一次重逢"], [72.42, "第一次是我不懂"], [75.54, "第二次是我最懂"], [79.2, "妳是我青春裡的情竇初開"], [83.34, "也是我暮年時的情有獨鍾"], [86.9, "若一生還能牽妳的手"], [90.92, "我願陪妳走到最後"], [125.78, "如今白髮添了幾根"], [129.28, "笑容多了歲月痕跡"], [132.9, "妳一句輕輕的問候"], [136.54, "就暖了半生的風雨"], [140.52, "不必再問命運安排"], [143.68, "不必遺憾錯過多年"], [147.66, "能在此刻與妳相伴"], [150.76, "也是我最好的答案"], [156.08, "如果時光能夠倒轉"], [159.82, "我還是會走向妳身邊"], [163.06, "如果來生還能遇見"], [166.8, "我依然選擇和妳一邊"], [174.66, "一生兩次心動"], [177.96, "一次是妳一次還是妳"], [181.8, "第一次是心跳的聲音"], [185.14, "第二次是餘生的決定"], [188.22, "妳是我青春裡的情竇初開"], [192.62, "也是我暮年時的情有獨鍾"], [196.12, "往後每個清晨黃昏"], [200.1, "都想與妳一起走過"]], "9cfbb635-4575-4eb5-a791-de7ae18f446d": [[30.0, "天還沒亮透 窗邊有微光"], [36.04, "我先醒來 把想念放涼"], [42.48, "手機螢幕亮起 妳的名字"], [50.04, "像晨光一樣 輕輕落在心上"], [56.18, "從前錯過了 太多個清晨"], [62.92, "各自在人海 漂流了半生"], [69.58, "如今每天醒來 第一件事"], [77.08, "是把早安 送到妳的夢裡"], [83.9, "不用太多言語"], [87.04, "不用轟轟烈烈"], [90.48, "平凡日子裡 有妳就足夠"], [96.98, "清晨的第一句早安"], [100.96, "是我愛妳的方式"], [104.34, "走過三十年風雨"], [107.88, "終於能陪妳迎接晨光"], [111.08, "清晨的第一句早安"], [115.08, "藏著我一生的心願"], [118.06, "往後每個清晨黃昏"], [121.32, "都想先對妳說一聲早安"], [142.84, "妳回我一個 微笑的貼圖"], [146.04, "我隔著螢幕 也忍不住笑出"], [149.3, "年少時不敢說的那句話"], [153.18, "如今每天 都能說給妳聽"], [158.2, "如果歲月還要 帶走些什麼"], [161.04, "請把清晨 留給我們兩個"], [165.0, "一杯熱茶 一句早安"], [168.38, "就是我想要的餘生"], [174.56, "清晨的第一句早安"], [178.2, "是我愛妳的方式"], [181.98, "第一次心動是年少"], [185.1, "第二次是陪妳到老"], [188.38, "清晨的第一句早安"], [192.2, "往後一天都不缺席"], [195.24, "妳是我青春裡的情竇初開"], [199.0, "也是我暮年時的情有獨鍾"], [205.8, "早安 我的情人"], [213.78, "早安 我的一生"]], "43719d64-1ded-4ed7-902d-4bbc661de010": [[27.44, "那年走廊盡頭的陽光"], [34.06, "落在妳回頭的臉龐"], [40.48, "妳輕輕一笑 什麼都沒說"], [47.48, "我的心跳 就亂了方向"], [54.32, "後來歲月把我們推遠"], [61.1, "各自走過冷暖人間"], [67.78, "多少次夢裡 又回到從前"], [74.3, "妳的笑容 還是那麼甜"], [81.36, "走過千山萬水"], [84.78, "看過人來人往"], [88.28, "原來我找了一生的人"], [91.64, "一直都在心上"], [98.04, "妳笑起來的樣子"], [100.64, "是我青春的模樣"], [105.02, "三十年風雨走過"], [107.6, "依然讓我心動如常"], [111.58, "妳笑起來的樣子"], [114.2, "像高原上的月光"], [118.98, "照亮我半生的漂泊"], [121.3, "陪我走到地久天長"], [152.44, "如今妳眼角有了細紋"], [158.88, "笑起來卻更動人"], [166.16, "那是歲月寫給我們的詩"], [171.92, "每一行 都是重逢的證明"], [179.42, "如果青春能再來一次"], [185.66, "我還是會為妳停下腳步"], [193.02, "如果餘生只剩一個心願"], [199.88, "就是天天看妳笑著醒來"], [209.44, "妳笑起來的樣子"], [212.04, "是我一生的寶藏"], [216.32, "第一次心動是年少"], [218.84, "第二次是白髮蒼蒼"], [222.96, "妳是我青春裡的情竇初開"], [226.6, "也是我暮年時的情有獨鍾"], [230.4, "往後每一個春夏秋冬"], [233.44, "都想陪妳笑著走過"], [240.54, "妳一笑 我的一生"], [245.64, "就有了光"]], "56a6ad4a-a4e8-41fb-b67a-a6c4279b7566": [[15.0, "深夜的收音機 還唱著舊情歌"], [22.0, "我把眼淚 調成靜音模式"], [28.78, "那些年愛錯的人 教會我的事"], [36.08, "是別把真心 交給不懂的人"], [44.8, "後來我學會了 一個人過日子"], [51.38, "把傷口縫成 掌心的紋路"], [58.38, "直到你出現 不問我的過去"], [66.38, "只說往後 換我陪你走"], [72.9, "心痛過的人 最怕再認真"], [77.56, "卻在你眼裡 看見了永恆"], [85.36, "心痛過的人 更懂愛"], [88.92, "痛過才知道 誰值得等待"], [92.28, "我把半生的眼淚 換你一個擁抱"], [96.06, "從今以後 不再漂泊流浪"], [100.12, "心痛過的人 更勇敢"], [103.42, "愛過才明白 心不會白費"], [106.74, "就算歲月把青春 都帶走"], [110.96, "你是我最後的答案"], [132.54, "你說別怕 過去就讓它過去"], [139.2, "傷疤也是 我們相愛的證據"], [147.3, "我靠在你肩上 聽心跳的聲音"], [154.68, "原來幸福 是這麼安靜"], [162.32, "如果命運還要 考驗這份感情"], [168.52, "我願意再痛一次 也不放棄你"], [181.1, "心痛過的人 更懂愛"], [184.66, "痛過才知道 誰值得等待"], [188.24, "我把半生的眼淚 換你一個擁抱"], [191.98, "從今以後 不再漂泊流浪"], [196.24, "心痛過的人 更勇敢"], [199.32, "愛過才明白 心不會白費"], [203.18, "就算歲月把青春 都帶走"], [207.1, "你是我最後的答案"], [214.88, "心痛過的人"], [223.0, "終於等到了你"]], "b8e7a940-777f-44b9-9683-c332d6666fe6": [[15.74, "深夜的收音機 還唱著舊情歌"], [22.9, "我把眼淚 調成靜音模式"], [31.38, "那些年愛錯的人 教會我的事"], [39.0, "是別把真心 交給不懂的人"], [45.98, "後來我學會了 一個人過日子"], [53.0, "把傷口縫成 掌心的紋路"], [59.76, "直到你出現 不問我的過去"], [67.0, "只說往後 換我陪你走"], [74.0, "心痛過的人 最怕再認真"], [81.6, "卻在你眼裡 看見了永恆"], [88.66, "心痛過的人 更懂愛"], [92.58, "痛過才知道 誰值得等待"], [96.6, "我把半生的眼淚 換你一個擁抱"], [99.92, "從今以後 不再漂泊流浪"], [102.72, "心痛過的人 更勇敢"], [106.28, "愛過才明白 心不會白費"], [110.68, "就算歲月把青春 都帶走"], [114.8, "你是我最後的答案"], [139.38, "你說別怕 過去就讓它過去"], [145.38, "傷疤也是 我們相愛的證據"], [153.18, "我靠在你肩上 聽心跳的聲音"], [160.65, "原來幸福 是這麼安靜"], [167.68, "如果命運還要 考驗這份感情"], [174.2, "我願意再痛一次 也不放棄你"], [185.18, "心痛過的人 更懂愛"], [189.18, "痛過才知道 誰值得等待"], [193.2, "我把半生的眼淚 換你一個擁抱"], [196.6, "從今以後 不再漂泊流浪"], [199.54, "心痛過的人 更勇敢"], [203.46, "愛過才明白 心不會白費"], [207.46, "就算全世界 都與我為敵"], [211.3, "你是我最後的答案"], [218.58, "心痛過的人"], [221.34, "終於等到了你"]], "90a0de24-7f3c-46a5-976e-23b0b33f6f33": [[14.58, "雨剛停的街口 燈影還濕著"], [21.68, "我聽見有人 輕輕喊我名字"], [28.5, "轉身那一秒 傘尖滴著水"], [35.22, "妳站在騎樓下 圍巾繫得整齊"], [42.84, "我本來只是 路過這條巷子"], [49.78, "卻在櫥窗玻璃 看見你的影子"], [56.94, "那些沒寄出的 明信片和心事"], [63.6, "忽然都有了 可以投遞的地址"], [71.48, "你往左 我往右"], [75.76, "繞過多少個路口"], [78.48, "原來地圖上最遠的距離"], [82.44, "是擦肩時 不敢停留"], [87.38, "人海裡的回眸"], [89.46, "像雪山融水 匯進同一條河"], [94.64, "我們把前半生 寫成兩封信"], [98.18, "後半生 慢慢讀給彼此聽"], [102.3, "不必把愛 說得驚天動地"], [105.12, "就陪我買菜 散步 看晚霞落地"], [109.2, "人海裡的回眸"], [110.94, "這一回 我們誰都不先走"], [117.48, "妳說我鬢角 比從前白了些"], [121.22, "你說我說話 還是愛皺著眉"], [124.16, "我們相視而笑 像老朋友重聚"], [127.56, "又像初見時 那樣小心翼翼"], [131.28, "把錯過的冬天 一一補回來"], [134.6, "去看結冰的湖 去等山頂的雲海"], [138.3, "你累了就靠著 我的肩膀睡"], [141.7, "我老了就牽著 你的手慢慢走"], [150.08, "人海裡的回眸"], [152.06, "像長夜盡頭 亮起一盞燈火"], [157.38, "我們把遺憾 摺成紙船放走"], [160.78, "把餘下的日子 過成細水長流"], [164.26, "不必向誰 證明這份感情"], [167.88, "就讓歲月 見證我們相依"], [171.62, "人海裡的回眸"], [173.8, "這一回 我們一起走到最後"], [178.92, "回頭是你"], [181.32, "往前也是你"]], "42b0af18-6703-4b10-b0f3-5833a365cd49": [[16.82, "夜色把距離拉長，思念卻學會安靜"], [23.66, "我不把想念說得太重，怕壓疼遠方的妳"], [31.1, "窗外的風繞過屋簷，像妳輕輕的回應"], [39.2, "原來放手不是遠離，是讓愛住得更清醒"], [47.12, "如果想念有形狀，大概是彎彎的月"], [54.36, "一端照著我的窗，一端陪妳入睡"], [60.42, "同一片月光，落在我們兩端"], [68.36, "妳在那頭安好，我在這頭心安"], [75.64, "不催促歸期，不鎖住明天"], [83.18, "愛不是佔有，是想起時依然溫暖"], [90.18, "同一片月光，落在我們兩端"], [97.05, "隔著山海遙遠，心從來沒有走散"], [104.98, "等風把日子吹向重逢那一天"], [113.2, "我會笑著迎妳，像最初那般勇敢"], [125.2, "一個人的步道很長，影子陪我慢慢走"], [131.62, "每一步都留著餘地，等妳回來並肩的時候"], [138.5, "我把祝福藏進日常，把牽掛收進胸口"], [146.38, "不讓孤單喧嘩，只讓深情靜靜守候"], [153.46, "若思念偶爾洶湧，就讓它化作星光"], [161.62, "落在妳回家的路上，一路明亮"], [168.44, "同一片月光，落在我們兩端"], [175.32, "妳在那頭安好，我在這頭心安"], [182.84, "不催促歸期，不鎖住明天"], [190.6, "愛不是佔有，是想起時依然溫暖"], [197.6, "同一片月光，落在我們兩端"], [204.51, "隔著山海遙遠，心從來沒有走散"], [212.32, "等風把日子吹向重逢那一天"], [220.56, "我會笑著迎妳，像最初那般勇敢"]], "181f6de5-0c43-46f9-a3d3-dfeb2eac8ae7": [[14.04, "斜陽入窗 塵光浮動"], [21.82, "妳自書叢深處 緩步而來"], [28.42, "衣袂輕揚 眉目如畫"], [35.44, "一室書香 都不及妳回眸"], [42.5, "指尖掠過 一排排書脊"], [45.9, "心事卻停在 妳的名字"], [49.96, "欲言又止 喉間微澀"], [53.72, "少年情懷 最怕驚擾了春水"], [61.78, "風起青萍"], [65.06, "心湖已泛漣漪"], [67.78, "自此山長水遠"], [70.82, "皆是妳的影子"], [74.78, "暮色裡 與妳並肩而行"], [81.64, "長街的燈 一盞盞亮起"], [89.24, "妳的影子 挨著我的影子"], [96.82, "無言處 已是千言萬語"], [103.48, "暮色裡 與妳並肩而行"], [111.0, "晚風輕拂 妳的髮梢"], [114.42, "未敢牽起的手"], [117.78, "在袖口 微微發燙"], [125.36, "此後歲月 書頁翻了一頁又一頁"], [129.12, "妳的笑聲 落在字裡行間"], [132.24, "我以青春為注"], [136.34, "只換妳 眉間一抹溫柔"], [143.78, "若初戀是詩"], [146.4, "妳便是起句的平仄"], [150.96, "若青春是酒"], [153.86, "妳便是未飲先醉的香"], [160.96, "暮色裡 與妳並肩而行"], [168.12, "月華如水 漫過屋簷"], [175.42, "妳回首揮手的那一瞬"], [179.1, "我把一生 寫進了這首詩"], [182.1, "那是初戀的模樣"], [188.92, "清澈如泉 溫潤如玉"], [196.1, "多年以後回望"], [199.18, "依然心動如初"], [206.72, "書香依舊"], [213.04, "故人如詩"]], "8aa83aaf-e5ac-454e-a1fd-42dede3b53c3": [[13.68, "年少時不知愛為何物"], [21.68, "只有失去 才知遺憾"], [28.28, "我鼓起勇氣跨過半生風霜"], [35.48, "只是想再陪妳走一段路"], [41.52, "只要有妳就好 吃什麼都是美味"], [49.56, "只要有妳就好 去哪裡都是風景"], [57.62, "把握當下時 珍惜眼前人"], [63.64, "只要有妳就好 只要有妳就好"], [87.2, "過往青澀歲月"], [90.46, "我從不後悔愛上妳"], [94.34, "因為遇見妳"], [97.46, "平凡才有光"], [101.01, "入目無他人"], [106.48, "四下皆是妳"], [109.38, "最好的時光"], [111.34, "就是有妳相伴的現在"], [119.42, "只要有妳就好 吃什麼都是美味"], [126.14, "只要有妳就好 去哪裡都是風景"], [134.2, "把握當下時 珍惜眼前人"], [141.06, "只要有妳就好 只要有妳就好"], [150.62, "只要有妳 就好"], [156.38, "只要有妳 就好"]], "f555e222-ebec-4ac5-b24c-7dea5cf747b2": [[15.18, "夜色把距離拉長，思念卻學會安靜"], [22.0, "我不把想念說得太重，怕壓疼遠方的妳"], [29.18, "窗外的風繞過屋簷，像妳輕輕的回應"], [35.82, "原來放手不是遠離，是讓愛住得更清醒"], [43.18, "如果想念有形狀，大概是彎彎的月"], [49.86, "一端照著我的窗，一端陪妳入睡"], [56.26, "同一片月光，落在我們兩端"], [63.62, "妳在那頭安好，我在這頭心安"], [71.02, "不催促歸期，不鎖住明天"], [78.02, "愛不是佔有，是想起時依然溫暖"], [85.53, "同一片月光，落在我們兩端"], [92.54, "隔著山海遙遠，心從來沒有走散"], [99.44, "等風把日子吹向重逢那一天"], [107.5, "我會笑著迎妳，像最初那般勇敢"], [119.06, "一個人的步道很長，影子陪我慢慢走"], [124.88, "每一步都留著餘地，等妳回來並肩的時候"], [132.68, "我把祝福藏進日常，把牽掛收進胸口"], [139.38, "不讓孤單喧嘩，只讓深情靜靜守候"], [146.96, "若思念偶爾洶湧，就讓它化作星光"], [153.4, "落在妳回家的路上，一路明亮"], [160.22, "同一片月光，落在我們兩端"], [167.38, "妳在那頭安好，我在這頭心安"], [174.97, "不催促歸期，不鎖住明天"], [182.09, "愛不是佔有，是想起時依然溫暖"], [188.76, "同一片月光，落在我們兩端"], [195.84, "隔著山海遙遠，心從來沒有走散"], [203.2, "等風把日子吹向重逢那一天"], [210.94, "我會笑著迎妳，像最初那般勇敢"]],"7baf8e71-31c9-408c-b6fc-a72891b4ee0c": [[16.74, "窗外的風把街燈吹得微微發抖"], [23.0, "一年裡最長的夜，靜靜停在門口"], [31.06, "我把白天過得很慢，慢到像一封信"], [38.22, "寄不出去的話，就先放在心裡收好"], [45.44, "妳那邊的太陽，正替我看著妳"], [52.3, "我們隔著一片海，卻看著同一片天"], [59.68, "想念不必說得太重，怕它驚動了夢"], [66.7, "就讓它像晚歸的鳥，輕輕落在屋簷"], [73.28, "過了今夜，光會慢慢回來"], [80.42, "一天長一點，像思念學會了等待"], [87.78, "過了今夜，光會慢慢回來"], [95.12, "回來到我們並肩看海的那個未來"], [103.26, "夜再長，也只是光在路上"], [109.82, "我不急，我把每一天都過成晴朗"], [131.42, "如果寒冷讓妳醒在異鄉的凌晨"], [138.7, "請記得有一個人，也在夜裡醒著"], [146.94, "我們不說再見有多遠"], [153.0, "只說，明天會比今天亮一點"], [159.42, "過了今夜，光會慢慢回來"], [166.42, "一天長一點，直到妳走進我的現在"], [173.62, "過了今夜，光會慢慢回來"], [181.3, "這一次，我想陪妳把日子慢慢曬暖"], [189.36, "夜再長，也只是光在路上"], [195.82, "我不急，我把每一天都過成晴朗"]],"65df00b8-7498-481d-8532-0b1eeefbd2aa": [[14.74, "山徑轉彎的地方，風把霧輕輕推開"], [21.64, "我聽見自己的腳步，也聽見妳在心海"], [28.49, "有些路不必走得快，有些話不必說明白"], [36.23, "只要方向還有妳，寒意也會慢下來"], [43.47, "年輪一圈又一圈，把故事藏進樹海"], [50.53, "我們都曾被雨淋濕，也都學會了等待"], [57.55, "妳像遠山的第一道光，不喧嘩卻一直都在"], [64.79, "照著我走過的沉默，也照著未來的空白"], [71.41, "我不再向歲月追問"], [75.13, "失去的能不能回來"], [78.81, "只想把還能握住的今天"], [82.15, "好好放在掌心疼愛"], [86.29, "把冬天走成春天"], [89.53, "是妳陪我走過的每一天"], [93.31, "不求轟轟烈烈，不怕路途遙遠"], [97.13, "心裡有妳，風雪也變得溫暖一點"], [100.83, "把冬天走成春天"], [103.83, "是我餘生最深的眷戀"], [107.75, "若愛是一條長長的山線"], [111.67, "我就陪妳，慢慢走到花開那邊"], [129.75, "妳不必為我停下，我也不把妳綁在身邊"], [136.41, "真正的深情，是各自自由，仍選擇並肩"], [143.61, "像兩棵樹向著同一片天，根在土裡悄悄相連"], [150.73, "風來時一起搖晃，晴天時一起向陽生長"], [157.43, "如果有一天，我們走得更慢"], [161.27, "就把夕陽當作一封晚安"], [164.61, "妳靠著我，我看著山"], [168.21, "把平凡的日子，過成最美的答案"], [175.97, "把冬天走成春天"], [178.91, "是妳陪我走過的每一天"], [182.59, "不求轟轟烈烈，不怕路途遙遠"], [186.53, "心裡有妳，風雪也變得溫暖一點"], [190.31, "把冬天走成春天"], [193.34, "是我餘生最深的眷戀"], [197.15, "若愛是一條長長的山線"], [201.03, "我就陪妳，慢慢走到花開那邊"], [207.83, "把冬天走成春天"], [215.19, "有妳，就是春天"]]};
+const KEY="suno-love-player-v1";
+let tracks,current=-1,loopMode="off",shuffle=false,retried=false;const audio=document.getElementById("audio");
+try{tracks=JSON.parse(localStorage.getItem(KEY))||null}catch(e){tracks=null}
+if(!Array.isArray(tracks)||!tracks.length)tracks=JSON.parse(JSON.stringify(ALBUM));
+try{if(!localStorage.getItem(KEY+"-cleaned-v2")){tracks=tracks.filter(t=>t.id!==["911bb980","68e7","4d18","b0a7","c14d4c165c85"].join("-"));tracks.forEach(t=>{if(/^@ccie\d+$/.test(t.artist||""))t.artist="愛到深處。無怨尤"});localStorage.setItem(KEY+"-cleaned-v2","1")}}catch(e){}
+try{tracks.forEach(t=>{delete t.audio});if(!tracks.length)tracks=JSON.parse(JSON.stringify(ALBUM));localStorage.setItem(KEY,JSON.stringify(tracks))}catch(e){}
+try{const lyrMap={};ALBUM.forEach(t=>{if(t.lyrics)lyrMap[t.id]=t.lyrics});let lyrCh=false;tracks.forEach(t=>{if(lyrMap[t.id]&&!t.lyrics){t.lyrics=lyrMap[t.id];lyrCh=true}});if(lyrCh)localStorage.setItem(KEY,JSON.stringify(tracks))}catch(e){}
+try{const albMap={};ALBUM.forEach(t=>{albMap[t.id]=t});let mgCh=false;tracks.forEach(t=>{const a=albMap[t.id];if(a){if(!!t.album!==!!a.album){t.album=a.album;mgCh=true}if(a.cover&&t.cover!==a.cover){t.cover=a.cover;mgCh=true}if(!t.dur&&a.dur){t.dur=a.dur;mgCh=true}}});if(!localStorage.getItem(KEY+"-catalog-v5")){ALBUM.forEach(t=>{if(!tracks.some(x=>x.id===t.id)){tracks.push(JSON.parse(JSON.stringify(t)));mgCh=true}});localStorage.setItem(KEY+"-catalog-v5","1")}if(mgCh)localStorage.setItem(KEY,JSON.stringify(tracks))}catch(e){}
+const $=id=>document.getElementById(id);
+const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(tracks))}catch(e){}}
+function msg(t,ok){const m=$("msg");m.textContent=t;m.className="msg "+(ok?"ok":"err")}
+function render(){
+  $("heroMeta").textContent=tracks.length+" 首歌・約 "+Math.round(tracks.reduce((a,t)=>a+(t.dur||0),0)/60)+" 分鐘";
+  const list=$("list");list.innerHTML="";
+  tracks.forEach((t,i)=>{
+    const d=document.createElement("div");d.className="track"+(i===current?" active":"");
+    d.innerHTML='<div class="n">'+(i===current?"♪":i+1)+'</div><img src="'+(t.cover||"")+'" alt=""><div class="info"><div class="t"></div><div class="a"></div></div><div class="d">'+fmt(t.dur)+'</div>';
+    d.querySelector(".t").textContent=t.title;d.querySelector(".a").textContent=t.artist||"";
+    const del=document.createElement("button");del.className="del";del.textContent="🗑";del.title="刪除";
+    del.onclick=e=>{e.stopPropagation();if(confirm("刪除《"+t.title+"》？")){tracks.splice(i,1);if(current===i)current=-1;else if(current>i)current--;save();render()}};
+    d.appendChild(del);d.onclick=()=>play(i);list.appendChild(d);
+  });
+  const by={};tracks.forEach(t=>{by[t.artist||"未知"]=(by[t.artist||"未知"]||0)+1});
+  const b=$("batch");b.innerHTML='<div style="color:#b3b3b3;font-size:13px">批次清除曲目：加了一位 SUNO user 的全部歌曲想一次清掉？依作者清除即可。</div>';
+  Object.keys(by).forEach(a=>{
+    const btn=document.createElement("button");btn.className="danger";btn.textContent="清除 "+a+" 全部 "+by[a]+" 首";
+    btn.onclick=()=>{if(confirm("確定清除 "+a+" 全部 "+by[a]+" 首？")){tracks=tracks.filter(t=>(t.artist||"未知")!==a);current=-1;save();render();msg("已清除 "+a+"，播放清單剩 "+tracks.length+" 首",true)}};
+    b.appendChild(btn);
+  });
+  if(tracks.length){const c=document.createElement("button");c.className="danger";c.textContent="清空播放清單（共 "+tracks.length+" 首）";
+    c.onclick=()=>{if(confirm("確定清空整個播放清單？專輯曲目之後可用還原加回。")){tracks=[];current=-1;save();render()}};b.appendChild(c)}
+  if(lyricsOpen)updateLyrics();
+}
+function audioUrl(t){return t.album?("audio/"+t.id+".mp3"):("https://d2lwuy8qc234o3.cloudfront.net/1/clip/"+t.id+".m4a")}
+function play(i){
+  if(i<0||i>=tracks.length)return;current=i;retried=false;const t=tracks[i];
+  $("nowCover").src=t.cover||"";$("nowTitle").textContent=t.title;
+  $("nowMeta").textContent=(t.artist||"")+"・"+loopLabel()+(shuffle?"・隨機":"");
+  $("dur").textContent=fmt(t.dur);$("cur").textContent="0:00";$("seek").value=0;
+  audio.src=audioUrl(t);audio.load();
+  audio.play().catch(()=>{$("state").textContent="點 ▶ 播放"});
+  if("mediaSession" in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:t.title,artist:t.artist||"",artwork:t.cover?[{src:t.cover}]:[]})}catch(e){}}
+  render();
+}
+audio.addEventListener("play",()=>{$("playBtn").textContent="❚❚";$("state").textContent="播放中"});
+audio.addEventListener("pause",()=>{$("playBtn").textContent="▶";if(!audio.ended)$("state").textContent="已暫停（不會自動切歌）"});
+audio.addEventListener("ended",()=>{advance()});
+audio.addEventListener("loadedmetadata",()=>{if(isFinite(audio.duration))$("dur").textContent=fmt(audio.duration)});
+audio.addEventListener("timeupdate",()=>{if(audio.duration){$("seek").value=Math.round(audio.currentTime/audio.duration*1000);$("cur").textContent=fmt(audio.currentTime)}syncKaraoke()});
+audio.addEventListener("error",async()=>{
+  if(current<0||retried){$("state").textContent="這首暫時無法播放，請點下一首或稍後再試";return}
+  retried=true;$("state").textContent="重新取得播放來源…";
+  try{audio.src=(tracks[current].album?"https://d2lwuy8qc234o3.cloudfront.net/1/clip/"+tracks[current].id+".m4a":audioUrl(tracks[current]))+"?r="+Date.now();audio.load();await audio.play();
+  }catch(e){$("state").textContent="這首暫時無法播放，請點下一首或稍後再試"}
+});
+$("playBtn").onclick=()=>{
+  if(current<0){if(tracks.length)play(0);return}
+  if(audio.paused){if(current>=0&&audio.src.indexOf(tracks[current].id)<0){audio.src=audioUrl(tracks[current]);audio.load()}audio.play().catch(()=>{$("state").textContent="點 ▶ 播放"})}else audio.pause();
+};
+$("seek").addEventListener("input",e=>{if(audio.duration)audio.currentTime=e.target.value/1000*audio.duration});
+if("mediaSession" in navigator){try{
+  navigator.mediaSession.setActionHandler("play",()=>audio.play());
+  navigator.mediaSession.setActionHandler("pause",()=>audio.pause());
+  navigator.mediaSession.setActionHandler("nexttrack",()=>$("nextBtn").click());
+  navigator.mediaSession.setActionHandler("previoustrack",()=>$("prevBtn").click());
+}catch(e){}}
+function loopLabel(){return loopMode==="one"?"單曲循環":loopMode==="all"?"全部循環":"不循環"}
+function advance(){
+  if(!tracks.length)return;
+  if(loopMode==="one")return play(current);
+  let n=shuffle?Math.floor(Math.random()*tracks.length):current+1;
+  if(n>=tracks.length){if(loopMode==="all")n=0;else{$("state").textContent="播放完畢";$("playBtn").textContent="▶";return}}
+  play(n);
+}
+$("nextBtn").onclick=()=>{if(tracks.length)play(shuffle?Math.floor(Math.random()*tracks.length):(current+1)%tracks.length)};
+$("prevBtn").onclick=()=>{if(tracks.length)play((current-1+tracks.length)%tracks.length)};
+$("loopBtn").onclick=()=>{loopMode=loopMode==="off"?"all":loopMode==="all"?"one":"off";$("loopBtn").className="ctl"+(loopMode!=="off"?" on":"");$("loopBtn").textContent=loopMode==="one"?"🔂":"🔁";msg("循環模式："+loopLabel(),true);if(current>=0)$("nowMeta").textContent=(tracks[current].artist||"")+"・"+loopLabel()+(shuffle?"・隨機":"")};
+$("shuffleBtn").onclick=()=>{shuffle=!shuffle;$("shuffleBtn").className="ctl"+(shuffle?" on":"");msg(shuffle?"隨機播放開":"隨機播放關",true)};
+$("restoreBtn").onclick=()=>{let added=0;ALBUM.forEach(t=>{if(!tracks.some(x=>x.id===t.id)){tracks.push(JSON.parse(JSON.stringify(t)));added++}});save();render();msg(added?"已還原 "+added+" 首":"專輯曲目已在清單中",true)};
+
+let kLines=null,kActive=-1,kSongId=null;
+function activeLineIdx(arr,t){let lo=0,hi=arr.length-1,ans=-1;while(lo<=hi){const mid=(lo+hi)>>1;if(arr[mid][0]<=t){ans=mid;lo=mid+1}else{hi=mid-1}}return ans}
+function syncKaraoke(){
+  if(!lyricsOpen||!kLines||current<0||!tracks[current]||tracks[current].id!==kSongId)return;
+  const idx=activeLineIdx(kLines,audio.currentTime);
+  if(idx===kActive)return;
+  const b=$("lyricsBody");const kids=b.children;
+  if(kActive>=0&&kids[kActive])kids[kActive].classList.remove("active");
+  kActive=idx;
+  if(idx>=0&&kids[idx]){
+    const el=kids[idx];el.classList.add("active");
+    const br=b.getBoundingClientRect(),er=el.getBoundingClientRect();
+    const top=b.scrollTop+(er.top-br.top)-b.clientHeight/2+er.height/2;
+    b.scrollTo({top:Math.max(0,top),behavior:"smooth"});
+  }
+}
+let lyricsOpen=false;
+function updateLyrics(){
+  const t=(current>=0&&tracks[current])?tracks[current]:null;
+  if(!t){$("lyricsTitle").textContent="歌詞";$("lyricsWho").textContent="";$("lyricsBody").innerHTML='<div class="none">先點清單中的一首歌，歌詞就會顯示在這裡，可以對照著聽。</div>';return}
+  $("lyricsTitle").textContent="歌詞｜"+t.title;$("lyricsWho").textContent=t.artist||"";
+  const b=$("lyricsBody");
+  const tm=(typeof TIMING!=="undefined")?TIMING[t.id]:null;
+  kActive=-1;
+  if(tm){
+    kSongId=t.id;kLines=tm;b.innerHTML="";
+    tm.forEach(ln=>{
+      const d=document.createElement("div");d.className="kline";d.textContent=ln[1];
+      d.onclick=()=>{audio.currentTime=ln[0];audio.play().catch(()=>{})};
+      b.appendChild(d);
+    });
+    b.scrollTop=0;syncKaraoke();
+  }else{
+    kLines=null;kSongId=null;
+    if(t.lyrics)b.textContent=t.lyrics;else b.innerHTML='<div class="none">這首歌還沒有歌詞</div>';
+    b.scrollTop=0;
+  }
+}
+function toggleLyrics(){
+  lyricsOpen=!lyricsOpen;
+  $("lyricsPanel").className="card lyrics"+(lyricsOpen?" open":"");
+  $("lyricsBtn").className="ctl"+(lyricsOpen?" on":"");
+  if(lyricsOpen){updateLyrics();$("lyricsPanel").scrollIntoView({behavior:"smooth",block:"start"})}
+}
+$("lyricsBtn").onclick=toggleLyrics;
+$("lyricsBtn2").onclick=toggleLyrics;
+
+const PROXIES=[
+  u=>"https://corsproxy.link/?url="+encodeURIComponent(u),
+  u=>"https://corsproxy.site/?url="+encodeURIComponent(u),
+  u=>"https://api.allorigins.win/raw?url="+encodeURIComponent(u),
+  u=>"https://api.allorigins.win/get?url="+encodeURIComponent(u)
+];
+async function proxyFetchText(url,validate){
+  for(const p of PROXIES){
+    const pu=p(url);
+    try{
+      const r=await fetch(pu);if(!r.ok)continue;
+      let txt=await r.text();
+      if(pu.includes("allorigins.win/get")){try{txt=JSON.parse(txt).contents||""}catch(e){continue}}
+      if(txt&&(!validate||validate(txt)))return txt;
+    }catch(e){}
+  }
+  throw new Error("proxy");
+}
+async function apiJson(path){
+  const url="https://studio-api-prod.suno.com/"+path;
+  try{const r=await fetch(url);if(r.ok)return await r.json()}catch(e){}
+  const txt=await proxyFetchText(url,t=>{try{JSON.parse(t);return true}catch(e){return false}});
+  return JSON.parse(txt);
+}
+function clipLyrics(c){try{const p=c&&c.metadata&&c.metadata.prompt;if(typeof p==="string"&&p.indexOf("\n")>=0&&p.trim().length>20)return p.trim()}catch(e){}return undefined}
+function clipToTrack(c){return{id:c.id,title:c.title||"未命名",artist:"@"+(c.handle||c.display_name||"suno"),dur:(c.metadata&&c.metadata.duration)||240,cover:c.image_url||c.image_large_url||"",audio:(c.media_urls&&c.media_urls[0]&&c.media_urls[0].url)||undefined,lyrics:clipLyrics(c)}}
+async function resolveShare(url){
+  const find=txt=>txt.match(/(song|album|hook)\/([0-9a-f]{8}-[0-9a-f-]{27,})/i)||txt.match(/@([A-Za-z0-9_.-]+)/);
+  const txt=await proxyFetchText(url,t=>!!find(t)).catch(()=>{throw new Error("share")});
+  const m=find(txt);
+  if(m)return m[0].startsWith("@")?"https://suno.com/"+m[0]:"https://suno.com/"+m[1]+"/"+m[2];
+  throw new Error("share");
+}
+async function addLink(raw){
+  let url=raw.trim();if(!url)return;
+  if(url.startsWith("@"))url="https://suno.com/"+url;
+  if(!/^https?:\/\//.test(url))url="https://"+url;
+  msg("解析中…",true);
+  try{
+    if(/suno\.com\/s\//.test(url))url=await resolveShare(url);
+    let added=[],skipped=0;
+    const push=t=>{if(tracks.some(x=>x.id===t.id))skipped++;else{tracks.push(t);added.push(t.title)}};
+    let m;
+    if(m=url.match(/song\/([0-9a-f-]{36})/i)){push(clipToTrack(await apiJson("api/clip/"+m[1])))}
+    else if(m=url.match(/hook\/([0-9a-f-]{36})/i)){const h=await apiJson("api/video/hooks/"+m[1]);push(clipToTrack(await apiJson("api/clip/"+h.original_clip_id)))}
+    else if(m=url.match(/album\/([0-9a-f-]{36})/i)){const p=await apiJson("api/playlist/"+m[1]);(p.playlist_clips||[]).slice(0,50).forEach(pc=>push(clipToTrack(pc.clip||pc)))}
+    else if(m=url.match(/suno\.com\/@([A-Za-z0-9_.-]+)/)){const p=await apiJson("api/profiles/"+m[1]+"?playlists_sort_by=created_at&clips_sort_by=created_at");(p.clips||[]).slice(0,50).forEach(c=>push(clipToTrack(c)))}
+    else throw new Error("unknown");
+    save();render();
+    msg(added.length?("已加入 "+added.length+" 首："+added.slice(0,3).join("、")+(added.length>3?"…":"")):("已在清單中（自動略過 "+skipped+" 首）"),true);
+    $("linkInput").value="";
+  }catch(e){msg("這個連結解析不到歌曲、專輯或使用者，請確認內容是公開發布，或改貼歌曲 / 專輯 / profile 頁連結。",false)}
+}
+$("addBtn").onclick=()=>addLink($("linkInput").value);
+$("linkInput").addEventListener("keydown",e=>{if(e.key==="Enter")addLink(e.target.value)});
+save();render();updateLyrics();
+</script>
+</body>
+</html>
