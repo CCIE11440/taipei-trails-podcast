@@ -98,6 +98,7 @@ footer{text-align:center;color:#7a6a4f;padding:24px 16px 40px;font-size:14px}
 <a id="nav-invite" href="invite.html">🤝 邀請碼互助</a>
 <a id="nav-fb" href="https://www.facebook.com/bayc7475" target="_blank" rel="noopener">📘 FB 粉專</a>
 <a id="nav-spotify" class="spotify-show-link" href="https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh" target="_blank" rel="noopener">🎵 Spotify</a>
+<a id="nav-apple" class="apple-show-link" href="https://podcasts.apple.com/tw/podcast/id6850995410" target="_blank" rel="noopener">🍎 Apple Podcasts</a>
 </nav>
 <main>
 <div class="tabs lang-toggle"><button class="tab active" data-lang="zh">🇹🇼 中文</button><button class="tab" data-lang="en">🌐 English</button></div>
@@ -609,6 +610,9 @@ document.querySelectorAll(".lang-toggle .tab").forEach(function(b){b.onclick=fun
   // Spotify 隨語言切換：中文版連中文 show、英文版連英文 show（所有節目頁連結同步）
   document.querySelectorAll(".spotify-show-link").forEach(function(a){
     a.href=en?"https://open.spotify.com/show/65KOVyRqe0d13SRqi2ALqw":"https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh";
+  });
+  document.querySelectorAll(".apple-show-link").forEach(function(a){
+    a.href=en?"https://podcasts.apple.com/tw/podcast/id6850995769":"https://podcasts.apple.com/tw/podcast/id6850995410";
   });
   var np=document.getElementById("nav-podcast"),nr=document.getElementById("nav-reels"),nf=document.getElementById("nav-fb"),ni=document.getElementById("nav-invite");
   if(np)np.textContent=en?"🎧 Podcast Episodes":"🎧 Podcast 集數";
