@@ -5,7 +5,7 @@
   links.forEach(function (link) {
     function layoutIcon() {
       if (link.querySelector('.xmas-v2-label')) return;
-      var match = link.textContent.trim().match(/^(🎧|🎬|🤝|📘|🎵)\s+(.+)$/u);
+      var match = link.textContent.trim().match(/^(🎧|🎬|🤝|📘|🎵|🍎)\s+(.+)$/u);
       if (!match) return;
       var icon = document.createElement('span');
       icon.className = 'xmas-v2-icon';
