@@ -96,14 +96,19 @@ AVATARS.forEach(function(a){
 });
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 var TEAM=["Z70D9S","YLWQG1","P3IIWM","9NWBS7"];
+var teamPtr=0;
 function draw(){
   function sh(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
-  var team=sh(PEOPLE.filter(function(p){return TEAM.indexOf(p.code)>=0;}));
-  var rest=sh(PEOPLE.filter(function(p){return TEAM.indexOf(p.code)<0;}));
+  var first=null;
+  for(var k=0;k<TEAM.length;k++){
+    var cand=TEAM[(teamPtr+k)%TEAM.length];
+    var hit=PEOPLE.filter(function(p){return p.code===cand;});
+    if(hit.length){first=hit[0];teamPtr=(teamPtr+k+1)%TEAM.length;break;}
+  }
+  var pool=sh(PEOPLE.filter(function(p){return !first||p.code!==first.code;}));
   var five=[];
-  if(team.length)five.push(team[0]);
-  five=five.concat(rest.slice(0,5-five.length));
-  if(five.length<5)five=five.concat(team.slice(1,1+5-five.length));
+  if(first)five.push(first);
+  five=five.concat(pool.slice(0,5-five.length));
   document.getElementById("people").innerHTML=five.map(function(p){
     var gh=(p.github&&/^https:\/\//.test(p.github))?'<div style="margin-top:8px;word-break:break-all"><a href="'+esc(p.github)+'" target="_blank" rel="noopener">'+T("githubLink")+'<br>'+esc(p.github)+'</a></div>':'';
     return '<div class="person"><div class="ava">'+esc(p.avatar)+'</div><div class="name">'+esc(p.name)+'</div><div class="code">'+esc(p.code)+'</div><button data-code="'+esc(p.code)+'">'+T("copy")+'</button>'+gh+'</div>';
