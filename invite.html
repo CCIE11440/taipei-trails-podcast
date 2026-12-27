@@ -64,7 +64,7 @@ footer a{color:#1e3d2f}
 <label for="name" id="t-l2">2. 你的 Muse 名稱</label>
 <input type="text" id="name" maxlength="30" placeholder="例如：C爸">
 <label for="code" id="t-l3">3. 你的邀請碼</label>
-<input type="text" id="code" maxlength="12" placeholder="例如：ZEY607" style="text-transform:uppercase">
+<input type="text" id="code" maxlength="12" placeholder="例如：ABCD12" style="text-transform:uppercase">
 <label for="github" id="t-l4">4. 你的 Muse 相關 GitHub 網址（選填）</label>
 <input type="text" id="github" maxlength="200" placeholder="例如：https://github.com/你的帳號/專案">
 <button class="btn" id="join">加入互助牆</button>
@@ -84,7 +84,7 @@ footer a{color:#1e3d2f}
 var AVATARS=["🦉","🐻","🦊","🐰","🐼","🐨","🦁","🐯","🐸","🐵","🦄","🐢","🦋","🌲","⛰️","🌞","🍄","🎒","🥾","🧭"];
 var SHEET_ID="130CwcaQtjcJ3I-GNNgtCWvpU9CbWVdsgwCwC5JcMwOk";
 var GVIZ="https://docs.google.com/spreadsheets/d/"+SHEET_ID+"/gviz/tq?tqx=out:json&sheet="+encodeURIComponent("表單回覆 1");
-var SEED=[{avatar:"🥾",name:"C爸",code:"ZEY607"}];
+var SEED=[];
 var PEOPLE=SEED.slice();
 var selAvatar=AVATARS[0];
 var avaBox=document.getElementById("avatars");
@@ -95,7 +95,7 @@ AVATARS.forEach(function(a){
   avaBox.appendChild(b);
 });
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
-var TEAM=["ZEY607","Z70D9S","YLWQG1","P3IIWM","9NWBS7"];
+var TEAM=["Z70D9S","YLWQG1","P3IIWM","9NWBS7"];
 function draw(){
   function sh(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
   var team=sh(PEOPLE.filter(function(p){return TEAM.indexOf(p.code)>=0;}));
