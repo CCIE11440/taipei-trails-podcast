@@ -115,10 +115,12 @@ html[lang="en"] .xmas-home .hero-logo p{font-size:clamp(.61rem,2.6vw,1rem)}
 .xmas-theme nav.site-nav a.active{outline:2px solid #fff;outline-offset:1px}
 .xmas-theme nav.site-nav a:active{transform:translateY(1px);filter:brightness(.95)}
 .xmas-home nav.site-nav {
+  display:grid;
   width:min(100%,770px);padding:3px 14px 5px;gap:8px 11px;
   grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;
   margin:0 auto;
 }
+.xmas-theme nav.site-nav a[href*="podcasts.apple.com"]{--pill-top:#b06bd6;--pill-mid:#7d2ae8;--pill-bottom:#4a148c;--pill-glow:#d8a7ff;--pill-edge:#f0dcff}
 .xmas-home nav.site-nav a{grid-column:auto!important}
 .xmas-home nav.site-nav a:last-child{
  grid-column:auto!important;width:auto;min-width:0;justify-self:stretch;
