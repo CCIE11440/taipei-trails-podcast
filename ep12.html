@@ -225,10 +225,10 @@ document.querySelectorAll(".lang-toggle .tab").forEach(function(b){b.onclick=fun
     a.href=en?"https://podcasts.apple.com/tw/podcast/id6850995769":"https://podcasts.apple.com/tw/podcast/id6850995410";
   });
   var np=document.getElementById("nav-podcast"),nr=document.getElementById("nav-reels"),nf=document.getElementById("nav-fb"),ni=document.getElementById("nav-invite");
-  if(np)np.textContent=en?"🎧 Podcast Episodes":"🎧 Podcast 集數";
-  if(nr)nr.textContent=en?"🎬 Hiking Knowledge Reels":"🎬 登山知識 Reel";
-  if(nf)nf.textContent=en?"📘 Facebook Page":"📘 FB 粉專";
-  if(ni)ni.textContent=en?"🤝 Invite Code Exchange":"🤝 邀請碼互助";
+  if(np)np.querySelector(".nav-label").textContent=en?"Podcast Episodes":"Podcast 集數";
+  if(nr)nr.querySelector(".nav-label").textContent=en?"Hiking Knowledge Reels":"登山知識 Reel";
+  if(nf)nf.querySelector(".nav-label").textContent=en?"Facebook Page":"FB 粉專";
+  if(ni)ni.querySelector(".nav-label").textContent=en?"Invite Code Exchange":"邀請碼互助";
 }});
 var copyEn=document.getElementById("copybtn-en");
 if(copyEn)copyEn.onclick=function(){
