@@ -11,6 +11,11 @@
     <description>每天早上 6:30 一集，一次走一條台灣步道，涵蓋台灣各地步道：交通、登山口、周邊美食、風景名勝、歷史沿革、難易度與階梯、距離走法與高度變化。主持 C爸與小晴。官網（集數、逐字稿、實景照片、下山美食地圖5-6家評分評論數與Google Map連結）：https://ccie11440.github.io/taipei-trails-podcast/ 本節目主持聲音為 AI 生成。笑聲由ElevenLabs生成。</description>
     <atom:link href="https://ccie11440.github.io/taipei-trails-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <podcast:guid>14a4c8f0-d63f-4e5d-b0e4-c78c7f575614</podcast:guid>
+    <podcast:locked owner="fatfathacker@gmail.com">no</podcast:locked>
+    <podcast:medium>podcast</podcast:medium>
+    <podcast:person group="cast" role="host">C爸</podcast:person>
+    <podcast:person group="cast" role="co-host">小晴</podcast:person>
+    <podcast:location>Taiwan</podcast:location>
     <itunes:author>C爸與小晴</itunes:author>
     <itunes:owner>
       <itunes:name>C爸</itunes:name>
@@ -40,6 +45,7 @@
       <itunes:duration>00:10:50</itunes:duration>
       <itunes:episode>16</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep16.html" type="text/html"/>
     </item>
     <item>
       <title>[EP15] 基隆仁愛紅淡山：台鐵三坑站直達的小百岳，雨後階梯濕滑先顧安全</title>
@@ -50,6 +56,7 @@
       <itunes:duration>00:13:01</itunes:duration>
       <itunes:episode>15</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep15.html" type="text/html"/>
     </item>
     <item>
       <title>[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾</title>
@@ -60,6 +67,7 @@
       <itunes:duration>00:12:12</itunes:duration>
       <itunes:episode>14</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep14.html" type="text/html"/>
     </item>
     <item>
       <title>[EP13] 台北內湖金面山：拉繩攀岩登剪刀石，360度展望台北盆地</title>
@@ -70,6 +78,7 @@
       <itunes:duration>00:11:22</itunes:duration>
       <itunes:episode>13</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep13.html" type="text/html"/>
     </item>
     <item>
       <title>[EP12] 苗栗三義火炎山：台版大峽谷與崖壁退縮警示</title>
@@ -80,6 +89,7 @@
       <itunes:duration>00:12:12</itunes:duration>
       <itunes:episode>12</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep12.html" type="text/html"/>
     </item>
     <item>
       <title>[EP11] 平溪孝子山三峰：鋼梯上的小黃山與情侶的約定</title>
@@ -90,6 +100,7 @@
       <itunes:duration>00:11:29</itunes:duration>
       <itunes:episode>11</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep11.html" type="text/html"/>
     </item>
     <item>
       <title>[EP10] 三峽大板根步道：付費雨林三環、溫泉套票與末班車全攻略</title>
@@ -100,6 +111,7 @@
       <itunes:duration>00:14:24</itunes:duration>
       <itunes:episode>10</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep10.html" type="text/html"/>
     </item>
     <item>
       <title>[EP9] 台北文山指南宮千階：竹柏參道一千兩百階上仙公廟</title>
@@ -110,6 +122,7 @@
       <itunes:duration>00:11:46</itunes:duration>
       <itunes:episode>9</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep9.html" type="text/html"/>
     </item>
     <item>
       <title>[EP8] 宜蘭抹茶山聖母登山步道：通天橋後一點六公里的綠色山稜</title>
@@ -120,6 +133,7 @@
       <itunes:duration>00:11:55</itunes:duration>
       <itunes:episode>8</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep8.html" type="text/html"/>
     </item>
     <item>
       <title>[EP7] 仙跡岩步道：景美牌樓上山，眺遠亭看101</title>
@@ -130,6 +144,7 @@
       <itunes:duration>00:10:11</itunes:duration>
       <itunes:episode>7</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep7.html" type="text/html"/>
     </item>
     <item>
       <title>[EP6] 飛鳳山步道：芎林小百岳與假日限定咖啡</title>
@@ -140,6 +155,7 @@
       <itunes:duration>00:09:28</itunes:duration>
       <itunes:episode>6</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep6.html" type="text/html"/>
     </item>
     <item>
       <title>[EP5] 大坑九號步道：邊爬邊逛的台中市集山</title>
@@ -150,6 +166,7 @@
       <itunes:duration>00:09:37</itunes:duration>
       <itunes:episode>5</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep5.html" type="text/html"/>
     </item>
     <item>
       <title>[EP4] 東眼山步道：柳杉林裡的小百岳</title>
@@ -160,6 +177,7 @@
       <itunes:duration>00:13:05</itunes:duration>
       <itunes:episode>4</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep4.html" type="text/html"/>
     </item>
     <item>
       <title>[EP3] 虎山親山步道：一零一一路陪你上山</title>
@@ -170,6 +188,7 @@
       <itunes:duration>00:09:50</itunes:duration>
       <itunes:episode>3</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep3.html" type="text/html"/>
     </item>
     <item>
       <title>[EP2] 軍艦岩親山步道：北投山頂的白色艦艇</title>
@@ -180,6 +199,7 @@
       <itunes:duration>00:10:11</itunes:duration>
       <itunes:episode>2</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep2.html" type="text/html"/>
     </item>
     <item>
       <title>[EP1] 劍潭山親山步道：捷運站旁的小百岳</title>
@@ -190,6 +210,7 @@
       <itunes:duration>00:09:39</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep1.html" type="text/html"/>
     </item>
   </channel>
 </rss>
