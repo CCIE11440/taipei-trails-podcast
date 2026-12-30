@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-     xmlns:atom="http://www.w3.org/2005/Atom">
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>Taiwan Trails with Papa C</title>
     <link>https://ccie11440.github.io/taipei-trails-podcast/</link>
@@ -9,6 +10,12 @@
     <copyright>© 2026 跟著C爸走步道</copyright>
     <description>One Taiwan trail every morning at 6:30 Taiwan time: how to get there, which trailhead to choose, post-hike food, scenery, history, difficulty, distance and elevation. Hosted by Papa C and Sunny. Website with episodes, transcripts and post-hike food maps (5-6 places with ratings, review counts and Google Maps links): https://ccie11440.github.io/taipei-trails-podcast/ Host voices are AI-generated. Laughter generated with ElevenLabs.</description>
     <atom:link href="https://ccie11440.github.io/taipei-trails-podcast/feed-en.xml" rel="self" type="application/rss+xml"/>
+    <podcast:guid>512fc22e-ecc8-43cc-b730-1a322257c21c</podcast:guid>
+    <podcast:locked owner="fatfathacker@gmail.com">no</podcast:locked>
+    <podcast:medium>podcast</podcast:medium>
+    <podcast:person group="cast" role="host">Papa C</podcast:person>
+    <podcast:person group="cast" role="co-host">Sunny</podcast:person>
+    <podcast:location>Taiwan</podcast:location>
     <itunes:author>Papa C and Sunny</itunes:author>
     <itunes:owner>
       <itunes:name>Papa C</itunes:name>
@@ -38,6 +45,7 @@
       <itunes:duration>00:11:48</itunes:duration>
       <itunes:episode>16</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep16-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP15] Hongdan Mountain, Ren'ai, Keelung: A Xiao Bai Yue Right Above Sankeng Station — Mind the Slippery Steps After Rain</title>
@@ -48,6 +56,7 @@
       <itunes:duration>00:14:11</itunes:duration>
       <itunes:episode>15</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep15-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP14] Hemei Mountain, Xindian: Little Red Cliff over Bitan and the Last Hand-Pulled Ferry</title>
@@ -58,6 +67,7 @@
       <itunes:duration>00:12:44</itunes:duration>
       <itunes:episode>14</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep14-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP13] Jinmian Mountain, Neihu: Scissors Rock Scramble</title>
@@ -68,6 +78,7 @@
       <itunes:duration>00:11:49</itunes:duration>
       <itunes:episode>13</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep13-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP12] Huoyanshan, Sanyi Miaoli: Taiwan's Grand Canyon and the Retreating Cliffs</title>
@@ -78,6 +89,7 @@
       <itunes:duration>00:12:46</itunes:duration>
       <itunes:episode>12</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep12-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP11] Pingxi Crags: Xiaozishan's Steel Ladder, Three Peaks and a Couple's Promise</title>
@@ -88,6 +100,7 @@
       <itunes:duration>00:12:42</itunes:duration>
       <itunes:episode>11</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep11-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP10] Dabangan Forest Trail, Sanxia: Paid Rainforest Loops, Hot Spring Packages and Last Buses</title>
@@ -98,6 +111,7 @@
       <itunes:duration>00:15:29</itunes:duration>
       <itunes:episode>10</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep10-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP9] Zhinan Temple Thousand Steps, Taipei: Twelve Hundred Stone Steps to the Immortal's Temple</title>
@@ -108,6 +122,7 @@
       <itunes:duration>00:13:11</itunes:duration>
       <itunes:episode>9</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep9-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP8] Matcha Mountain, Yilan: The Steep Green Ridge of the Shengmu Trail</title>
@@ -118,6 +133,7 @@
       <itunes:duration>00:12:59</itunes:duration>
       <itunes:episode>8</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep8-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP7] Xianjiyan Trail: Up from Jingmei Archway to Taipei 101 Views</title>
@@ -128,6 +144,7 @@
       <itunes:duration>00:10:39</itunes:duration>
       <itunes:episode>7</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep7-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP6] Feifeng Mountain: Qionglin's Small Peak and a Weekends-Only Cafe</title>
@@ -138,6 +155,7 @@
       <itunes:duration>00:09:58</itunes:duration>
       <itunes:episode>6</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep6-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP5] Dakeng Trail No. 9: Taichung's Market Mountain</title>
@@ -148,6 +166,7 @@
       <itunes:duration>00:09:37</itunes:duration>
       <itunes:episode>5</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep5-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP4] Dongyan Mountain: Cedar Cathedral, Ancient Fossils, and a Peach Smoothie Finish</title>
@@ -158,6 +177,7 @@
       <itunes:duration>00:13:46</itunes:duration>
       <itunes:episode>4</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep4-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP3] Tiger Mountain: Taipei One-Oh-One Views and a Hulin Street Feast</title>
@@ -168,6 +188,7 @@
       <itunes:duration>00:10:43</itunes:duration>
       <itunes:episode>3</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep3-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP2] Battleship Rock: Four Ways Up Beitou's Stone Warship</title>
@@ -178,6 +199,7 @@
       <itunes:duration>00:09:49</itunes:duration>
       <itunes:episode>2</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep2-en.html" type="text/html"/>
     </item>
     <item>
       <title>[EP1] Jiantan Mountain: Planes Above, Night Market Below</title>
@@ -188,6 +210,7 @@
       <itunes:duration>00:09:15</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
+          <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep1-en.html" type="text/html"/>
     </item>
   </channel>
 </rss>
