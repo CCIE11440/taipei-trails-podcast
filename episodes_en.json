@@ -11,7 +11,8 @@
    "publishedAt": "2026-12-10",
    "title": "Jiantan Mountain: Planes Above, Night Market Below",
    "transcript": "~/workspace/goals/podcast/hidden_files/english/ep01-en/script.txt",
-   "spotifyUrl": "https://open.spotify.com/episode/0sh4XGKqoh9cx0quO81kDT"
+   "spotifyUrl": "https://open.spotify.com/episode/0sh4XGKqoh9cx0quO81kDT",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep1-jiantan-mountain-planes-above-night-market-below/id6850995769?i=1000808995972&uo=4"
   },
   {
    "audioFile": "~/workspace/goals/podcast/files/TaiwanTrails-Ep02-BattleshipRock-EN.mp3",
@@ -23,7 +24,8 @@
    "publishedAt": "2026-12-11",
    "title": "Battleship Rock: Four Ways Up Beitou's Stone Warship",
    "transcript": "~/workspace/goals/podcast/hidden_files/english/ep02-en/script.txt",
-   "spotifyUrl": "https://open.spotify.com/episode/7EXeKM1pLvD5CCKYM045X1"
+   "spotifyUrl": "https://open.spotify.com/episode/7EXeKM1pLvD5CCKYM045X1",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep2-battleship-rock-four-ways-up-beitous-stone-warship/id6850995769?i=1000808995950&uo=4"
   },
   {
    "audioFile": "~/workspace/goals/podcast/files/TaiwanTrails-Ep03-TigerMountain-EN.mp3",
@@ -35,55 +37,60 @@
    "publishedAt": "2026-12-11",
    "title": "Tiger Mountain: Taipei One-Oh-One Views and a Hulin Street Feast",
    "transcript": "~/workspace/goals/podcast/hidden_files/english/ep03-en/script.txt",
-   "spotifyUrl": "https://open.spotify.com/episode/0HBp7VkBNX2ZCmFdd5vSMv"
+   "spotifyUrl": "https://open.spotify.com/episode/0HBp7VkBNX2ZCmFdd5vSMv",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep3-tiger-mountain-taipei-one-oh-one-views-and-a/id6850995769?i=1000808995892&uo=4"
   },
   {
    "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep04-en-v2.mp3",
    "countyEn": "Taoyuan",
-   "description": "Papa C, Sunny and guest Hui hike Dongyan Mountain in Fuxing, Taoyuan: trailheads, Japanese cedar forest, fossil and forestry history, Dongman Trail warning, post-hike food, trekking pole tips and brand chat. Laughter generated with ElevenLabs.",
+   "description": "Papa C, Sunny and guest Hui hike Dongyan Mountain in Fuxing, Taoyuan: trailheads, Japanese cedar forest, fossil and forestry history, Dongman Trail warning, post-hike food, trekking pole tips and brand chat.\n\nLaughter generated with ElevenLabs.",
    "districtEn": "Fuxing District",
    "durationSeconds": 826,
    "number": 4,
    "publishedAt": "2026-12-12",
    "title": "Dongyan Mountain: Cedar Cathedral, Ancient Fossils, and a Peach Smoothie Finish",
    "transcript": "~/workspace/goals/podcast/hidden_files/english/ep04-en-v2/script-clean.txt",
-   "spotifyUrl": "https://open.spotify.com/episode/4dQNqJBHG1VJN1GmvsmWaE"
+   "spotifyUrl": "https://open.spotify.com/episode/4dQNqJBHG1VJN1GmvsmWaE",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep4-dongyan-mountain-cedar-cathedral-ancient-fossils/id6850995769?i=1000808995971&uo=4"
   },
   {
    "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep05-en-v2.mp3",
    "countyEn": "Taichung",
-   "description": "Papa C, Sunny and real guest Lian hike Dakeng Trail No. 9 in Beitun, Taichung: Lian has hiked Dakeng more than twenty times, Trail 9 market and gentle family slope, wooden viewing platforms and Ningjinghai Guanyin Pavilion, light breakfast tip, Lao Yu Zai taro balls with milkfish ball soup, Zhutousan fried cakes and oyster fritters, bus transfers and Uber advice, hiking shoe tips. Laughter generated with ElevenLabs.",
+   "description": "Papa C, Sunny and real guest Lian hike Dakeng Trail No. 9 in Beitun, Taichung: Lian has hiked Dakeng more than twenty times, Trail 9 market and gentle family slope, wooden viewing platforms and Ningjinghai Guanyin Pavilion, light breakfast tip, Lao Yu Zai taro balls with milkfish ball soup, Zhutousan fried cakes and oyster fritters, bus transfers and Uber advice, hiking shoe tips.\n\nLaughter generated with ElevenLabs.",
    "districtEn": "Beitun District",
    "durationSeconds": 577,
    "number": 5,
    "publishedAt": "2026-12-12",
    "title": "Dakeng Trail No. 9: Taichung's Market Mountain",
    "transcript": "~/workspace/goals/podcast/hidden_files/english/ep05-en-v2/script-clean.txt",
-   "spotifyUrl": "https://open.spotify.com/episode/0pZnf8VglPZvXjRONPiXOI"
+   "spotifyUrl": "https://open.spotify.com/episode/0pZnf8VglPZvXjRONPiXOI",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep5-dakeng-trail-no-9-taichungs-market-mountain/id6850995769?i=1000808996021&uo=4"
   },
   {
    "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep06-en-v2.mp3",
    "countyEn": "Hsinchu County",
    "districtEn": "Qionglin Township",
-   "description": "Papa C, Sunny and real guest Wen hike Feifeng Mountain in Qionglin, Hsinchu: weekly local experience, up the 1800 route and down the 2800, Taipei 101 from Guanyiting, the renovated 900 meter platform, weekends-only cafe with seasonal green mango and kumquats, a hidden triangulation point by the water tower, transport with no direct bus, and post-hike food. Laughter generated with ElevenLabs.",
+   "description": "Papa C, Sunny and real guest Wen hike Feifeng Mountain in Qionglin, Hsinchu: weekly local experience, up the 1800 route and down the 2800, Taipei 101 from Guanyiting, the renovated 900 meter platform, weekends-only cafe with seasonal green mango and kumquats, a hidden triangulation point by the water tower, transport with no direct bus, and post-hike food.\n\nLaughter generated with ElevenLabs.",
    "durationSeconds": 598,
    "number": 6,
    "publishedAt": "2026-12-13",
    "title": "Feifeng Mountain: Qionglin's Small Peak and a Weekends-Only Cafe",
    "transcript": "~/workspace/goals/podcast/hidden_files/english/ep06-en-v2/script-clean.txt",
-   "spotifyUrl": "https://open.spotify.com/episode/4HVE20ERQriqoBorJJuWac"
+   "spotifyUrl": "https://open.spotify.com/episode/4HVE20ERQriqoBorJJuWac",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep6-feifeng-mountain-qionglins-small-peak-and/id6850995769?i=1000808995866&uo=4"
   },
   {
    "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep07-en.mp3",
    "countyEn": "Taipei",
-   "description": "Papa C, Sunny and real guest Ahua hike Xianjiyan Trail in Jingmei, Taipei: about once a month, mornings with her husband, twice watching Taipei 101 New Year fireworks from the trail, Jingxing Road archway, Xianjiyan Temple, Tiaoyuan Pavilion, Tung Blossom Platform, casual walking, Jinghou Street breakfast and Jingmei food, Gaia GPS offline maps, sock tips. Laughter generated with ElevenLabs.",
+   "description": "Papa C, Sunny and real guest Ahua hike Xianjiyan Trail in Jingmei, Taipei: about once a month, mornings with her husband, twice watching Taipei 101 New Year fireworks from the trail, Jingxing Road archway, Xianjiyan Temple, Tiaoyuan Pavilion, Tung Blossom Platform, casual walking, Jinghou Street breakfast and Jingmei food, Gaia GPS offline maps, sock tips.\n\nLaughter generated with ElevenLabs.",
    "districtEn": "Wenshan District",
    "durationSeconds": 639,
    "number": 7,
    "publishedAt": "2026-12-14",
    "title": "Xianjiyan Trail: Up from Jingmei Archway to Taipei 101 Views",
    "transcript": "~/workspace/goals/podcast/hidden_files/english/ep07-en/script-clean.txt",
-   "spotifyUrl": "https://open.spotify.com/episode/4sRqaqp0jctQoJJEJkvkIp"
+   "spotifyUrl": "https://open.spotify.com/episode/4sRqaqp0jctQoJJEJkvkIp",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep7-xianjiyan-trail-up-from-jingmei-archway-to-taipei/id6850995769?i=1000808995996&uo=4"
   },
   {
    "number": 8,
@@ -94,8 +101,9 @@
    "publishedAt": "2026-12-15",
    "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep08-en.mp3",
    "transcript": "~/workspace/goals/podcast/hidden_files/english/ep08-en/script-clean.txt",
-   "description": "Papa C and Sunny hike Matcha Mountain (Shengmu Hiking Trail) in Jiaoxi, Yilan: 5.6 km one way from Wufengqi, 11.2 km round trip in 5 to 7 hours, the steep final 1.6 km after Tongtian Bridge, Mount Sanjiaolun minor peak No. 83; train to Jiaoxi Station plus Taiwan Tourist Shuttle Green 11A, last-bus and taxi backup plans, Brother Ba Ruishi and the 1980 apparition story, Jiaoxi food, compression tights tips. Laughter generated with ElevenLabs.",
-   "spotifyUrl": "https://open.spotify.com/episode/7wAJXqh0tv0dyxEIgHDHwj"
+   "description": "Papa C and Sunny hike Matcha Mountain (Shengmu Hiking Trail) in Jiaoxi, Yilan: 5.6 km one way from Wufengqi, 11.2 km round trip in 5 to 7 hours, the steep final 1.6 km after Tongtian Bridge, Mount Sanjiaolun minor peak No. 83; train to Jiaoxi Station plus Taiwan Tourist Shuttle Green 11A, last-bus and taxi backup plans, Brother Ba Ruishi and the 1980 apparition story, Jiaoxi food, compression tights tips.\n\nLaughter generated with ElevenLabs.",
+   "spotifyUrl": "https://open.spotify.com/episode/7wAJXqh0tv0dyxEIgHDHwj",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep8-matcha-mountain-yilan-the-steep-green-ridge/id6850995769?i=1000808995997&uo=4"
   },
   {
    "number": 9,
@@ -106,8 +114,9 @@
    "publishedAt": "2026-12-15",
    "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep09-en.mp3",
    "transcript": "~/workspace/goals/podcast/hidden_files/english/ep09-en/script-clean.txt",
-   "description": "Papa C and Sunny climb the Zhinan Temple Thousand Steps Trail in Wenshan, Taipei: about 1,200 steps over roughly 1 km from the Lane 33, Section 3, Zhinan Road arch, finishing point-to-point on the Maokong Gondola. Buses to National Chengchi University, last buses 530 at 22:15 and Brown 5 at 22:55, gondola hours, EasyCard and Google Maps keywords. Lingxiao Hall is restricted after the August 2026 fire; Chunyang and Daxiong Halls remain open via the Harmony Path. Founded in 1890, enshrining Lu Dongbin. Host voices are AI generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30; please share!",
-   "spotifyUrl": "https://open.spotify.com/episode/4VR6XEw26bwFEtDrmrL9Bj"
+   "description": "Papa C and Sunny climb the Zhinan Temple Thousand Steps Trail in Wenshan, Taipei: about 1,200 steps over roughly 1 km from the Lane 33, Section 3, Zhinan Road arch, finishing point-to-point on the Maokong Gondola. Buses to National Chengchi University, last buses 530 at 22:15 and Brown 5 at 22:55, gondola hours, EasyCard and Google Maps keywords.\n\nLingxiao Hall is restricted after the August 2026 fire; Chunyang and Daxiong Halls remain open via the Harmony Path.\n\nFounded in 1890, enshrining Lu Dongbin.\n\nHost voices are AI generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30; please share!",
+   "spotifyUrl": "https://open.spotify.com/episode/4VR6XEw26bwFEtDrmrL9Bj",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep9-zhinan-temple-thousand-steps-taipei-twelve-hundred/id6850995769?i=1000808995840&uo=4"
   },
   {
    "number": 10,
@@ -118,8 +127,9 @@
    "publishedAt": "2026-12-16",
    "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep10-en.mp3",
    "transcript": "~/workspace/goals/podcast/hidden_files/english/ep10-en/script-clean.txt",
-   "description": "Papa C and Sunny walk the paid Dabangan forest trail in Sanxia, New Taipei: Loop One 30 minutes for families, Loop Two 60 to 90 minutes, Loop Three 90 to 120 minutes for a challenge. Tickets NT$250 full, NT$200 student and military, NT$150 concession, forest open 08:00 to 17:00. Day-trip packages from NT$550 weekdays with outdoor spa, an overnight stay at The Great Roots Forestry Spa Resort with room rates, the weekend Hot Spring Bus last return at 17:00 and bus 807 to Chajiao Dabangan Station, EasyCard and Google Maps keywords, six Sanxia Old Street food picks, plus how to choose between Dabangan, Dongyanshan and Manyueyuan and how to combine them. Prices checked 2026-12-16; confirm on the official website. Host voices are AI generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30; please share!",
-   "spotifyUrl": "https://open.spotify.com/episode/4gof5gT3L8oVTocLPamsxQ"
+   "description": "Papa C and Sunny walk the paid Dabangan forest trail in Sanxia, New Taipei: Loop One 30 minutes for families, Loop Two 60 to 90 minutes, Loop Three 90 to 120 minutes for a challenge. Tickets NT$250 full, NT$200 student and military, NT$150 concession, forest open 08:00 to 17:00.\n\nDay-trip packages from NT$550 weekdays with outdoor spa, an overnight stay at The Great Roots Forestry Spa Resort with room rates, the weekend Hot Spring Bus last return at 17:00 and bus 807 to Chajiao Dabangan Station, EasyCard and Google Maps keywords, six Sanxia Old Street food picks, plus how to choose between Dabangan, Dongyanshan and Manyueyuan and how to combine them.\n\nPrices checked 2026-12-16; confirm on the official website. Host voices are AI generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30; please share!",
+   "spotifyUrl": "https://open.spotify.com/episode/4gof5gT3L8oVTocLPamsxQ",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep10-dabangan-forest-trail-sanxia-paid-rainforest-loops/id6850995769?i=1000808995919&uo=4"
   },
   {
    "number": 11,
@@ -130,8 +140,9 @@
    "publishedAt": "2026-12-17",
    "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep11-en.mp3",
    "transcript": "~/workspace/goals/podcast/hidden_files/english/ep11-en/script-clean.txt",
-   "description": "Papa C and Sunny hike the Pingxi Crags in New Taipei with fictional guests Jason and Ting-yu, a 22-year-old university couple: Xiaozishan (360 m) with its near-vertical steel ladder and five-to-six-person summit, Cimu Peak (410 m) with steps carved into rock, and Putuoshan (450 m). The Jing'an Road trailhead is closed for renovation; enter via the Xiaozishan Trailhead Parking Lot (no official reopening date). Pingxi Line trains from Ruifang (last return from Pingxi 20:36), bus 795 from MRT Taipei Zoo Station, bus 846, driving and taxi warnings, five post-hike food picks in Pingxi, Jingtong and Shifen with ratings checked 2026-12-17, and a hornet safety tip. Host and guest voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!",
-   "spotifyUrl": "https://open.spotify.com/episode/6DEFT6LyzfYw787uTDmdEC"
+   "description": "Papa C and Sunny hike the Pingxi Crags in New Taipei with fictional guests Jason and Ting-yu, a 22-year-old university couple: Xiaozishan (360 m) with its near-vertical steel ladder and five-to-six-person summit, Cimu Peak (410 m) with steps carved into rock, and Putuoshan (450 m).\n\nThe Jing'an Road trailhead is closed for renovation; enter via the Xiaozishan Trailhead Parking Lot (no official reopening date).\n\nPingxi Line trains from Ruifang (last return from Pingxi 20:36), bus 795 from MRT Taipei Zoo Station, bus 846, driving and taxi warnings, five post-hike food picks in Pingxi, Jingtong and Shifen with ratings checked 2026-12-17, and a hornet safety tip.\n\nHost and guest voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!",
+   "spotifyUrl": "https://open.spotify.com/episode/6DEFT6LyzfYw787uTDmdEC",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep11-pingxi-crags-xiaozishans-steel-ladder-three-peaks/id6850995769?i=1000808995747&uo=4"
   },
   {
    "number": 12,
@@ -142,8 +153,9 @@
    "publishedAt": "2026-12-18",
    "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep12-en.mp3",
    "transcript": "~/workspace/goals/podcast/hidden_files/ep12-huoyanshan/script-en-tts.txt",
-   "description": "Papa C and Sunny hike Huoyanshan (Fire Mountain) in Sanyi, Miaoli: Small Hundred Peaks #035, a 6.4 km loop from 223 m to the 602 m summit (marker 159), past the Small Canyon and Grand Canyon viewpoints. Safety first: the Forestry and Nature Conservation Agency reported on Dec 3, 2026 that the cliffs retreat up to 2.6 m per year, with green/yellow/red risk poles on site. Transport in detail: TRA Sanyi Station plus taxi (about 10 min), bus 839 from Tai'an Station and bus 5818 from Yuanli Station to Bogongkeng (last return bus 18:20), driving via Sanyi Interchange, free parking under the freeway bridge and Zhengsong Lot NT$50. The trail needs no permit, but the erosion gullies of the 1986 nature reserve do (apply 5-60 days ahead; fines NT$30,000-150,000). Six post-hike Hakka restaurants in Sanyi and Shengxing, all rated 3.5+ with 100+ reviews checked 2026-12-18, a knee-friendly descent tip, and Hiking Biji route 387. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!",
-   "spotifyUrl": "https://open.spotify.com/episode/66S8CObQjfDMZS4AGGAY8T"
+   "description": "Papa C and Sunny hike Huoyanshan (Fire Mountain) in Sanyi, Miaoli: Small Hundred Peaks #035, a 6.4 km loop from 223 m to the 602 m summit (marker 159), past the Small Canyon and Grand Canyon viewpoints.\n\nSafety first: the Forestry and Nature Conservation Agency reported on Dec 3, 2026 that the cliffs retreat up to 2.6 m per year, with green/yellow/red risk poles on site.\n\nTransport in detail: TRA Sanyi Station plus taxi (about 10 min), bus 839 from Tai'an Station and bus 5818 from Yuanli Station to Bogongkeng (last return bus 18:20), driving via Sanyi Interchange, free parking under the freeway bridge and Zhengsong Lot NT$50.\n\nThe trail needs no permit, but the erosion gullies of the 1986 nature reserve do (apply 5-60 days ahead; fines NT$30,000-150,000).\n\nSix post-hike Hakka restaurants in Sanyi and Shengxing, all rated 3.5+ with 100+ reviews checked 2026-12-18, a knee-friendly descent tip, and Hiking Biji route 387.\n\nHost voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!",
+   "spotifyUrl": "https://open.spotify.com/episode/66S8CObQjfDMZS4AGGAY8T",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep12-huoyanshan-sanyi-miaoli-taiwans-grand-canyon-and/id6850995769?i=1000808995865&uo=4"
   },
   {
    "number": 13,
@@ -154,8 +166,9 @@
    "publishedAt": "2026-12-19",
    "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep13-en.mp3",
    "transcript": "~/workspace/goals/podcast/hidden_files/ep13-jinmianshan/script-en-tts.txt",
-   "description": "Papa C and Sunny hike Jinmian Mountain in Neihu, Taipei: a 2.3 km trail (3 km full network) from the Lane 136 Huanshan Road trailhead, ten to fifteen minutes from MRT Xihu Station (BR16, Exit 1, EasyCard, Google Maps keyword Jinmian Mountain Trailhead), up a roped sandstone slab past Lunjian Pavilion to Scissors Rock at 258 m, with 360-degree views over the Keelung River, Songshan Airport and Taipei 101, a listed Qing-dynasty quarry that supplied Taipei's city walls, six post-hike restaurants near Xihu Station and Lane 737 with ratings checked 2026-12-19, a three-points-of-contact roped-rock safety tip, and a Millet brand chat. No closure notice found on 2026-12-19; wet sandstone is slippery, so reschedule after rain. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!",
-   "spotifyUrl": "https://open.spotify.com/episode/2dCNwMxLgIHLljH3jdGrB3"
+   "description": "Papa C and Sunny hike Jinmian Mountain in Neihu, Taipei: a 2.3 km trail (3 km full network) from the Lane 136 Huanshan Road trailhead, ten to fifteen minutes from MRT Xihu Station (BR16, Exit 1, EasyCard, Google Maps keyword Jinmian Mountain Trailhead), up a roped sandstone slab past Lunjian Pavilion to Scissors Rock at 258 m, with 360-degree views over the Keelung River, Songshan Airport and Taipei 101, a listed Qing-dynasty quarry that supplied Taipei's city walls, six post-hike restaurants near Xihu Station and Lane 737 with ratings checked 2026-12-19, a three-points-of-contact roped-rock safety tip, and a Millet brand chat.\n\nNo closure notice found on 2026-12-19; wet sandstone is slippery, so reschedule after rain.\n\nHost voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!",
+   "spotifyUrl": "https://open.spotify.com/episode/2dCNwMxLgIHLljH3jdGrB3",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep13-jinmian-mountain-neihu-scissors-rock-scramble/id6850995769?i=1000808995969&uo=4"
   },
   {
    "number": 14,
@@ -166,8 +179,49 @@
    "publishedAt": "2026-12-20",
    "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep14-en.mp3",
    "transcript": "~/workspace/goals/podcast/hidden_files/ep14-hemeishan/script-en-tts.txt",
-   "description": "Papa C and Sunny hike Hemei Mountain in Xindian, New Taipei: a two-line trail network (green mountain line and blue waterside line, 3.2-4.8 km) from the trailhead beside Bitan Suspension Bridge, five to ten minutes from MRT Xindian Station (G01, Green Line, EasyCard, Google Maps keyword Hemei Mountain Trailhead), up to the 153 m summit and Triangulation Point No. 1005, the Little Red Cliff above Bitan, the remains of Happiness Bitan Paradise amusement park, and a finish on the Xindian Ferry, Taiwan's last hand-pulled ferry (since 1881, NT$30 cash, 06:00-19:00). Five post-hike restaurants around Bitan and Xindian Old Street with ratings checked 2026-12-20, a rain-gear and waterproof-packing tip, and a LOWA brand chat. No closure notice found on 2026-12-20; wet steps and boardwalks are slippery, so reschedule in heavy rain. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!",
-   "spotifyUrl": ""
+   "description": "Papa C and Sunny hike Hemei Mountain in Xindian, New Taipei: a two-line trail network (green mountain line and blue waterside line, 3.2-4.8 km) from the trailhead beside Bitan Suspension Bridge, five to ten minutes from MRT Xindian Station (G01, Green Line, EasyCard, Google Maps keyword Hemei Mountain Trailhead), up to the 153 m summit and Triangulation Point No. 1005, the Little Red Cliff above Bitan, the remains of Happiness Bitan Paradise amusement park, and a finish on the Xindian Ferry, Taiwan's last hand-pulled ferry (since 1881, NT$30 cash, 06:00-19:00). Five post-hike restaurants around Bitan and Xindian Old Street with ratings checked 2026-12-20, a rain-gear and waterproof-packing tip, and a LOWA brand chat.\n\nSafety update: the blue-line section from the Welcome Platform to Poetry Plaza is closed (New Taipei City Tourism Department closure list; bridge boardwalk damaged, no reopening date announced). Take the green line to the summit and back the same way, and re-check official notices before going.\n\nHost voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!",
+   "spotifyUrl": "https://open.spotify.com/episode/60wHPZKmA6ynx7zDITOWTs",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep14-hemei-mountain-xindian-little-red-cliff-over-bitan/id6850995769?i=1000808995949&uo=4"
+  },
+  {
+   "number": 15,
+   "title": "Hongdan Mountain, Ren'ai, Keelung: A Xiao Bai Yue Right Above Sankeng Station — Mind the Slippery Steps After Rain",
+   "countyEn": "Keelung City",
+   "districtEn": "Ren'ai District",
+   "durationSeconds": 851,
+   "publishedAt": "2026-12-21",
+   "audioFile": "~/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep15-en.mp3",
+   "transcript": "~/workspace/goals/podcast/hidden_files/ep15-hongdanshan/script-en-tts.txt",
+   "description": "Papa C and Sunny climb Mount Hongdan (208 m, Xiao Bai Yue No. 007, Triangulation Point No. 1024) above Keelung: three trailheads (Baoming Temple and Nantian Temple, minutes from TRA Sankeng Station; Liu Mingchuan Road beside Mingchuan Junior High School, buses 201/202 from Keelung Station), Foguang Cave temple, Baoming Temple (est. 1933), the Rotary Tower, the Five Bases view (Keelung City, Port, River, Mount Keelung and Keelung Islet), the Sino-French War Bamboo Fort site and the white Inari foxes Mixi and Mijia. Five Miaokou Night Market food stops with ratings checked 2026-12-20, an offline maps and GPX tip, and a Gregory brand chat.\n\nSafety: heavy rain on 2026-12-20 left the concrete steps slippery — grippy shoes, handrails, warm layer and rain gear; no closure notice found at recording time, re-check official notices before going.\n\nHost voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!",
+   "spotifyUrl": "https://open.spotify.com/episode/7aLQtc5Viys3f5xVlrcVPH",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep15-hongdan-mountain-renai-keelung-a-xiao-bai-yue/id6850995769?i=1000808995970&uo=4"
+  },
+  {
+   "number": 16,
+   "title": "Liyu Mountain and Yuanjue Temple Trails, Neihu, Taipei: A Two-Trail Loop Right by the MRT",
+   "countyEn": "Taipei City",
+   "districtEn": "Neihu District",
+   "durationSeconds": 708,
+   "publishedAt": "2026-12-22",
+   "audioFile": "/home/hatch/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep16-en.mp3",
+   "transcript": "/home/hatch/workspace/goals/podcast/hidden_files/ep16-liyushan/script-en-tts.txt",
+   "description": "Papa C and Sunny loop Liyu Mountain (223 m) and Yuanjue Temple trails in Neihu, Taipei: MRT Dahu Park Station Exit 1, Dagou Creek flood-control park, Yuanjue Waterfall, 500+ stone steps to Yuanjue Temple, and the miniature clay landmark world built by Mr Liu over 15 years.\n\nFour food stops near Dahu Park and Bishanyan with ratings checked 2026-12-21, a creek-safety tip and an Osprey brand chat.\n\nSafety: no closure notice found on 2026-12-21; Dagou Creek is a flood detention space — stay out of the creek after heavy rain, and re-check official notices before going.\n\nNote: this episode uses the original TTS audio without added laughter mixing. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!",
+   "spotifyUrl": "https://open.spotify.com/episode/321yKGrxSepgvpd7tG2Wc9",
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep16-liyu-mountain-and-yuanjue-temple-trails-neihu/id6850995769?i=1000808995918&uo=4"
+  },
+  {
+   "appleUrl": "https://podcasts.apple.com/tw/podcast/ep17-bailusi-mountain-neihu-taipei-an-easy-family/id6850995769?i=1000810037758&uo=4",
+   "audioFile": "/home/hatch/workspace/goals/podcast/hidden_files/self-hosted-feed/audio/ep17-en-v6.mp3",
+   "countyEn": "Taipei City",
+   "description": "Take the MRT Wenhu Line to Dahu Park Station and walk along the southeast side of Dahu Park to the Laogong Temple trailhead on Lane 35, Chenggong Road Section 5; buses also stop at Huangshigong Temple, and drivers can use the Dahu Park underground parking lot. Bailusi Mountain rises 143 m, and its roughly 1.85 km trail faces Dahu Park the whole way.\n\nThis episode climbs the north-side stone steps nicknamed the Fifty Bends Trail, passes fern-filled valleys, and reaches the summit platform overlooking Dahu Park and Jindai Bridge (the Moon Bridge), with the stories of Shisifenpi and Laogong Temple, a Fjällräven brand chat, and nine eateries for after the hike.\n\nSafety note: the trail is mostly stone steps and slabs that get slippery in the rain and after it — wear grippy shoes, slow down, and mind the sunset so you are not still on the mountain after dark.",
+   "districtEn": "Neihu District",
+   "durationSeconds": 762,
+   "number": 17,
+   "publishedAt": "2026-12-31",
+   "spotifyUrl": "https://open.spotify.com/episode/0GNRayJmLGqCOPy0Ff8Bkg",
+   "title": "Bailusi Mountain, Neihu, Taipei: An Easy Family Trail Right by MRT Dahu Park Station",
+   "transcript": "/home/hatch/workspace/goals/podcast/hidden_files/ep17-bailusishan/script-en-tts.txt",
+   "descriptionFull": "Take the MRT Wenhu Line to Dahu Park Station, walk along the southeast side of Dahu Park to Lane 35, Chenggong Road Section 5, and you reach the Laogong Temple trailhead beside Laogong Temple and Fuyou Temple — a pavilion, restrooms and the official trail map board make it easy to spot; a second trailhead sits by a house at No. 268 Jinhu Road, marked by a boulder carved with the trail's name, so you can walk through from either end without backtracking. Buses stop at Huangshigong Temple (247, 247 shuttle, 284, 617, 617 branch, 630, 677, 677 branch, 681, 683, Neihu Trunk, Beihuan Trunk, Brown 10, Red 2), a short walk from the trailhead, and drivers can use the Dahu Park underground parking lot (No. 7, Chenggong Road Section 5, open 24 hours). Bailusi Mountain tops out at 143 meters; the trail runs about 1.85 kilometers and takes roughly 60 minutes (the trail map board credits about 500 calories), yet it is one of the most charming family trails in the city, facing Dahu Lake the whole way.\n\nPapa C and Sunny climb the northern stone steps nicknamed the Fifty Bends Trail, with rest stops at the trailhead pavilion, a rest pavilion at the first bend and a simple pavilion by the summit platform; they explore the shady fern valley — tree ferns and giant ferns, some one or two stories tall — and the soapberry tree near the entrance, then take in all of Dahu Park and Neihu's three peaks (Zhongyong Mountain, Liyu Mountain and Yuanjue Peak) from the summit platform, with its land-survey root point, before descending through acacia woods. The episode also tells the stories of Shisifen Pond and Laogong Temple, and of Dahu Park and Jindai Bridge, the Moon Bridge. If you still have energy, Bailusi links up with Kangle and Mingju mountains all the way to the Neigou Creek ecological center — but the full link-up takes over two hours. Today's tip: on a bend-filled suburban trail, save an offline map and keep a compass handy, and if you get lost, stay on the trail and call for help. Brand chat: Sweden's Fjällräven, its G-1000 fabric and the Kånken backpack. Nine verified downhill eats (checked December 28, 2026): Qiao Ji Dahu Noodle House (Google 4.3, 304 reviews; closed Mondays and Tuesdays), Triple Cafe (4.1, 2,818 reviews; book ahead on weekends), Xiangqu 31 Italian lakeside restaurant (4.4, 3,843 reviews; lake view), Le Lakeshore (4.6, 523 reviews; weekdays until 7 p.m. only), Tiancho Yakiniku Dahu (4.9, 1,014 reviews — the highest rated of the nine; reservations recommended), Chizouya (4.3, 906 reviews; closed Tuesdays), MU TIME (4.7, 744 reviews; lunch ends at 4 p.m.), Omnivore on Jinhu Road (4.1, 930 reviews; until 5 p.m., closed Tuesdays), and Parsley Bistro on Jinhu Road (4.3, 673 reviews; closed Mondays and Tuesdays).\n\nSafety: as of our check on December 30, we found no closure or construction notice for Bailusi Mountain from Taipei's Geotechnical Engineering Office, and the trail is open as usual — please re-check official notices before you go. The stone steps and flagstones get slippery during and after rain, so wear shoes with good grip, slow down, and keep an eye on sunset — do not get caught wandering after dark. Host voices are AI-generated; laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share it with a friend.\nReference: 自由行 行自由 (@one-show101), \"【內湖白鷺鷥山親山步道】白鷺鷥山50彎步道，特色「之」字步道，適合親子旅遊登山健行\" — https://youtu.be/l4SbwcD8qjs"
   }
  ],
  "series_id": "ded1b0eb-3d40-47d4-89b4-9ee2bff99334"
