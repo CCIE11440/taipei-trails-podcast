@@ -4,39 +4,6 @@
  "spotify": "https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh",
  "episodes": [
   {
-   "number": 18,
-   "slug": "ep18-yuanshan-20270101",
-   "title": "[EP18] 新北三峽鳶山：老街旁的拉繩小山，雨後先別去",
-   "description": "鳶山在新北市三峽區、三峽老街旁，官方海拔約291公尺、路線約4.2公里（非本集往返里程）。捷運三鶯線LB03長壽山站轉705公車，於三峽老街（復興路）下車；705平假日05:00–22:00，22:00為路線發車非老街到站，出發前查即時資訊。\n\n老街→鳶峰路→光復紀念鐘→鳶山岩（拉繩攀爬）→福德坑山三角點（另一山頭）→彩壁，原路折返，預留半天。完整路線適合具山徑及攀爬經驗者；新手或親子建議到光復紀念鐘折返。山名傳說與彩壁藻類說法，節目中均標明非史實、非官方定論。\n\n安全提醒：鳶山岩手腳抓穩、穿抓地力好的鞋、不在岩壁超車；後段土徑雨後濕滑有爛泥，雨後先別去，等路面乾了再來。2026-12-30查證未見封閉公告（非現場保證），出發前再查官方頁與天氣。",
-   "publishedAt": "2027-01-01",
-   "durationSeconds": 657,
-   "durationLabel": "10 分 57 秒",
-   "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast/audio/ep18-v5.mp3",
-   "county": "新北市",
-   "district": "三峽區",
-   "photos": [],
-   "blogPosts": [],
-   "spotifyUrl": "https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh",
-   "appleUrl": "https://podcasts.apple.com/tw/podcast/id6850995410",
-   "youtube": [],
-   "hikingbiji": null,
-   "foodMap": null,
-   "trailMap": null,
-   "transitTags": [
-    {
-     "line": "三鶯線",
-     "station": "長壽山站 LB03"
-    },
-    {
-     "line": "公車",
-     "station": "三峽老街（復興路）站",
-     "routes": [
-      "705"
-     ]
-    }
-   ]
-  },
-  {
    "number": 17,
    "slug": "ep17-ad012799-2026-12-28",
    "title": "[EP17] 台北內湖白鷺鷥山：捷運大湖公園站旁的親山小徑，老少咸宜",
