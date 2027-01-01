@@ -455,7 +455,7 @@ document.querySelectorAll(".lang-toggle .tab").forEach(function(b){b.onclick=fun
   document.getElementById("en-section").hidden=!en;
   document.documentElement.lang=en?"en":"zh-Hant-TW";
   var logo=document.getElementById("hero-logo-img");
-  logo.src=en?"cover-en-v4.png":"cover.png";
+  if(logo)logo.src=en?"cover-en-v4.png":"cover.png";
   logo.alt=en?"Taiwan Trails with Papa C logo":"跟著C爸走步道 logo";
   var ht=document.getElementById("hero-title");if(ht)ht.textContent=en?"Taiwan Trails with Papa C":"跟著C爸走步道";
   var hs=document.getElementById("hero-subtitle");if(hs)hs.textContent=en?"A new episode every morning at 6:30 · Hosted by Papa C × Sunny":"每天早上 6:30 一集 · 主持 C爸 × 小晴";
