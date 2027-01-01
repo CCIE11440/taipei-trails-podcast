@@ -378,3 +378,98 @@ html[lang="en"] .xmas-home .hero-logo p{font-size:clamp(.61rem,2.6vw,1rem)}
    .social-row 改 grid 3 欄：每排置中、同組等寬、高度與導覽同為 53px（min-height 由 .pill-btn 定義）。 ===== */
 .xmas-theme .social-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}
 .xmas-theme .social-row .pill-btn{width:100%;min-width:0}
+
+/* ============================================================
+   BTN-SYSTEM 2027-01-02 — 全站按鈕單一共用定義（Gemini 定案，C爸第一原則：一致性）
+   能共用就共用：全站按鈕只留這一套定義，各頁不得另行重定義。
+   高度 44px 固定；文字鈕於列內 flex 等分（108px 為 iPhone 參考值，不寫死像素）；
+   圖示鈕 44x44；圓角 10px；間距 8px；主色 #1F4E3D；
+   漸層 #1F4E3D→#2E6F58 只給平台鈕（Spotify/Apple）與主 CTA，其餘白底細框 #CBD5D0；
+   選中態：底 #E7F1EC、框 #1F4E3D；小點裝飾（::before）全數移除；
+   能置中就置中、多鈕置中均分；標籤文字不改名，長標籤只降字級至 11px。
+   ============================================================ */
+.xmas-theme .pill-btn,
+.xmas-theme nav.site-nav a{
+  display:inline-flex!important;align-items:center;justify-content:center;gap:6px;
+  height:44px!important;min-height:44px;max-height:44px;
+  border-radius:10px!important;padding:0 8px;
+  font-size:13px;font-weight:700;line-height:1.15;white-space:nowrap;
+  text-decoration:none;cursor:pointer;text-shadow:none!important;
+  background:#fff!important;color:#1F4E3D!important;
+  border:1px solid #CBD5D0!important;box-shadow:0 1px 2px rgba(31,78,61,.10)!important;
+}
+.xmas-theme .pill-btn::before,
+.xmas-theme nav.site-nav a::before{content:none!important;display:none!important;background:none!important}
+.xmas-theme .pill-btn img{flex:none}
+/* 平台鈕：全站共用同一顆（頂部／Subscribe／集數卡同規格，只換連結） */
+.xmas-theme .pill-btn[href*="open.spotify.com"],
+.xmas-theme .pill-btn[href*="podcasts.apple.com"]{
+  background:linear-gradient(180deg,#1F4E3D,#2E6F58)!important;
+  color:#fff!important;border-color:#1F4E3D!important;
+}
+/* 選中態（導覽所在頁／作用中分頁） */
+.xmas-theme .pill-btn.active,
+.xmas-theme nav.site-nav a.active{
+  background:#E7F1EC!important;color:#1F4E3D!important;border-color:#1F4E3D!important;
+}
+/* 導覽列：置中均分（3 等分 wrap、間距一致） */
+.xmas-theme nav.site-nav{display:flex!important;flex-wrap:wrap;gap:8px!important;justify-content:center!important}
+.xmas-theme nav.site-nav a{flex:1 1 30%;min-width:0;padding:0 6px;gap:4px}
+.xmas-theme nav.site-nav a img{width:18px;height:18px}
+/* 按鈕列（集數卡／Subscribe／觀看鈕）：置中均分，flex 等分自動算寬 */
+.btn-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+.btn-row .pill-btn{flex:1 1 0;min-width:0}
+.btn-row.solo .pill-btn{flex:0 0 calc((100% - 8px)/2)}
+/* 長標籤：不改名、只降字級 */
+.xmas-theme .pill-btn.lbl-sm{font-size:11px;letter-spacing:-.2px}
+/* 社群列：44x44 圖示鈕（標籤保留於 aria-label）、置中、間距一致，中英共用同一套 */
+.xmas-theme .social-row{display:flex!important;flex-wrap:wrap;gap:8px!important;justify-content:center!important}
+.xmas-theme .social-row .pill-btn{flex:0 0 44px;width:44px;padding:0;font-size:20px}
+.xmas-theme .social-row .pill-btn .btn-label{display:none!important}
+/* 篩選列：置中均分 */
+.xmas-theme .tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.xmas-theme .tabs .tab{
+  flex:1 1 28%;height:44px;min-height:44px;border-radius:10px;
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:0 8px;font-size:13px;font-weight:700;white-space:nowrap;cursor:pointer;
+  background:#fff;color:#1F4E3D;border:1px solid #CBD5D0;box-shadow:0 1px 2px rgba(31,78,61,.10);
+}
+.xmas-theme .tabs .tab.lbl-sm{font-size:11px;letter-spacing:-.2px}
+.xmas-theme .tabs .tab.active{background:#E7F1EC;color:#1F4E3D;border-color:#1F4E3D}
+/* 中英切換：全站同一元件——44x44 雙態方塊鈕、置中（覆蓋篩選列通則，故置於其後） */
+.xmas-theme .lang-toggle{display:flex!important;flex-wrap:nowrap;gap:8px!important;justify-content:center!important}
+.xmas-theme .lang-toggle .tab{
+  flex:0 0 44px!important;width:44px;height:44px;min-height:44px;padding:0!important;
+  font-size:20px;border-radius:10px!important;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:#fff!important;color:#1F4E3D!important;
+  border:1px solid #CBD5D0!important;box-shadow:0 1px 2px rgba(31,78,61,.10)!important;cursor:pointer;
+}
+.xmas-theme .lang-toggle .tab.active{background:#E7F1EC!important;border-color:#1F4E3D!important}
+/* 集數頁語言鈕：同一切換元件樣式 */
+.xmas-theme .pill-btn.lang-btn{flex:0 0 44px;width:44px;padding:0;font-size:20px}
+/* .btn 家族（集數頁官方圖下載鈕／invite 頁按鈕）：收斂至同一家族 */
+.xmas-theme a.btn,.xmas-theme button.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  height:44px;min-height:44px;border-radius:10px;padding:0 16px;
+  font-size:13px;font-weight:700;white-space:nowrap;text-decoration:none;cursor:pointer;
+  background:#fff;color:#1F4E3D;border:1px solid #CBD5D0;box-shadow:0 1px 2px rgba(31,78,61,.10);
+}
+.xmas-theme.xmas-episode a.btn,
+.xmas-theme #join.btn{
+  background:linear-gradient(180deg,#1F4E3D,#2E6F58);color:#fff;border-color:#1F4E3D;
+}
+/* invite 切換鈕：同一切換元件（該頁 JS 以 .btn／.btn-light 切換選中態） */
+.xmas-theme #lang-zh.btn,.xmas-theme #lang-en.btn{width:44px;height:44px;padding:0;font-size:20px;flex:0 0 44px}
+.xmas-theme #lang-zh.btn:not(.btn-light),.xmas-theme #lang-en.btn:not(.btn-light){background:#E7F1EC;border-color:#1F4E3D}
+/* 複製鈕（主 CTA）：同家族 */
+.xmas-theme button.copy{
+  height:44px;border-radius:10px;padding:0 16px;font-size:13px;font-weight:700;cursor:pointer;
+  background:linear-gradient(180deg,#1F4E3D,#2E6F58);color:#fff;border:1px solid #1F4E3D;
+}
+/* reels 清除鈕：同家族 */
+.xmas-theme button.clear{
+  height:44px;border-radius:10px;padding:0 16px;font-size:13px;font-weight:700;cursor:pointer;
+  background:#fff;color:#1F4E3D;border:1px solid #CBD5D0;
+}
+.xmas-theme .pill-btn svg{width:20px;height:20px;flex:none}
