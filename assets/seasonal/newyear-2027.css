@@ -258,7 +258,11 @@ html[lang="en"] .xmas-home .hero-logo p{font-size:clamp(.61rem,2.6vw,1rem)}
 .xmas-theme .pill-btn[href="./"],.xmas-theme nav.site-nav a[href="./"]{--pill-top:#3185e1;--pill-mid:#1a32a5;--pill-bottom:#40207c;--pill-glow:#bda3ff;--pill-edge:#e0e2ff}
 .xmas-theme .pill-btn[href$="reels.html"],.xmas-theme nav.site-nav a[href$="reels.html"]{--pill-top:#f3b424;--pill-mid:#db5d0b;--pill-bottom:#a71e0a;--pill-glow:#ffd574;--pill-edge:#fff0b2}
 .xmas-theme .pill-btn[href$="invite.html"],.xmas-theme nav.site-nav a[href$="invite.html"]{--pill-top:#6bbf2f;--pill-mid:#168245;--pill-bottom:#075542;--pill-glow:#99f5a6;--pill-edge:#e2ffcf}
-.xmas-theme .pill-btn[href*="facebook.com/"],.xmas-theme nav.site-nav a[href*="facebook.com/"]{--pill-top:#41adee;--pill-mid:#116cba;--pill-bottom:#063778;--pill-glow:#92dfff;--pill-edge:#cbeaff}
+/* 平台按鈕一律用該平台原生品牌色（2027-01-01 C爸定調）：大腦免思考就能聯想，才是好的 GUI */
+.xmas-theme .pill-btn[href*="facebook.com/"],.xmas-theme nav.site-nav a[href*="facebook.com/"]{--pill-top:#5aa0f7;--pill-mid:#1877f2;--pill-bottom:#0b4cb0;--pill-glow:#8fc1ff;--pill-edge:#cfe4ff}
+.xmas-theme .pill-btn[href*="youtube.com/"],.xmas-theme nav.site-nav a[href*="youtube.com/"]{--pill-top:#ff6b5e;--pill-mid:#ff0000;--pill-bottom:#a80000;--pill-glow:#ff9d94;--pill-edge:#ffd9d4}
+.xmas-theme .pill-btn[href*="instagram.com/"],.xmas-theme nav.site-nav a[href*="instagram.com/"]{--pill-top:#d16ae0;--pill-mid:#833ab4;--pill-bottom:#4a1d96;--pill-glow:#f777c8;--pill-edge:#f3d1ff}
+.xmas-theme .pill-btn[href*="threads.com/"],.xmas-theme nav.site-nav a[href*="threads.com/"]{--pill-top:#5a5a5a;--pill-mid:#171717;--pill-bottom:#000000;--pill-glow:#a8a8a8;--pill-edge:#dcdcdc}
 .xmas-theme .pill-btn[href*="spotify.com/"],.xmas-theme nav.site-nav a[href*="spotify.com/"]{--pill-top:#36b95d;--pill-mid:#0a6652;--pill-bottom:#083766;--pill-glow:#9bf6dd;--pill-edge:#dafbff;
  background:radial-gradient(ellipse at 4% 0,#7bf597be 0,transparent 35%),radial-gradient(ellipse at 90% 100%,#3282ecca 0,transparent 37%),linear-gradient(110deg,#128448,#073b3b 49%,#092c69)!important}
 .xmas-theme .pill-btn::before,.xmas-theme nav.site-nav a::before{
