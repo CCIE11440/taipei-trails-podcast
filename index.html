@@ -75,6 +75,8 @@ button.copy,a.btn{background:#1e3d2f;color:#fff;border:0;border-radius:999px;pad
 footer{text-align:center;color:#7a6a4f;padding:24px 16px 40px;font-size:14px}
 @media(max-width:760px){.media-grid{grid-template-columns:1fr}.fm-list{grid-template-columns:1fr}}
 @media(max-width:640px){.hero{height:240px}.hero-strip:nth-child(n+6){display:none}.hero-logo img{width:116px;height:116px}.hero-logo h1{font-size:26px}}
+
+.lang-toggle .tab{flex:1 1 0;text-align:center}
 </style>
 <link rel="stylesheet" href="assets/seasonal/newyear-2027.css?v=20270101c">
 </head>
@@ -688,6 +690,8 @@ document.querySelectorAll(".lang-toggle .tab").forEach(function(b){b.onclick=fun
   document.getElementById("footer-en").hidden=!en;
   document.getElementById("social-zh").hidden=en;
   document.getElementById("social-en").hidden=!en;
+   var navL={"nav-podcast":["Podcast 集數","Podcast Episodes"],"nav-reels":["登山知識 Reel","Hiking Reels"],"nav-invite":["邀請碼互助","Invite Codes"],"nav-fb":["FB 粉專","FB Page"]};
+   Object.keys(navL).forEach(function(id){var a=document.getElementById(id);if(!a)return;var sp=a.querySelector(".nav-label");if(sp)sp.textContent=en?navL[id][1]:navL[id][0];});
   // Spotify 隨語言切換：中文版連中文 show、英文版連英文 show（所有節目頁連結同步）
   document.querySelectorAll(".spotify-show-link").forEach(function(a){
     a.href=en?"https://open.spotify.com/show/65KOVyRqe0d13SRqi2ALqw":"https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh";
