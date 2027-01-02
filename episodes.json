@@ -11,7 +11,7 @@
       "publishedAt": "2027-01-02",
       "durationSeconds": 655,
       "durationLabel": "10 分 55 秒",
-      "audioUrl": "https://ccie11440.github.io/taipei-trails-podcast-preview/audio/qixingshan-cn-v8.mp3",
+      "audioUrl": "audio/qixingshan-cn-v8.mp3",
       "county": "台北市",
       "district": "北投區",
       "photos": [
@@ -19,13 +19,13 @@
           "caption": "七星山山體呈標準錐形",
           "sourceName": "吳志學，教育部體育署 i運動",
           "sourceUrl": "",
-          "url": "https://ccie11440.github.io/taipei-trails-podcast-preview/images/ep19/photo1.jpg"
+          "url": "images/ep19/photo1.jpg"
         },
         {
           "caption": "冷水坑觀景台眺七星山",
           "sourceName": "劉川裕，教育部體育署 i運動",
           "sourceUrl": "",
-          "url": "https://ccie11440.github.io/taipei-trails-podcast-preview/images/ep19/photo2.jpg"
+          "url": "images/ep19/photo2.jpg"
         }
       ],
       "blogPosts": [],
@@ -91,7 +91,7 @@
         "embedQuery": "竹子湖 美食"
       },
       "trailMap": {
-        "imageUrl": "https://ccie11440.github.io/taipei-trails-podcast-preview/images/ep19/trail-map.jpg",
+        "imageUrl": "images/ep19/trail-map.jpg",
         "sourceName": "臺北市政府工務局大地工程處 2019 官方歷史導覽圖",
         "sourceUrl": "https://www-ws.gov.taipei/001/Upload/356/relfile/16485/125493/7e829057-dfbd-494a-866f-4df97296753e.pdf",
         "note": "非即時開放圖；即時狀況見陽明山國家公園管理處公告"
