@@ -416,6 +416,9 @@ html[lang="en"] .xmas-home .hero-logo p{font-size:clamp(.61rem,2.6vw,1rem)}
 .xmas-theme nav.site-nav{display:flex!important;flex-wrap:wrap;gap:8px!important;justify-content:center!important}
 .xmas-theme nav.site-nav a{flex:1 1 30%;min-width:0;padding:0 6px;gap:4px}
 .xmas-theme nav.site-nav a img{width:18px;height:18px}
+/* 導覽標籤：整列統一字級、放不下自動折行（不縮詞不改名；2027-01-02 修英文長標籤被切） */
+.xmas-theme nav.site-nav a{font-size:12px;letter-spacing:-.2px}
+.xmas-theme nav.site-nav a .nav-label{white-space:normal;line-height:1.15;text-align:center}
 /* 按鈕列（集數卡／Subscribe／觀看鈕）：置中均分，flex 等分自動算寬 */
 .btn-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
 .btn-row .pill-btn{flex:1 1 0;min-width:0}
